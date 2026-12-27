@@ -1,0 +1,8 @@
+.recording-video, .recording-image { display: block; width: 100%; max-height: 480px; object-fit: contain; background: #101d36; border-radius: 10px; margin: 16px 0; }
+.recording-list { display: grid; gap: 0; margin-top: 14px; }
+.recording-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 13px 0; border-bottom: 1px solid #e0e7f0; overflow-wrap: anywhere; }
+.recording-row .help-text { margin-top: 4px; }
+progress { width: min(100%, 380px); accent-color: #245fca; }
+.diagnostic-controls { margin: 16px 0; align-items: end; }
+.diagnostic-controls label { display: grid; gap: 5px; font-size: 13px; }
+@media (max-width: 620px) { .recording-row { flex-direction: column; align-items: stretch; } }

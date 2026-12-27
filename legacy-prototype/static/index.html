@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Parking</title>
+<style>
+:root{--ink:#12232b;--teal:#1f7570;--free:#34a39c;--occ:#f2b134;--stale:#8fa3ab;--res:#5b7fa6;--closed:#4a5560;--bg:#f4f7f7;--card:#fff;--body:#34454e}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--body)}
+header{background:var(--ink);color:#fff;padding:16px 20px}
+header h1{margin:0;font-size:20px}
+header p{margin:4px 0 0;font-size:13px;color:#b9cbd0}
+main{max-width:980px;margin:0 auto;padding:16px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+nav button{border:0;border-radius:8px;padding:10px 16px;font-size:15px;background:#dbe7e7;color:var(--ink);cursor:pointer}
+nav button.on{background:var(--teal);color:#fff}
+.card{background:var(--card);border-radius:12px;padding:16px;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+h2{margin:0 0 10px;font-size:18px;color:var(--ink)}
+h3{margin:14px 0 6px;font-size:15px;color:var(--ink)}
+select,input{font-size:15px;padding:9px;border:1px solid #c5d3d3;border-radius:8px}
+button.act{border:0;border-radius:8px;padding:10px 16px;font-size:15px;background:var(--ink);color:#fff;cursor:pointer}
+button.small{padding:5px 10px;font-size:13px}
+.floor{margin:12px 0}
+.floor h3{margin:0 0 6px}
+.grid{display:flex;flex-wrap:wrap;gap:6px}
+.slot{width:66px;height:42px;border-radius:6px;font-size:12px;display:flex;align-items:center;justify-content:center;color:#fff}
+.slot.free{background:var(--free)}.slot.occupied{background:var(--occ);color:var(--ink)}.slot.stale{background:var(--stale)}.slot.reserved{background:var(--res)}.slot.closed{background:var(--closed);text-decoration:line-through}
+.legend span{display:inline-block;margin-right:14px;font-size:13px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.big{font-size:28px;font-weight:700;color:var(--teal)}
+.msg{margin-top:10px;padding:10px;border-radius:8px;background:#eaf3f2}
+.err{background:#fde8e6;color:#8a1f12}
+.alert{padding:10px 12px;border-radius:8px;margin-bottom:8px;font-size:14px;background:#fff3d6;color:#6b4a00}
+.alert.full,.alert.feed{background:#fde8e6;color:#8a1f12}
+canvas{width:100%;height:240px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
+small{color:#6b7f87}
+table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{padding:6px 8px;border-bottom:1px solid #e3ecec;text-align:left}
+svg{width:100%;max-width:520px;height:auto;display:block;background:#eef3f3;border-radius:8px}
+ol.steps{margin:8px 0 0;padding-left:20px}
+</style>
+</head>
+<body>
+<header><h1>Smart Parking Availability and Vehicle Localization</h1>
+<p>Prototype using simulated data</p></header>
+<main>
+<nav id="tabs">
+<button data-t="avail" class="on">Availability</button>
+<button data-t="park">Find and park</button>
+<button data-t="car">Where is my car</button>
+<button data-t="stats">Analytics</button>
+<button data-t="ops">Operator</button>
+</nav>
+<div class="row"><label>Facility&nbsp;<select id="fac"></select></label></div>
+<div id="alerts"></div>
+
+<section id="avail" class="tab">
+<div class="card"><h2>Live availability</h2>
+<div class="big" id="freeCount">-</div><small id="staleNote"></small>
+<div class="legend"><span><i style="background:var(--free)"></i>Free</span><span><i style="background:var(--occ)"></i>Taken</span><span><i style="background:var(--res)"></i>Reserved</span><span><i style="background:var(--closed)"></i>Closed</span><span><i style="background:var(--stale)"></i>No recent signal</span><span>♿ accessible &nbsp;⚡ EV charger</span></div>
+<div id="floors"></div></div>
+<div class="card"><h2>Quietest time to arrive</h2><div id="best" class="msg">Loading...</div></div>
+</section>
+
+<section id="park" class="tab" hidden>
+<div class="card"><h2>Find and park</h2>
+<div class="row"><label>Floor&nbsp;<select id="floorSel"><option value="">Any</option></select></label>
+<label>Bay type&nbsp;<select id="kindSel"><option value="standard">Standard</option><option value="accessible">Accessible ♿</option><option value="ev">EV charger ⚡</option></select></label>
+<button class="act" id="suggest">Suggest a slot</button></div>
+<div id="sugg"></div>
+<div class="row" style="margin-top:12px"><input id="plateP" placeholder="Vehicle number" maxlength="12">
+<button class="act" id="parkBtn" disabled>I parked here</button>
+<button class="act" id="resBtn" style="background:var(--res)" disabled>Reserve for 15 min</button>
+<button class="act" id="dirBtn" style="background:var(--teal)" disabled>Show directions</button></div>
+<div id="parkMsg"></div><div id="parkRoute"></div></div>
+</section>
+
+<section id="car" class="tab" hidden>
+<div class="card"><h2>Where is my car</h2>
+<div class="row"><input id="plateL" placeholder="Vehicle number" maxlength="12">
+<button class="act" id="locBtn">Find my car</button>
+<button class="act" id="carDirBtn" style="background:var(--teal)">Directions</button>
+<button class="act" id="leaveBtn" style="background:var(--teal)">I'm leaving</button>
+<button class="act" id="cancelBtn" style="background:var(--res)">Cancel reservation</button></div>
+<div id="locMsg"></div><div id="carRoute"></div></div>
+</section>
+
+<section id="stats" class="tab" hidden>
+<div class="card"><h2>Average occupancy by hour of day</h2>
+<div id="login" class="row" hidden><input id="pw" type="password" placeholder="Operator password"><button class="act" id="loginBtn">Log in</button></div>
+<canvas id="chart" width="900" height="240"></canvas>
+<div id="peaks" class="msg"></div>
+<div id="fc" class="msg"></div>
+<small>History shown may be simulated. The forecast uses the trained LSTM when one exists, otherwise a time-of-day average.</small></div>
+</section>
+
+<section id="ops" class="tab" hidden>
+<div class="card"><h2>Operator</h2>
+<div id="login2" class="row" hidden><input id="pw2" type="password" placeholder="Operator password"><button class="act" id="loginBtn2">Log in</button></div>
+<div id="opsBody" hidden>
+<h3>Usage, last 7 days</h3><div id="usage" class="msg"></div>
+<h3>Active reservations</h3><div id="resList"></div>
+<h3>Bay maintenance</h3>
+<div class="row"><select id="bay"></select>
+<button class="act small" id="closeBtn">Close bay</button><button class="act small" id="openBtn" style="background:var(--teal)">Reopen</button>
+<select id="setKind"><option value="standard">standard</option><option value="accessible">accessible</option><option value="ev">ev</option></select>
+<button class="act small" id="kindBtn" style="background:var(--res)">Set type</button>
+<button class="act small" id="relBtn" style="background:#8a1f12">Force release</button></div>
+<div id="opMsg"></div>
+<h3>Recent operator actions</h3><div id="audit"></div>
+</div>
+<div id="opsErr"></div></div>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+let fid=null,picked=null,statsRun=0;
+let token='';try{token=sessionStorage.getItem('tok')||''}catch(e){}
+async function api(path,opt){opt=opt||{};if(token){opt.headers=Object.assign({},opt.headers,{Authorization:'Bearer '+token})}const r=await fetch(path,opt);const j=await r.json();if(!r.ok){const e=new Error(j.error||'Request failed');e.status=r.status;throw e}return j}
+const post=(p,b)=>api(p,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});
+function show(el,text,err){el.innerHTML='';const d=document.createElement('div');d.className='msg'+(err?' err':'');d.textContent=text;el.appendChild(d)}
+function mk(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e}
+const KIND={accessible:'♿ ',ev:'⚡ ',standard:''};
+
+document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on',x===b));
+ document.querySelectorAll('.tab').forEach(s=>s.hidden=s.id!==b.dataset.t);
+ if(b.dataset.t==='stats')loadStats();
+ if(b.dataset.t==='ops')loadOps();});
+
+async function loadFacilities(){
+ const f=await api('/api/facilities');
+ $('fac').innerHTML='';
+ f.forEach(x=>{const o=document.createElement('option');o.value=x.id;o.textContent=x.name;$('fac').appendChild(o)});
+ fid=f[0].id;$('fac').onchange=()=>{fid=+$('fac').value;picked=null;refresh();loadBest();loadStats();loadOps()};
+}
+async function refresh(){
+ try{
+  const a=await api('/api/availability?facility='+fid);
+  $('freeCount').textContent=a.free+' of '+(a.total-a.closed)+' slots free'+(a.reserved?' ('+a.reserved+' reserved)':'');
+  $('staleNote').textContent=a.stale?a.stale+' slot(s) have no recent signal and are not suggested':'';
+  const by={};a.slots.forEach(s=>(by[s.floor]=by[s.floor]||[]).push(s));
+  const box=$('floors');box.innerHTML='';
+  Object.keys(by).forEach(fl=>{
+   const w=mk('div','floor');w.appendChild(mk('h3','','Floor '+fl));
+   const g=mk('div','grid');
+   by[fl].forEach(s=>{const d=mk('div','slot '+((s.stale&&s.status!=='closed')?'stale':s.status),KIND[s.kind]+s.label);d.title=s.label+' ('+s.status+', '+s.kind+')';g.appendChild(d)});
+   w.appendChild(g);box.appendChild(w)});
+  const sel=$('floorSel'),cur=sel.value;sel.innerHTML='<option value="">Any</option>';
+  Object.keys(by).forEach(fl=>{const o=document.createElement('option');o.value=fl;o.textContent='Floor '+fl;sel.appendChild(o)});sel.value=cur;
+  const bay=$('bay'),bc=bay.value;bay.innerHTML='';
+  a.slots.forEach(s=>{const o=document.createElement('option');o.value=s.id;o.textContent=s.label+' ('+s.status+', '+s.kind+')';bay.appendChild(o)});bay.value=bc;
+ }catch(e){}
+ try{
+  const al=await api('/api/alerts');const box=$('alerts');box.innerHTML='';
+  al.filter(x=>x.facility_id===fid).forEach(x=>box.appendChild(mk('div','alert '+x.level,x.message)));
+ }catch(e){}
+}
+async function loadBest(){
+ try{const b=await api('/api/besttime?facility='+fid+'&hours=4');
+  $('best').textContent='Expected quietest time in the next 4 hours: '+b.quietest.time+' (about '+Math.round(b.quietest.occupancy*100)+'% full). Based on a '+b.method+'.';
+ }catch(e){$('best').textContent='Not enough history yet.'}
+}
+
+/* ---- floor plan with route ---- */
+const NS='http://www.w3.org/2000/svg';
+function sv(tag,attrs,text){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(text!==undefined)e.textContent=text;return e}
+const COL={free:'#34a39c',occupied:'#f2b134',reserved:'#5b7fa6',closed:'#4a5560'};
+async function showRoute(box,query){
+ box.innerHTML='';
+ try{
+  const r=await api('/api/route?'+query);
+  const fp=await api('/api/floorplan?facility='+r.facility_id+'&floor='+r.floor);
+  const svg=sv('svg',{viewBox:'0 0 '+fp.width+' '+fp.height});
+  fp.lanes.forEach(l=>svg.appendChild(sv('rect',{x:0,y:l.y-1.6,width:l.x2,height:3.2,fill:'#cfd9db'})));
+  svg.appendChild(sv('rect',{x:-0.8,y:fp.lanes[0].y-1.6,width:1.6,height:fp.lanes[fp.lanes.length-1].y-fp.lanes[0].y+3.2,fill:'#cfd9db'}));
+  fp.slots.forEach(s=>{
+   const target=s.id===r.slot_id;
+   svg.appendChild(sv('rect',{x:s.x-s.w/2,y:s.y,width:s.w,height:s.h,rx:0.4,fill:COL[s.status]||'#8fa3ab',stroke:target?'#12232b':'none','stroke-width':target?0.5:0}));
+  });
+  svg.appendChild(sv('polyline',{points:r.polyline.map(p=>p.join(',')).join(' '),fill:'none',stroke:'#12232b','stroke-width':0.7,'stroke-dasharray':'1.6 1'}));
+  svg.appendChild(sv('circle',{cx:r.polyline[0][0],cy:r.polyline[0][1],r:1.4,fill:'#1f7570'}));
+  svg.appendChild(sv('text',{x:2.5,y:r.polyline[0][1]+4.2,'font-size':2.2,fill:'#12232b'},'Gate / ramp'));
+  const end=r.polyline[r.polyline.length-1];
+  const tb=fp.slots.find(q=>q.id===r.slot_id);
+  svg.appendChild(sv('text',{x:tb.x,y:tb.y-0.8,'font-size':2.4,'font-weight':'bold',fill:'#12232b','text-anchor':'middle'},r.slot));
+  box.appendChild(mk('h3','','Directions to '+r.slot+' (floor '+r.floor+', about '+r.total_m+' m)'));
+  box.appendChild(svg);
+  const ol=mk('ol','steps');r.steps.forEach(s=>ol.appendChild(mk('li','',s.text+(s.meters?' ('+Math.round(s.meters)+' m)':''))));
+  box.appendChild(ol);box.appendChild(mk('small','','Schematic plan, not to scale. Dashed line is the route from the gate.'));
+ }catch(e){show(box,e.message,true)}
+}
+
+/* ---- find and park ---- */
+$('suggest').onclick=async()=>{
+ try{const q='/api/recommend?facility='+fid+'&kind='+$('kindSel').value+($('floorSel').value?'&floor='+$('floorSel').value:'');
+  const s=await api(q);picked=s;$('parkBtn').disabled=false;$('resBtn').disabled=false;$('dirBtn').disabled=false;
+  show($('sugg'),'Suggested: '+KIND[s.kind]+s.label+' (floor '+s.floor+', zone '+s.zone+', about '+Math.round(s.dist)+' m from the entrance)');
+ }catch(e){picked=null;$('parkBtn').disabled=true;$('resBtn').disabled=true;$('dirBtn').disabled=true;show($('sugg'),e.message,true)}};
+$('dirBtn').onclick=()=>showRoute($('parkRoute'),'slot_id='+picked.id);
+$('parkBtn').onclick=async()=>{
+ try{await post('/api/park',{plate:$('plateP').value,slot_id:picked.id});
+  show($('parkMsg'),'Saved. Your car is at '+picked.label+'.');$('parkBtn').disabled=true;$('resBtn').disabled=true;refresh();
+ }catch(e){show($('parkMsg'),e.message,true);if(/taken|closed/.test(e.message))$('suggest').click()}};
+$('resBtn').onclick=async()=>{
+ try{const r=await post('/api/reserve',{plate:$('plateP').value,slot_id:picked.id});
+  show($('parkMsg'),'Reserved '+r.slot+' until '+r.expires_at.slice(11,16)+'. It is released if you do not arrive in '+r.hold_minutes+' minutes.');
+  $('resBtn').disabled=true;refresh();
+ }catch(e){show($('parkMsg'),e.message,true);if(/not available|already reserved/.test(e.message))$('suggest').click()}};
+
+/* ---- where is my car ---- */
+$('cancelBtn').onclick=async()=>{
+ try{await post('/api/reserve/cancel',{plate:$('plateL').value});show($('locMsg'),'Reservation cancelled.');refresh()}
+ catch(e){show($('locMsg'),e.message,true)}};
+$('locBtn').onclick=async()=>{
+ try{const r=await api('/api/locate?plate='+encodeURIComponent($('plateL').value));
+  show($('locMsg'),r.facility+': floor '+r.floor+', zone '+r.zone+', slot '+r.slot+' (parked '+r.parked_at.replace('T',' ')+')');
+ }catch(e){show($('locMsg'),e.message,true)}};
+$('carDirBtn').onclick=()=>showRoute($('carRoute'),'plate='+encodeURIComponent($('plateL').value));
+$('leaveBtn').onclick=async()=>{
+ try{await post('/api/leave',{plate:$('plateL').value});show($('locMsg'),'Thanks, your slot is released.');$('carRoute').innerHTML='';refresh()}
+ catch(e){show($('locMsg'),e.message,true)}};
+
+/* ---- analytics ---- */
+async function loadStats(){
+ const me=++statsRun;
+ $('login').hidden=true;
+ try{
+  const a=await api('/api/analytics?facility='+fid);
+  const c=$('chart'),x=c.getContext('2d');x.clearRect(0,0,c.width,c.height);
+  const W=c.width,H=c.height,pad=30,bw=(W-pad*2)/24;
+  x.font='12px sans-serif';x.fillStyle='#6b7f87';
+  a.hourly_occupancy.forEach((v,h)=>{
+   x.fillStyle='#6b7f87';if(h%3===0)x.fillText(h+'h',pad+h*bw,H-8);
+   if(v!==null){const bh=v*(H-pad-20);x.fillStyle=a.peak_hours.includes(h)?'#f2b134':'#34a39c';x.fillRect(pad+h*bw+2,H-pad-bh,bw-4,bh)}});
+  $('peaks').textContent=a.samples?('Peak hours: '+a.peak_hours.map(h=>h+':00').join(', ')+' ('+a.samples+' readings)'):'No history yet. Run: python simulator.py backfill';
+  let f;try{f=await api('/api/forecast?facility='+fid+'&minutes=30&model=lstm')}catch(e){if(e.status===401)throw e;f=await api('/api/forecast?facility='+fid+'&minutes=30')}
+  $('fc').textContent=f.predicted_occupancy===null?'Not enough history to forecast.':
+   'In 30 minutes, expected occupancy about '+Math.round(f.predicted_occupancy*100)+'% (now '+Math.round(f.current_occupancy*100)+'%). Method: '+f.method+'.';
+ }catch(e){
+  if(me!==statsRun)return;
+  if(e.status===401){$('login').hidden=false;$('peaks').textContent='Operator login required to see analytics.';$('fc').textContent=''}
+  else $('peaks').textContent=e.message}
+}
+async function doLogin(pwId,after){
+ try{const r=await post('/api/operator/login',{password:$(pwId).value});token=r.token;try{sessionStorage.setItem('tok',token)}catch(e){}after()}
+ catch(e){show($('opsErr'),e.message,true);$('peaks').textContent=e.message}}
+$('loginBtn').onclick=()=>doLogin('pw',loadStats);
+$('loginBtn2').onclick=()=>doLogin('pw2',loadOps);
+
+/* ---- operator ---- */
+async function loadOps(){
+ if($('ops').hidden)return;
+ $('opsErr').innerHTML='';
+ try{
+  const u=await api('/api/analytics/usage?facility='+fid+'&days=7');
+  $('login2').hidden=true;$('opsBody').hidden=false;
+  $('usage').textContent=u.completed_stays?(u.completed_stays+' completed stays, average '+u.avg_minutes+' min (median '+u.median_minutes+', longest '+u.longest_minutes+'). Turnover '+u.turnover_per_bay_per_day+' stays per bay per day. Busiest bays: '+u.busiest_bays.map(b=>b.slot+' ('+b.stays+')').join(', ')+'.'):'No completed stays recorded yet. '+u.active_now+' vehicle(s) parked now.';
+  const rs=await api('/api/admin/reservations?facility='+fid);const rl=$('resList');rl.innerHTML='';
+  if(!rs.length)rl.appendChild(mk('small','','No active reservations.'));
+  else{const t=mk('table');t.appendChild(Object.assign(mk('tr'),{innerHTML:'<th>Bay</th><th>Vehicle</th><th>Minutes left</th><th></th>'}));
+   rs.forEach(r=>{const tr=mk('tr');[r.slot,r.vehicle,r.minutes_left].forEach(v=>tr.appendChild(mk('td','',String(v))));
+    const td=mk('td'),b=mk('button','act small','Release');b.onclick=()=>opAct('/api/admin/release',{slot_id:r.slot_id});td.appendChild(b);tr.appendChild(td);t.appendChild(tr)});rl.appendChild(t)}
+  const au=await api('/api/admin/audit?limit=8');const ad=$('audit');ad.innerHTML='';
+  if(!au.length)ad.appendChild(mk('small','','Nothing yet.'));
+  au.forEach(x=>ad.appendChild(mk('div','','• '+x.time.replace('T',' ')+'  '+x.detail)));
+ }catch(e){
+  if(e.status===401){$('login2').hidden=false;$('opsBody').hidden=true;show($('opsErr'),'Operator login required.',true)}
+  else show($('opsErr'),e.message,true)}
+}
+async function opAct(path,body){
+ try{const r=await post(path,body);show($('opMsg'),'Done: '+(r.slot||'')+' '+(r.changes?r.changes.join(', '):''));refresh();loadOps()}
+ catch(e){show($('opMsg'),e.message,true)}}
+$('closeBtn').onclick=()=>opAct('/api/admin/slot',{slot_id:+$('bay').value,enabled:false});
+$('openBtn').onclick=()=>opAct('/api/admin/slot',{slot_id:+$('bay').value,enabled:true});
+$('kindBtn').onclick=()=>opAct('/api/admin/slot',{slot_id:+$('bay').value,kind:$('setKind').value});
+$('relBtn').onclick=()=>opAct('/api/admin/release',{slot_id:+$('bay').value});
+
+loadFacilities().then(()=>{refresh();loadBest();setInterval(refresh,3000)});
+</script>
+</body>
+</html>

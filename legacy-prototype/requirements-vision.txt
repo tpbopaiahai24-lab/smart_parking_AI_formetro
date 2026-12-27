@@ -1,0 +1,5 @@
+# Camera / YOLO module (vision/)
+-r requirements.txt
+opencv-python-headless  # use opencv-python if you want --show
+ultralytics
+torch

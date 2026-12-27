@@ -1,0 +1,13 @@
+{
+  "source_file": "on-street-parking-bays.csv",
+  "location_records": 29053,
+  "road_segments": 1413,
+  "identified_kerbside_ids": 5053,
+  "missing_kerbside_id_records": 23981,
+  "duplicate_kerbside_id_rows_after_first_occurrence": 19,
+  "last_updated_min": "2025-06-03",
+  "last_updated_max": "2026-03-31",
+  "occupancy_status_present": false,
+  "time_series_present": false,
+  "forecast_evaluation_possible": false
+}

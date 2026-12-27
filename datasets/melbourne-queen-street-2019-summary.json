@@ -1,0 +1,15 @@
+{
+  "source_archive": "melbourne-2019-events.zip",
+  "street": "QUEEN STREET",
+  "source_records_scanned": 42672743,
+  "street_records": 2342922,
+  "vehicle_present_records_valid": 513891,
+  "invalid_or_nonpresent_records_excluded": 1829031,
+  "unique_bays_with_valid_events": 167,
+  "overlapping_bay_intervals_merged": 484216,
+  "time_step_minutes": 10,
+  "sample_count": 52560,
+  "method": "VehiclePresent=true intervals, merged per BayId (fallback DeviceId), occupancy sampled at 10-minute boundaries and capped at observed bay count.",
+  "date_range_start_local": "2019-01-01T00:00:00",
+  "date_range_end_exclusive_local": "2020-01-01T00:00:00"
+}

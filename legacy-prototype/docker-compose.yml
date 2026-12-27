@@ -1,0 +1,11 @@
+services:
+  parking:
+    build: .
+    ports: ["5000:5000"]
+    environment:
+      INGEST_KEY: change-me-ingest
+      OPERATOR_PASSWORD: change-me-operator
+      SECRET_KEY: change-me-secret
+    volumes: ["parking-data:/data"]
+volumes:
+  parking-data:

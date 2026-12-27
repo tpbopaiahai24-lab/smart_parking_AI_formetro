@@ -1,0 +1,26 @@
+.my-parking { max-width: 1120px; margin: 0 auto; display: grid; gap: 20px; color: #17263c; }
+.parking-intro h1 { margin: 6px 0; font-size: clamp(2rem, 4vw, 3rem); color: #142b49; }
+.parking-intro p, .parking-panel p { color: #52647a; line-height: 1.5; }
+.parking-panel { background: white; border: 1px solid #dce4ee; border-radius: 16px; padding: clamp(18px, 3vw, 28px); }
+.parking-panel h2 { margin: 0 0 16px; color: #193454; font-size: 1.3rem; }
+.parking-warning, .parking-success { padding: 14px 18px; border-radius: 10px; background: #fff4d9; color: #704a0c; }
+.parking-success { background: #e4f6ee; color: #185a40; }
+.parking-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 16px; align-items: end; }
+.parking-form label { display: grid; gap: 6px; color: #31455f; font-size: .9rem; font-weight: 600; }
+.parking-form input, .parking-form select, .parking-form textarea { width: 100%; min-width: 0; border: 1px solid #cbd7e4; border-radius: 8px; background: #fff; padding: 10px; color: #17263c; font: inherit; }
+.my-parking button { border: 0; border-radius: 8px; padding: 10px 15px; background: #174578; color: white; font: inherit; font-weight: 600; cursor: pointer; }
+.my-parking button:disabled { opacity: .55; cursor: not-allowed; }
+.parking-entry { border-top: 1px solid #dce4ee; padding: 16px 0; overflow-wrap: anywhere; }
+.parking-entry p { margin: 6px 0; }
+.parking-entry summary { cursor: pointer; color: #174578; margin: 8px 0; }
+.privacy-consent, .privacy-report, .motion-panel { border: 1px solid #dce4ee; background: #f7f9fc; border-radius: 10px; padding: 14px; margin: 14px 0; }
+.privacy-consent label { display: flex; gap: 9px; align-items: flex-start; font-weight: 650; }
+.privacy-consent p, .privacy-report p, .motion-panel p { color: #5d6c80; font-size: 13px; }
+.privacy-report h3 { margin: 0 0 8px; }
+.privacy-report label { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+.privacy-report select { border: 1px solid #cbd7e4; background: white; border-radius: 6px; padding: 7px; }
+.button-row { display: flex; gap: 10px; flex-wrap: wrap; }
+.my-parking .button-row .secondary-button, .local-car-finder .secondary-button { background: #e9eff8; color: #203b60; }
+.motion-panel { display: grid; gap: 8px; }
+.motion-panel small { color: #536581; }
+.car-memory-photo { display: block; max-width: min(100%, 460px); max-height: 280px; object-fit: cover; border-radius: 8px; margin: 12px 0; }

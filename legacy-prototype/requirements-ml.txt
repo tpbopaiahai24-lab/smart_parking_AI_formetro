@@ -1,0 +1,5 @@
+# Forecasting (LSTM) and localization experiments
+-r requirements.txt
+pandas
+scikit-learn
+torch

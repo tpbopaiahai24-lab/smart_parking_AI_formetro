@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+parking.db
+models/
+.pytest_cache/
+forecast_results.csv
+localization_results.json

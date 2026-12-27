@@ -1,0 +1,1414 @@
+road_segment_id,road_segment_description,inventory_records,identified_kerbside_ids,missing_kerbside_ids,centroid_latitude,centroid_longitude,last_updated_min,last_updated_max
+22492,Alexandra Avenue between Swan Street Bridge and Anderson Street,301,0,301,-37.8265021,144.9800393,2025-09-03,2025-09-03
+22168,Lorimer Street between West Gate Bridge and Todd Road,222,0,222,-37.8261295,144.9045682,2025-06-03,2025-06-03
+22706,Birdwood Avenue between Dallas Brooks Drive and Domain Road,164,0,164,-37.8328488,144.9796064,2025-07-23,2026-02-11
+22188,Boathouse Drive between St Kilda Road and Alexandra Avenue,144,0,144,-37.8203382,144.9728916,2025-06-03,2025-09-03
+22397,Park Street between West Coburg Tramway and Royal Parade,126,0,126,-37.7774653,144.9547948,2025-06-03,2025-06-03
+22198,Birdwood Avenue between Dallas Brooks Drive and Anzac Avenue,125,0,125,-37.8287328,144.9738883,2025-09-03,2025-09-03
+22311,Moubray Street between St Kilda Road and Punt Road,117,30,87,-37.8480271,144.9822596,2025-06-03,2025-09-03
+22630,Wellington Parade South between Wellington Crescent and Flinders Street,116,15,101,-37.8160566,144.9760613,2025-06-03,2025-09-03
+22089,Linlithgow Avenue between St Kilda Road and Government House Drive,114,0,114,-37.8248359,144.972001,2025-09-03,2025-09-03
+22393,Royal Parade between Ievers Street and Park Street,101,0,101,-37.780044,144.9599918,2025-06-03,2025-09-03
+20514,Cardigan Street between Grattan Street and Faraday Street,100,67,33,-37.7994923,144.9656476,2025-09-03,2025-09-03
+21634,Franklin Street between Elizabeth Street and Queen Street,100,44,56,-37.8085104,144.9591996,2025-09-03,2026-02-16
+20462,Bouverie Street between Victoria Street and Queensberry Street,99,59,40,-37.8054255,144.9616029,2025-09-03,2026-01-23
+20677,Barkly Street between Canning Street and Rathdowne Street,99,0,99,-37.8000013,144.9712888,2025-09-03,2025-09-03
+21843,Kensington Road between Hobsons Road and Dynon Road,96,0,96,-37.8001394,144.9172416,2025-11-07,2025-12-04
+21516,Batman Street between Spencer Street and King Street,95,0,95,-37.8106663,144.9517416,2025-09-03,2025-09-03
+20877,Station Street between Kay Street and Neill Street,93,0,93,-37.7941578,144.974535,2025-09-03,2025-09-03
+21429,Stanley Street between King Street and Spencer Street,93,0,93,-37.8078195,144.9497577,2025-09-03,2025-09-03
+22392,The Avenue between Ievers Street and Park Street,93,0,93,-37.7796183,144.9585008,2025-06-03,2025-09-03
+21842,Hobsons Road between Kensington Road and Stock Bridge,92,0,92,-37.7970183,144.9186741,2025-11-07,2025-11-07
+20980,Leveson Street between Victoria Street and Queensberry Street,91,26,65,-37.8042158,144.9509341,2025-06-03,2026-02-11
+22112,Coventry Street between Wells Street and Dodds Street,90,32,58,-37.8296113,144.9678827,2025-09-03,2025-09-03
+21392,Capel Street between William Street and Victoria Street,89,0,89,-37.8067959,144.9549992,2025-09-03,2025-09-03
+21494,Batman Street between Adderley Street and Spencer Street,88,0,88,-37.8113326,144.949356,2025-09-03,2026-03-05
+20003,Lonsdale Street between Exhibition Street and Russell Street,87,47,40,-37.8105011,144.9683144,2025-09-03,2026-03-31
+20504,Cardigan Street between Victoria Street and Queensberry Street,87,75,12,-37.8057276,144.9645643,2025-09-03,2025-09-03
+21421,Rosslyn Street between King Street and Spencer Street,87,0,87,-37.8087368,144.9504814,2025-09-03,2025-09-03
+22242,Leopold Street between Toorak Road and Domain Road,87,0,87,-37.8361279,144.982966,2025-06-03,2025-09-03
+21755,The Ridgeway between Epsom Road and Cairncross Lane,86,0,86,-37.7943297,144.9256379,2025-10-06,2025-10-06
+22106,Wells Street between Grant Street and Miles Street,86,0,86,-37.8270228,144.9688652,2025-09-03,2026-03-10
+22512,Princes Park Drive between Cemetery Road West and Macpherson Street,86,0,86,-37.7886007,144.9624471,2025-09-03,2025-09-03
+21464,Roden Street between Adderley Street and Spencer Street,85,0,85,-37.8083975,144.9469885,2025-09-03,2025-09-03
+22241,Marne Street between Toorak Road and Domain Road,85,0,85,-37.8361448,144.9839761,2025-06-03,2025-09-03
+22999,Eastwood Street between Smith Street and Rankins Road,85,0,85,-37.7922965,144.9304576,2025-09-03,2025-09-03
+20011,Lonsdale Street between Queen Street and William Street,84,63,21,-37.8133328,144.9586163,2025-09-03,2025-09-03
+21479,Rosslyn Street between Adderley Street and Spencer Street,84,0,84,-37.8097581,144.9483928,2025-09-03,2025-09-03
+20573,Kay Street between Canning Street and Rathdowne Street,83,0,83,-37.7950763,144.9721652,2025-09-03,2025-09-03
+22508,Lygon Street between Princes Street and Macpherson Street,83,0,83,-37.7889225,144.9688488,2025-09-03,2025-09-03
+20001,Lonsdale Street between Spring Street and Exhibition Street,80,56,24,-37.8097424,144.9708657,2025-09-03,2025-09-03
+20780,Palmerston Street between Canning Street and Rathdowne Street,80,0,80,-37.7964168,144.9719171,2025-09-03,2025-09-03
+21122,Blackwood Street between Flemington Road and Courtney Street,79,21,58,-37.801301,144.9550813,2025-06-03,2025-06-03
+21758,Bangalore Street between Epsom Road and Cairncross Lane,79,0,79,-37.7937014,144.9251038,2025-10-06,2025-10-06
+21739,Altona Street between Ormond Street and Kensington Road,77,0,77,-37.7973113,144.9258229,2025-09-03,2025-12-04
+20519,Cardigan Street between Keppel Street and Lytton Street,76,0,76,-37.7943706,144.9665215,2025-09-03,2026-02-18
+21475,Stanley Street between Adderley Street and Spencer Street,76,0,76,-37.8090614,144.9477211,2025-09-03,2025-09-03
+21727,Wolseley Parade between Bellair Street and Derby Street,76,0,76,-37.7962064,144.9294238,2025-09-03,2025-09-03
+21685,Sims Street between Dynon Road and Footscray Road,75,0,75,-37.8027924,144.9097261,2025-09-03,2025-09-03
+21859,Lansdowne Street between Wellington Parade and St Andrews Place,73,0,73,-37.813961,144.977618,2026-02-27,2026-02-27
+22147,Douglas Street between Turner Street and Cook Street,73,0,73,-37.8253229,144.9245089,2025-06-03,2025-09-03
+20956,Howard Street between Victoria Street and Queensberry Street,72,0,72,-37.8044873,144.9538914,2025-06-03,2025-09-03
+21096,Leveson Street between Queensberry Street and Arden Street,72,0,72,-37.8022363,144.9512744,2025-06-03,2025-09-03
+21168,Haines Street between Curzon Street and Abbotsford Street,72,0,72,-37.7985727,144.9475462,2025-06-03,2025-09-03
+21473,Stanley Street between Railway Place and Adderley Street,72,0,72,-37.8101366,144.9459293,2025-09-03,2026-03-16
+21741,Childers Street between Ormond Street and Kensington Road,71,0,71,-37.7988383,144.9224693,2025-09-03,2025-09-03
+22103,Coventry Street between St Kilda Road and Wells Street,71,71,0,-37.8290012,144.9699794,2025-09-03,2025-09-03
+20013,Lonsdale Street between William Street and King Street,70,49,21,-37.8140541,144.9560954,2025-09-03,2025-09-03
+20458,Leicester Street between Queensberry Street and Pelham Street,70,50,20,-37.803069,144.9605202,2025-09-03,2025-09-03
+21141,Villiers Street between Flemington Road and Courtney Street,70,16,54,-37.7995276,144.9530373,2025-06-03,2025-06-03
+21348,Miller Street between Curzon Street and Abbotsford Street,70,0,70,-37.8057657,144.9463121,2025-09-03,2025-12-04
+21180,Harcourt Street between Courtney Street and Flemington Road,69,16,53,-37.7986851,144.9519566,2025-06-03,2026-02-18
+21490,Rosslyn Street between Railway Place and Adderley Street,69,0,69,-37.8107058,144.946448,2025-09-23,2025-09-23
+22425,Flemington Road between Melrose Street and Dryburgh Street,69,0,69,-37.7912792,144.9445862,2025-06-03,2025-06-03
+21124,Wreckyn Street between Flemington Road and Courtney Street,67,15,52,-37.8005326,144.9538943,2025-06-03,2026-03-23
+21761,Bayswater Road between Belmont Road and Westbourne Road,67,0,67,-37.7937768,144.9229509,2025-09-23,2025-09-24
+22008,Whiteman Street between West Gate Freeway and Clarendon Street,67,0,67,-37.8270163,144.9556028,2025-09-03,2025-09-03
+20148,Russell Street between Collins Street and Little Collins Street,66,10,56,-37.8141714,144.9687395,2025-09-03,2025-09-03
+20476,Barry Street between Leicester Street and Pelham Street,66,54,12,-37.8030613,144.9597952,2025-09-03,2025-09-03
+20945,Capel Street between Victoria Street and Queensberry Street,66,19,47,-37.8047226,144.955353,2025-06-03,2025-09-03
+20964,Chetwynd Street between Victoria Street and Queensberry Street,66,0,66,-37.8044218,144.9524051,2025-06-03,2026-02-11
+21864,Grey Street between Powlett Street and Clarendon Street,66,0,66,-37.8117022,144.9844912,2026-02-27,2026-02-27
+22126,Lorimer Street between West Gate Freeway and Hartley Street,66,0,66,-37.8247603,144.9437669,2025-06-03,2025-09-03
+22287,Walsh Street between Acland Street and Clowes Street,66,0,66,-37.8320952,144.9859951,2025-09-03,2025-09-03
+30702,Upfield Railway,66,0,66,-37.7814966,144.9503484,2025-06-03,2025-06-03
+20596,Barkly Street between Nicholson Street and Canning Street,65,0,65,-37.7986013,144.9737665,2025-09-03,2025-09-03
+21041,Munster Terrace between Victoria Street and Queensberry Street,65,0,65,-37.8031826,144.9422738,2025-06-03,2025-09-03
+21433,Roden Street between Spencer Street and King Street,65,0,65,-37.8070068,144.948901,2025-09-03,2025-09-03
+21469,Roden Street between Railway Place and Adderley Street,64,0,64,-37.809561,144.9454445,2025-09-03,2025-09-03
+21695,Gower Street between Macaulay Road and Derby Street,64,0,64,-37.7952736,144.928633,2025-09-03,2025-09-03
+21388,Rosslyn Street between Howard Street and King Street,63,0,63,-37.8076536,144.9526909,2025-09-03,2025-09-03
+22398,Park Street between Oak Street and West Coburg Tramway,63,0,63,-37.7764957,144.9470708,2025-06-03,2025-06-03
+22136,Ingles Street between Turner Street and Lorimer Street,62,0,62,-37.8231518,144.9340968,2025-06-03,2025-06-03
+22913,Bourke Street between Enterprize Way and Cumberland Street,62,43,19,-37.8198641,144.9436362,2025-06-03,2025-06-03
+20516,Cardigan Street between Faraday Street and Elgin Street,61,0,61,-37.7977997,144.9659361,2025-09-03,2025-09-03
+21716,Ormond Street between Bellair Street and Derby Street,61,0,61,-37.7970284,144.929879,2025-09-03,2025-09-03
+22377,The Avenue between MacArthur Road and Gatehouse Street,61,0,61,-37.7910618,144.9576818,2025-06-03,2025-06-03
+22801,Bourke Street between Harbour Esplanade and Enterprize Way,61,29,32,-37.8193362,144.9454936,2025-06-03,2025-09-03
+22262,Domain Street between Toorak Road and Bromby Street,60,0,60,-37.8362387,144.9783864,2025-06-03,2025-06-03
+22380,The Avenue between Leonard Street and Walker Street,60,0,60,-37.7860717,144.9569545,2025-06-03,2025-09-03
+22388,The Avenue between Walker Street and Ievers Street,60,0,60,-37.7831738,144.9571684,2025-06-03,2026-03-10
+20468,Bouverie Street between Lincoln Square North and Grattan Street,59,0,59,-37.8009605,144.9623947,2025-09-23,2025-09-23
+20494,Swanston Street between Elgin Street and College Crescent,59,0,59,-37.7950787,144.964912,2025-09-03,2025-09-03
+22010,Haig Street between Clarendon Street and West Gate Freeway,58,56,2,-37.8274626,144.956662,2025-09-03,2025-09-03
+20758,Dorrit Street between Grattan Street and Faraday Street,56,0,56,-37.7995816,144.9663795,2025-09-03,2025-10-29
+21270,Hardiman Street between Bent Street and Albermarle Street,56,0,56,-37.7957501,144.9342726,2025-09-03,2025-09-03
+22223,Domain Road between Dallas Brooks Drive and Domain Street,56,0,56,-37.833469,144.9774752,2025-06-03,2025-09-03
+22477,St Kilda Road between Commercial Road and Moubray Street,56,0,56,-37.8460645,144.9793178,2025-06-03,2026-02-16
+22788,Neill Street between Rathdowne Street and Canning Street,56,0,56,-37.7940387,144.9723321,2025-09-03,2025-09-03
+21855,St Andrews Place between Lansdowne Street and MacArthur Street,55,0,55,-37.8119565,144.9763626,2025-10-29,2025-11-07
+22290,Airlie Street between Clowes Street and The Righi,55,0,55,-37.8318615,144.986979,2025-06-03,2025-10-29
+20546,Drummond Street between Pelham Street and Grattan Street,54,0,54,-37.8019729,144.9682255,2025-09-03,2025-09-03
+20684,Palmerston Street between Rathdowne Street and Drummond Street,54,0,54,-37.7962121,144.9699401,2025-09-03,2025-09-03
+20928,O'Connell Street between Victoria Street and Queensberry Street,54,0,54,-37.8050348,144.9579875,2025-06-03,2025-09-03
+21844,Kensington Road between Altona Street and Mercantile Parade,54,0,54,-37.796735,144.9231433,2025-09-03,2025-09-03
+22131,Lorimer Street between Boundary Street and Ingles Street,54,0,54,-37.8225949,144.9354769,2025-06-03,2025-09-03
+22462,Dodds Street between Miles Street and Grant Street,54,0,54,-37.8272026,144.967593,2025-09-03,2025-12-29
+20542,Drummond Street between Victoria Street and Queensberry Street,53,0,53,-37.8060885,144.9675086,2025-09-03,2025-09-03
+20773,Cemetery Road East between College Crescent and Lygon Street,53,0,53,-37.7931097,144.9667998,2025-09-03,2025-09-03
+21851,Cathedral Place between Lansdowne Street and Gisborne Street,53,0,53,-37.8108558,144.9768453,2025-11-07,2025-11-07
+22144,Hall Street between Lorimer Street and Turner Street,53,0,53,-37.8222965,144.9267549,2025-06-03,2025-06-03
+22435,Royal Parade between Leonard Street and Walker Street,53,0,53,-37.7866538,144.9592536,2025-06-03,2025-06-03
+22704,St Kilda Road between Anzac Avenue and Coventry Street,53,29,24,-37.8278775,144.971395,2025-09-03,2025-09-03
+20009,Lonsdale Street between Elizabeth Street and Queen Street,52,43,9,-37.8126367,144.9609782,2025-09-03,2025-09-03
+20105,Little Collins Street between King Street and Spencer Street,52,32,20,-37.8177265,144.9549175,2025-09-03,2025-09-03
+20685,Palmerston Street between Drummond Street and Lygon Street,52,0,52,-37.7960667,144.9685782,2025-09-03,2025-09-03
+22078,Moore Street between Southbank Boulevard and Southern Link Road,52,0,52,-37.8245189,144.9656798,2025-06-03,2025-09-03
+22467,St Kilda Road between Dorcas Street and Domain Road,52,0,52,-37.8310867,144.9715826,2025-09-03,2025-09-03
+22740,Millswyn Street between Toorak Road and St Martins Lane,52,0,52,-37.8363631,144.9802294,2025-09-03,2025-09-03
+20544,Drummond Street between Queensberry Street and Pelham Street,51,0,51,-37.8040019,144.9678802,2025-09-03,2025-09-03
+20671,MacArthur Place South between Canning Street and Rathdowne Street,51,0,51,-37.7985322,144.9715762,2025-09-03,2025-09-03
+20752,Argyle Place North between Lygon Street and Cardigan Street,51,34,17,-37.8020064,144.9659321,2025-09-03,2025-09-03
+21061,Arden Street between Curzon Street and Abbotsford Street,51,0,51,-37.8006226,144.9471449,2025-09-03,2025-09-03
+22476,St Kilda Road between Armadale Street and Commercial Road,51,0,51,-37.8426575,144.9780466,2025-06-03,2025-09-03
+22667,Hawke Street between Spencer Street and Miller Street,51,0,51,-37.8063216,144.9477777,2025-09-03,2025-09-03
+20506,Cardigan Street between Queensberry Street and Argyle Place South,50,6,44,-37.8040056,144.9648652,2025-09-03,2025-09-03
+20873,Pelham Street between Bouverie Street and Leicester Street,50,40,10,-37.802235,144.9613827,2025-09-03,2025-09-03
+21504,Adderley Street between La Trobe Street and Jeffcott Street,50,0,50,-37.8129702,144.9497085,2025-09-03,2025-09-03
+21848,Spring Street between Lonsdale Street and Little Lonsdale Street,50,28,22,-37.8088014,144.9718394,2025-06-03,2025-09-03
+22396,Bowen Crescent between Garton Street and Park Street,50,0,50,-37.7806789,144.9628424,2025-06-03,2025-06-03
+20472,Berkeley Street between Queensberry Street and Pelham Street,49,37,12,-37.8030745,144.9590149,2025-09-03,2025-09-03
+20512,Cardigan Street between Argyle Place North and Grattan Street,49,40,9,-37.8013256,144.9653247,2025-09-03,2025-09-03
+20518,Cardigan Street between Elgin Street and Keppel Street,49,0,49,-37.7963768,144.9661795,2025-09-03,2025-09-03
+20589,Canning Street between Kay Street and Neill Street,48,0,48,-37.7943463,144.9734788,2025-09-03,2025-09-03
+20595,Station Street between Palmerston Street and Kay Street,48,0,48,-37.7960277,144.9742137,2025-09-03,2025-09-03
+20670,MacArthur Place North between Canning Street and Rathdowne Street,48,0,48,-37.7981892,144.9716519,2025-09-03,2025-09-03
+20682,Carlton Street between Canning Street and Rathdowne Street,48,0,48,-37.8008787,144.9712287,2025-09-03,2025-09-03
+20806,Pelham Street between Cardigan Street and Swanston Street,48,32,16,-37.8025687,144.9643385,2025-09-03,2025-09-03
+21384,William Street between Rosslyn Street and Victoria Street,48,0,48,-37.8064524,144.9540085,2025-09-03,2025-09-03
+21514,Jeffcott Street between Spencer Street and King Street,48,45,3,-37.8117287,144.9522447,2025-09-03,2025-09-03
+22263,Domain Street between Bromby Street and Domain Road,48,0,48,-37.8344358,144.9787587,2025-06-03,2025-09-03
+22438,Royal Parade between Gatehouse Street and MacArthur Road,48,0,48,-37.7910385,144.9586074,2025-06-03,2025-06-03
+23247,Queen Street between Therry Street and Victoria Street,48,0,48,-37.806967,144.958038,2025-06-03,2025-09-03
+20710,Faraday Street between Rathdowne Street and Drummond Street,47,0,47,-37.7989039,144.9695312,2025-09-03,2025-09-03
+20751,Argyle Place South between Lygon Street and Cardigan Street,47,39,8,-37.8034392,144.9656772,2025-09-03,2025-09-03
+21115,Elizabeth Street between Queensberry Street and Pelham Street,47,44,3,-37.8029477,144.9579415,2025-09-03,2025-09-03
+21376,Eades Place between Stanley Street and Roden Street,47,0,47,-37.806212,144.951031,2025-09-03,2025-09-03
+21459,Abbotsford Street between Ireland Street and Spencer Street,47,0,47,-37.8067043,144.9444697,2025-09-03,2025-09-03
+21845,Kensington Road between Mercantile Parade and Hobsons Road,47,0,47,-37.7978387,144.9212073,2025-09-03,2025-09-03
+22159,Salmon Street between Turner Street and Lorimer Street,47,0,47,-37.8229329,144.921273,2025-06-03,2025-06-03
+22382,Walker Street between Royal Parade and The Avenue,47,0,47,-37.7846193,144.9581965,2025-06-03,2026-02-18
+20110,Collins Street between Russell Street and Swanston Street,46,35,11,-37.8150804,144.9678863,2025-09-03,2025-09-03
+20651,Pitt Street between Canning Street and Rathdowne Street,46,0,46,-37.7957537,144.9720693,2025-09-03,2025-09-03
+20939,Cobden Street between Princess Street and Queensberry Street,46,44,2,-37.8046234,144.9573532,2025-06-03,2025-06-03
+20992,Errol Street between Victoria Street and Queensberry Street,46,29,17,-37.8040389,144.9494577,2025-06-03,2025-09-03
+21113,Elizabeth Street between Victoria Street and Queensberry Street,46,43,3,-37.805028,144.9589533,2025-09-03,2025-09-03
+21556,Pelham Street between Rathdowne Street and Drummond Street,46,44,2,-37.8030488,144.9687914,2025-09-03,2026-02-18
+21963,Wellington Parade between Clarendon Street and Jolimont Road,46,0,46,-37.8158973,144.9808034,2025-11-07,2025-11-07
+22117,Coventry Street between Dodds Street and Sturt Street,46,27,19,-37.8301239,144.9661524,2025-09-03,2025-09-03
+22148,Turner Street between Salmon Street and Douglas Street,46,0,46,-37.8238446,144.9229894,2025-06-03,2025-06-03
+22308,Commercial Road between St Kilda Road and Punt Road,46,34,12,-37.8450356,144.9804212,2025-06-03,2025-09-03
+22967,Bellair Street between Wight Street and McMeikan Street,46,0,46,-37.7926862,144.9299851,2025-09-03,2025-10-29
+20522,Lygon Street between Victoria Street and Queensberry Street,45,38,7,-37.8059598,144.966037,2025-09-03,2025-10-29
+20673,Faraday Street between Canning Street and Rathdowne Street,45,0,45,-37.7990939,144.9714146,2025-09-03,2025-09-03
+21229,Carroll Street between Canning Street and Erskine Street,45,0,45,-37.7955854,144.9457974,2025-06-03,2025-06-03
+21557,Pelham Street between Drummond Street and Lygon Street,45,40,5,-37.8028873,144.9672995,2025-09-03,2025-09-03
+22474,St Kilda Road between Slater Street and Armadale Street,45,0,45,-37.8400407,144.9770999,2025-06-03,2025-09-03
+22973,Bellair Street between Anthony Street and Racecourse Road,45,0,45,-37.7890635,144.9290974,2025-09-23,2025-09-24
+20464,Bouverie Street between Queensberry Street and Lincoln Square South,44,44,0,-37.8036758,144.9619,2025-09-03,2025-09-03
+20532,Lygon Street between Grattan Street and Faraday Street,44,35,9,-37.7997691,144.9670944,2025-09-03,2025-11-17
+21503,Adderley Street between Jeffcott Street and Batman Street,44,0,44,-37.8121918,144.9488153,2025-09-03,2025-09-03
+21705,Bellair Street between Tennyson Street and Arden Street,44,0,44,-37.7980692,144.9315951,2025-09-03,2025-09-03
+21733,Tennyson Street between Derby Street and Altona Street,44,0,44,-37.7988796,144.9285386,2025-09-03,2025-09-03
+21749,Kensington Road between Derby Street and Altona Street,44,0,44,-37.795385,144.9254824,2025-09-03,2025-09-03
+21919,George Street between Hoddle Street and Simpson Street,44,0,44,-37.8156937,144.9891771,2026-02-27,2026-02-27
+21931,George Street between Powlett Street and Clarendon Street,44,0,44,-37.8151015,144.9840137,2026-03-16,2026-03-16
+22090,Wadey Street between St Kilda Road and Wells Street,44,0,44,-37.8260972,144.9701287,2025-09-03,2025-09-03
+22182,Queens Bridge Street between Power Street and Kings Way,44,36,8,-37.8243668,144.9604805,2025-09-03,2025-09-03
+22356,Fitzgibbon Street between Morrah Street and Bayles Street,44,0,44,-37.7949865,144.9568941,2025-06-03,2025-06-03
+22969,Bellair Street between McMeikan Street and Coote Street,44,0,44,-37.7912553,144.9296372,2025-09-03,2025-09-03
+23006,Hopetoun Street between Epsom Road and McCracken Street,44,0,44,-37.7918472,144.9268159,2025-09-03,2025-09-03
+23023,McConnell Street between Coote Street and McMeikan Street,44,0,44,-37.7913794,144.9287038,2025-09-03,2025-09-03
+20118,Collins Street between William Street and King Street,43,31,12,-37.8179653,144.9579345,2025-09-03,2026-03-12
+20683,Carlton Street between Nicholson Street and Canning Street,43,0,43,-37.8010927,144.9732936,2025-09-03,2025-09-03
+20812,Faraday Street between Cardigan Street and Swanston Street,43,28,15,-37.7984228,144.9650954,2025-09-03,2025-09-03
+21026,Dryburgh Street between Victoria Street and Queensberry Street,43,0,43,-37.803396,144.9433832,2025-06-03,2025-09-03
+21690,Henry Street between Macaulay Road and Derby Street,43,0,43,-37.7949205,144.927801,2025-09-03,2025-09-03
+21740,Ormond Street between Derby Street and Altona Street,43,0,43,-37.7981372,144.9279873,2025-09-03,2025-09-03
+23322,Docklands Drive between Docklands Drive and Western Link Road,43,0,43,-37.8168736,144.9348602,2025-06-03,2025-09-03
+20453,Leicester Street between Victoria Street and Berkeley Street,42,7,35,-37.805707,144.9600521,2025-09-03,2025-09-03
+20474,Berkeley Street between Pelham Street and Grattan Street,42,37,5,-37.8009145,144.9586458,2025-09-03,2025-09-03
+20973,Queensberry Street between Howard Street and Chetwynd Street,42,0,42,-37.8034508,144.9533541,2025-06-03,2025-06-03
+21166,Haines Street between Abbotsford Street and Dryburgh Street,42,0,42,-37.7983359,144.9452972,2025-06-03,2025-09-03
+21257,Flemington Road between Gatehouse Street and Abbotsford Street,42,0,42,-37.7954144,144.9498185,2025-06-03,2025-09-03
+21265,Hardiman Street between Albermarle Street and Eastwood Street,42,0,42,-37.7955473,144.9324129,2025-09-03,2025-09-03
+22384,Ievers Street between Royal Parade and The Avenue,42,0,42,-37.7816229,144.9585199,2025-06-03,2025-06-03
+22387,Royal Parade between Ievers Street and Walker Street,42,0,42,-37.7832494,144.9597459,2025-06-03,2025-06-03
+22501,Nicholson Street between Victoria Street and Carlton Street,42,6,36,-37.803449,144.9738338,2025-09-03,2025-09-03
+22845,Speakmen Street between Stockmans Way and Smithfield Road,42,0,42,-37.7942436,144.9162007,2025-09-23,2025-09-24
+22964,Barnett Street between Robertson Street and Macaulay Road,42,0,42,-37.7936968,144.9320182,2025-09-03,2025-09-03
+20548,Drummond Street between Grattan Street and Faraday Street,41,0,41,-37.7998123,144.9686091,2025-09-03,2025-09-03
+20898,Albert Street between Clarendon Street and Eades Street,41,0,41,-37.8102583,144.9820163,2026-02-16,2026-02-16
+21649,A'Beckett Street between Elizabeth Street and Queen Street,41,19,22,-37.8096095,144.9595988,2025-09-03,2025-09-03
+22826,Grant Street between Dodds Street and Sturt Street,41,3,38,-37.8259618,144.9672985,2025-09-03,2025-09-03
+20616,Faraday Street between Nicholson Street and Canning Street,40,0,40,-37.7993677,144.9738452,2025-09-03,2025-09-03
+20640,Drummond Street between Palmerston Street and Princes Street,40,0,40,-37.793344,144.9697156,2025-09-03,2025-09-03
+20893,Albert Street between Lansdowne Street and Eades Street,40,0,40,-37.81,144.9796807,2026-02-16,2026-02-16
+21301,Arden Street between Fogarty Street and Langford Street,40,0,40,-37.7997232,144.9385456,2025-06-03,2025-06-03
+21385,William Street between Capel Street and Rosslyn Street,40,0,40,-37.8073248,144.9543951,2025-09-03,2025-09-03
+21470,Hawke Street between Railway Place and Adderley Street,40,0,40,-37.809178,144.9447252,2025-09-03,2025-09-03
+22082,Grant Street between St Kilda Road and Wells Street,40,39,1,-37.8251817,144.9699804,2025-09-03,2025-09-03
+22281,Anderson Street between Fairlie Court and Clowes Street,40,0,40,-37.8315585,144.9842253,2025-06-03,2025-09-03
+22375,Cemetery Road West between Royal Parade and College Crescent,40,0,40,-37.7911577,144.9602006,2025-06-03,2025-06-03
+22478,St Kilda Road between Moubray Street and High Street,40,0,40,-37.8487108,144.9802883,2025-06-03,2025-09-03
+23020,Market Street between Liddy Street and Deveney Street,40,0,40,-37.7899561,144.9269633,2025-09-03,2025-09-03
+21237,Brougham Street between Abbotsford Street and Dryburgh Street,39,0,39,-37.7937623,144.9458395,2025-06-03,2025-09-03
+21405,Walsh Street between Milton Street and King Street,39,0,39,-37.8083146,144.9530464,2025-09-03,2025-09-03
+22511,Garton Street between Macpherson Street and Bowen Crescent,39,0,39,-37.7836134,144.9637429,2025-06-03,2025-09-03
+22708,Domain Road between St Kilda Road and Dallas Brooks Drive,39,0,39,-37.8331694,144.9751053,2025-09-03,2025-09-03
+22802,Batmans Hill Drive between Bourke Street and Collins Street,39,26,13,-37.8194033,144.9485527,2025-06-03,2025-06-03
+20034,Little Lonsdale Street between Spring Street and Exhibition Street,38,33,5,-37.8087812,144.9703741,2025-09-03,2025-09-03
+20046,Little Lonsdale Street between William Street and King Street,38,35,3,-37.8131113,144.9555413,2025-09-03,2025-09-03
+20170,Queen Street between Flinders Street and Flinders Lane,38,34,4,-37.8183127,144.96223,2025-09-03,2025-09-03
+20654,Elgin Street between Canning Street and Rathdowne Street,38,0,38,-37.7976077,144.9717638,2025-09-03,2025-09-03
+21361,Spencer Street between Hawke Street and Abbotsford Street,38,0,38,-37.8066489,144.9460472,2025-09-03,2025-09-03
+21373,Roden Street between King Street and Eades Place,38,0,38,-37.8059215,144.9502959,2025-09-03,2025-12-04
+21910,Hotham Street between Hoddle Street and Simpson Street,38,0,38,-37.8145475,144.9893798,2026-03-16,2026-03-16
+22121,Sturt Street between Southbank Boulevard and Grant Street,38,35,3,-37.8249639,144.966914,2025-09-03,2025-09-03
+22336,Benjamin Street between Story Street and Morrah Street,38,0,38,-37.7961808,144.9554575,2025-06-03,2025-06-03
+23025,McConnell Street between McMeikan Street and Wight Street,38,0,38,-37.7928489,144.9288672,2025-09-03,2025-09-03
+23069,Rankins Road between Smith Street and Robertson Street,38,0,38,-37.792133,144.9313731,2025-09-03,2025-09-03
+23096,Smithfield Road between Racecourse Road and Epsom Road,38,0,38,-37.7883387,144.9241584,2025-10-06,2025-10-06
+20502,Keppel Street between Cardigan Street and Swanston Street,37,0,37,-37.794776,144.9657593,2025-09-03,2025-09-03
+20538,Lygon Street between Palmerston Street and Lytton Street,37,0,37,-37.7951896,144.9679128,2025-09-03,2025-09-03
+20639,Rathdowne Street between Neill Street and Princes Street,37,0,37,-37.7936704,144.9711911,2025-09-03,2025-10-29
+22046,Balston Street between City Road and Kavanagh Street,37,0,37,-37.825556,144.9616044,2025-09-03,2025-09-03
+22051,Kavanagh Street between Power Street and Balston Street,37,0,37,-37.8253843,144.9627907,2025-09-03,2025-09-03
+22700,St Kilda Road between Grant Street and Wadey Street,37,19,18,-37.8254059,144.9710946,2025-09-03,2025-09-03
+22984,Collett Street between Smith Street and Parsons Street,37,0,37,-37.7908159,144.9333487,2025-09-03,2025-09-03
+23030,McCracken Street between McMeikan Street and Wight Street,37,0,37,-37.7928785,144.927731,2025-09-03,2025-09-03
+20038,Little Lonsdale Street between Russell Street and Swanston Street,36,0,36,-37.810195,144.9655256,2025-09-03,2025-09-03
+20084,Bourke Street between Elizabeth Street and Queen Street,36,25,11,-37.8146026,144.9619156,2025-09-03,2025-09-03
+20813,Faraday Street between Lygon Street and Cardigan Street,36,0,36,-37.798568,144.9665505,2025-09-03,2025-09-03
+21044,Dryburgh Street between Queensberry Street and Arden Street,36,0,36,-37.8014112,144.9438028,2025-06-03,2025-06-03
+21063,Baillie Street between Curzon Street and Abbotsford Street,36,0,36,-37.8014184,144.947364,2025-06-03,2025-06-03
+21382,Howard Street between Rosslyn Street and William Street,36,0,36,-37.8067516,144.9534934,2025-09-03,2025-09-03
+22118,Sturt Street between Miles Street and Coventry Street,36,35,1,-37.8292059,144.9656304,2025-09-03,2025-09-03
+22330,Fitzgibbon Street between Story Street and Morrah Street,36,0,36,-37.7963489,144.9567191,2025-06-03,2025-09-03
+23004,Gordon Crescent between Market Street and McCracken Street,36,0,36,-37.7908772,144.9268951,2025-09-03,2025-09-03
+23028,McCracken Street between Market Street and Gordon Crescent,36,0,36,-37.7903098,144.9277971,2025-09-03,2025-09-03
+20114,Collins Street between Elizabeth Street and Queen Street,35,20,15,-37.8166496,144.962499,2025-09-03,2025-09-03
+20175,Queen Street between Little Bourke Street and Lonsdale Street,35,26,9,-37.8135594,144.9600526,2025-09-03,2026-01-02
+21015,Queensberry Street between Curzon Street and Abbotsford Street,35,0,35,-37.8026671,144.9466619,2025-06-03,2025-09-03
+21116,O'Connell Street between Queensberry Street and Peel Street,35,0,35,-37.8031008,144.9570853,2025-06-03,2025-09-03
+22077,Kavanagh Street between Southbank Boulevard and Power Street,35,0,35,-37.8239485,144.9644518,2025-09-03,2025-09-03
+22150,Vegemite Way between Salmon Street and Douglas Street,35,0,35,-37.8275096,144.9239136,2025-06-03,2025-06-03
+22503,Bouverie Street between Lincoln Square South and Pelham Street,35,35,0,-37.802747,144.9620787,2025-09-03,2025-09-03
+22824,Grant Street between Wells Street and Dodds Street,35,0,35,-37.8255385,144.9687281,2025-09-03,2025-09-03
+22959,Anthony Street between Bellair Street and McCracken Street,35,0,35,-37.7897725,144.9285716,2025-09-03,2025-09-03
+22986,Collett Street between Parsons Street and Racecourse Road,35,0,35,-37.7893232,144.9336487,2025-09-03,2025-09-03
+23101,Stubbs Street between Smith Street and Robertson Street,35,0,35,-37.7925225,144.9353525,2025-09-03,2025-09-03
+20455,Leicester Street between Berkeley Street and Queensberry Street,34,8,26,-37.8047182,144.9602148,2025-09-03,2025-09-03
+20501,Keppel Street between Lygon Street and Palmerston Street,34,0,34,-37.796418,144.9670734,2025-09-03,2025-09-03
+20974,Queensberry Street between Chetwynd Street and Leveson Street,34,0,34,-37.8033136,144.9518569,2025-06-03,2025-06-03
+21031,Stawell Street between Victoria Street and Queensberry Street,34,0,34,-37.803442,144.9428215,2025-09-03,2025-09-03
+21587,Albert Street between Powlett Street and Clarendon Street,34,0,34,-37.8105364,144.9848051,2026-01-15,2026-01-22
+21672,Lloyd Street between Dynon Road and South Kensington Railway,34,0,34,-37.8018428,144.9310034,2025-09-03,2025-09-03
+22050,City Road between Power Street and Balston Street,34,32,2,-37.8246129,144.9616374,2025-09-03,2025-09-03
+22378,Leonard Street between Royal Parade and The Avenue,34,0,34,-37.7876162,144.957987,2025-06-03,2025-06-03
+22479,High Street between St Kilda Road and Punt Road,34,0,34,-37.8503618,144.9824123,2025-06-03,2025-06-03
+22962,Barnett Street between Smith Street and Robertson Street,34,0,34,-37.7921981,144.9322413,2025-09-03,2025-09-03
+20149,Russell Street between Little Collins Street and Bourke Street,33,22,11,-37.8133705,144.9683706,2025-09-03,2026-01-02
+20151,Russell Street between Little Bourke Street and Lonsdale Street,33,7,26,-37.811352,144.9674454,2025-09-03,2025-09-03
+20174,Queen Street between Bourke Street and Little Bourke Street,33,23,10,-37.8143719,144.9604291,2025-09-03,2025-09-03
+20897,Eades Street between Victoria Parade and Albert Street,33,0,33,-37.8095643,144.9810753,2025-12-18,2025-12-18
+20931,Cobden Street between Victoria Street and Princess Street,33,23,10,-37.8054197,144.9572361,2025-06-03,2026-01-28
+20994,Victoria Street between Errol Street and Curzon Street,33,28,5,-37.8050064,144.9485598,2025-06-03,2025-06-03
+21790,Gatehouse Drive between The Crescent and Stockmans Way,33,0,33,-37.7928682,144.9194777,2025-09-23,2025-09-24
+22053,Balston Street between Kavanagh Street and Southern Link Road,33,0,33,-37.826292,144.9626164,2025-09-03,2025-09-03
+22087,St Kilda Road between Yarra River and Southbank Boulevard,33,14,19,-37.8219702,144.9694828,2025-09-03,2025-10-16
+22124,Hartley Street between Lorimer Street and West Gate Freeway,33,0,33,-37.8243966,144.9402659,2025-09-03,2025-09-03
+22258,Millswyn Street between Domain Road and St Martins Lane,33,0,33,-37.8346065,144.9805793,2025-09-03,2025-09-03
+22452,Harbour Esplanade between Bourke Street and La Trobe Street,33,7,26,-37.8166527,144.9457102,2025-06-03,2025-09-03
+22608,Royal Parade between Morrah Street and Story Street,33,0,33,-37.796471,144.9579482,2025-06-03,2025-06-03
+22661,Chetwynd Street between Stanley Street and Victoria Street,33,0,33,-37.8059848,144.9521285,2025-09-03,2025-09-03
+22982,Collett Street between Robertson Street and Smith Street,33,0,33,-37.792301,144.9330725,2025-09-03,2025-09-03
+22993,Eastwood Street between Racecourse Road and Parsons Street,33,0,33,-37.7890106,144.9296727,2025-09-03,2025-09-03
+20048,Little Lonsdale Street between King Street and Spencer Street,32,0,32,-37.8138142,144.9530196,2025-06-03,2025-09-03
+20152,Russell Street between Lonsdale Street and Little Lonsdale Street,32,27,5,-37.8103233,144.9669717,2025-09-03,2025-09-03
+20171,Queen Street between Flinders Lane and Collins Street,32,13,19,-37.8174227,144.9618064,2025-09-03,2025-09-03
+20176,Queen Street between Lonsdale Street and Little Lonsdale Street,32,13,19,-37.8123938,144.9595054,2025-09-03,2025-09-03
+20497,Palmerston Street between Lygon Street and Keppel Street,32,0,32,-37.7959115,144.9671882,2025-09-03,2025-09-03
+21227,Erskine Street between Dryburgh Street and Melrose Street,32,0,32,-37.7947012,144.9437647,2025-06-03,2025-06-03
+21278,Albermarle Street between Chelmsford Street and Hardiman Street,32,0,32,-37.7960974,144.9332559,2025-09-03,2025-09-03
+21330,Anderson Street between Miller Street and Victoria Street,32,0,32,-37.8047828,144.9420019,2025-09-03,2025-09-03
+21461,Hawke Street between Ireland Street and Spencer Street,32,0,32,-37.8075836,144.9464096,2025-12-04,2025-12-04
+21609,MacKenzie Street between Victoria Street and Russell Street,32,30,2,-37.8075315,144.9667449,2025-09-03,2025-11-21
+21890,Gipps Street between Powlett Street and Clarendon Street,32,0,32,-37.8128537,144.9843629,2026-02-16,2026-02-16
+22252,Mason Street between Park Street and Randall Place,32,0,32,-37.8363737,144.9809495,2025-11-20,2025-11-20
+22268,Clowes Street between Anderson Street and Walsh Street,32,0,32,-37.8306206,144.9853949,2025-06-03,2025-09-03
+22348,Wimble Street between Morrah Street and Park Drive,32,0,32,-37.7949501,144.9558733,2025-06-03,2025-06-03
+22507,Faraday Street between Drummond Street and Lygon Street,32,0,32,-37.798761,144.9681184,2025-09-03,2025-09-03
+22599,College Crescent between Royal Parade and Cemetery Road West,32,0,32,-37.7928296,144.9592261,2025-06-03,2025-06-03
+22752,Pasley Street between Pasley Street North and Pasley Street South,32,0,32,-37.8420575,144.9845792,2025-06-03,2025-06-03
+20078,Bourke Street between Exhibition Street and Russell Street,31,24,7,-37.8123777,144.9695669,2025-09-03,2025-09-03
+20106,Collins Street between Spring Street and Exhibition Street,31,19,12,-37.813783,144.9723198,2025-09-03,2026-01-02
+20561,Rathdowne Street between Carlton Street and Faraday Street,31,0,31,-37.7998033,144.9701344,2025-09-03,2025-09-03
+21455,Ireland Street between Hawke Street and Abbotsford Street,31,0,31,-37.8075684,144.9451335,2025-09-03,2025-10-29
+21573,Albert Street between Hoddle Street and Simpson Street,31,0,31,-37.8111116,144.9898266,2025-12-18,2025-12-18
+21599,Victoria Street between La Trobe Street and Rathdowne Street,31,30,1,-37.8073556,144.9697335,2025-09-03,2026-03-10
+21652,Laurens Street between Miller Street and Queensberry Street,31,0,31,-37.8039046,144.9413335,2025-06-03,2025-09-03
+21866,Grey Street between Simpson Street and Powlett Street,31,0,31,-37.811927,144.9871521,2026-02-27,2026-02-27
+21902,Clarendon Street between Hotham Street and Gipps Street,31,0,31,-37.8132378,144.9830637,2025-12-18,2025-12-18
+22284,Acland Street between Anderson Street and Walsh Street,31,0,31,-37.8333566,144.9847434,2025-06-03,2025-09-03
+22473,Slater Street from St Kilda Road,31,0,31,-37.83884,144.9775158,2025-06-03,2025-06-03
+22504,Bouverie Street between Pelham Street and Lincoln Square North,31,11,20,-37.8019504,144.9622181,2025-09-03,2025-09-03
+22716,Anderson Street between Clowes Street and St Leonards Court,31,0,31,-37.8298846,144.9845593,2025-09-03,2025-09-03
+22932,Cade Way between Garrard Street and Garrard Street,31,0,31,-37.777619,144.9394618,2025-06-03,2025-09-03
+23010,Lambeth Street between Racecourse Road and Parsons Street,31,0,31,-37.7893781,144.9344526,2025-09-03,2025-09-03
+23225,Waterfront Way between Footscray Road and Docklands Drive,31,10,21,-37.8129437,144.939006,2025-06-03,2025-09-03
+20080,Bourke Street between Russell Street and Swanston Street,30,12,18,-37.8130165,144.9672901,2025-06-03,2025-09-03
+20137,Flinders Lane between King Street and Spencer Street,30,26,4,-37.8197553,144.9558331,2025-09-03,2025-09-03
+20145,Exhibition Street between Little Lonsdale Street and La Trobe Street,30,17,13,-37.8086907,144.9690216,2025-09-03,2025-09-03
+20558,Rathdowne Street between Pelham Street and Grattan Street,30,28,2,-37.8021095,144.9697076,2025-09-03,2025-09-03
+20621,Kay Street between Nicholson Street and Station Street,30,0,30,-37.7953649,144.9748038,2025-09-03,2025-09-03
+21450,Adderley Street between Hawke Street and Abbotsford Street,30,0,30,-37.8081579,144.9445559,2025-09-03,2025-09-03
+21925,George Street between Simpson Street and Powlett Street,30,0,30,-37.8154541,144.9868386,2026-03-16,2026-03-16
+22110,Dodds Street between Miles Street and Coventry Street,30,0,30,-37.8292562,144.9669487,2025-09-03,2025-09-03
+22149,Salmon Street between Cook Street and Turner Street,30,0,30,-37.8264144,144.9223876,2025-06-03,2025-09-03
+22436,The Avenue between Leonard Street and MacArthur Road,30,0,30,-37.788402,144.9571202,2025-06-03,2025-06-03
+22475,Armadale Street from St Kilda Road,30,0,30,-37.841139,144.9783262,2025-06-03,2025-06-03
+22819,Collins Street between Spencer Street and Batmans Hill Drive,30,5,25,-37.8199204,144.9511152,2025-06-03,2025-09-03
+22960,Barnett Street between Parsons Street and Smith Street,30,0,30,-37.7907448,144.9325166,2025-09-03,2025-09-03
+23019,Market Street between Epsom Road and Liddy Street,30,0,30,-37.7907733,144.9256444,2025-09-03,2025-09-03
+23149,Sutton Street between Boundary Road and Western Link Road,30,0,30,-37.7920572,144.9384295,2025-06-03,2025-09-03
+20022,La Trobe Street between Swanston Street and Elizabeth Street,29,15,14,-37.8099617,144.9625695,2025-09-03,2026-02-02
+20135,Flinders Lane between William Street and King Street,29,22,7,-37.8190254,144.9583484,2025-09-03,2026-03-11
+20530,Lygon Street between Argyle Place North and Grattan Street,29,20,9,-37.8014576,144.9668323,2025-09-03,2025-09-03
+20779,Palmerston Street between Station Street and Canning Street,29,0,29,-37.7966134,144.9736269,2025-09-03,2025-09-03
+20891,Albert Street between Morrison Place and Lansdowne Street,29,0,29,-37.8097315,144.9773455,2026-01-15,2026-01-15
+20990,Queensberry Street between Leveson Street and Errol Street,29,16,13,-37.8031435,144.9504821,2025-06-03,2025-06-03
+21105,Howard Street between Queensberry Street and Courtney Street,29,0,29,-37.8028803,144.9541593,2025-06-03,2026-03-31
+21192,Molesworth Street between Harker Street and Abbotsford Street,29,0,29,-37.7975053,144.9478383,2025-06-03,2025-09-03
+21664,Bruce Street between Elizabeth Street and Barrett Street,29,0,29,-37.7982809,144.9339377,2025-09-03,2025-09-03
+23047,Nottingham Street between Racecourse Road and Parsons Street,29,0,29,-37.7892381,144.9328516,2025-09-03,2025-09-03
+23098,Stubbs Street between Racecourse Road and Parsons Street,29,0,29,-37.7895681,144.935924,2025-09-03,2025-09-03
+23256,Docklands Drive between Pearl River Road and Docklands Drive,29,0,29,-37.8153126,144.9364787,2025-06-03,2025-06-03
+20103,Little Collins Street between William Street and King Street,28,20,8,-37.8168612,144.9578281,2025-09-03,2026-03-31
+20889,Albert Street between Nicholson Street and Gisborne Street,28,0,28,-37.8093895,144.9742386,2026-02-16,2026-02-18
+21007,Victoria Street between Curzon Street and Abbotsford Street,28,0,28,-37.8047799,144.9465431,2025-06-03,2025-10-29
+21299,Arden Street between Laurens Street and Fogarty Street,28,0,28,-37.7999522,144.9407292,2025-06-03,2025-06-03
+21483,Dudley Street between Adderley Street and Spencer Street,28,0,28,-37.8105141,144.9489592,2025-09-03,2025-09-03
+21501,Jeffcott Street between Adderley Street and Spencer Street,28,0,28,-37.812341,144.9501301,2025-09-03,2025-09-03
+21686,Kensington Road between Macaulay Road and Derby Street,28,0,28,-37.7945871,144.9268704,2025-09-03,2025-09-03
+21836,Wakefield Street between Mercantile Parade and Fairbairn Drive,28,0,28,-37.797096,144.9208303,2025-09-03,2025-09-03
+21932,Clarendon Street between George Street and Hotham Street,28,0,28,-37.8144145,144.9828486,2025-12-04,2025-12-04
+21959,Vale Street between Wellington Parade South and Vale Street South,28,0,28,-37.8183507,144.9877633,2026-02-27,2026-02-27
+22000,Victoria Parade between Hoddle Street and Simpson Street,28,0,28,-37.8099164,144.989896,2026-02-16,2026-02-16
+22227,Domain Road between Millswyn Street and Park Street,28,0,28,-37.8339629,144.9814182,2025-06-03,2026-01-21
+22273,Walsh Street between Clowes Street and Alexandra Avenue,28,0,28,-37.8300886,144.9863988,2025-09-03,2025-09-03
+22466,St Kilda Road between Southbank Boulevard and Grant Street,28,7,21,-37.8241542,144.9706242,2025-09-03,2025-09-03
+22520,Bent Street between Chelmsford Street and Hardiman Street,28,0,28,-37.7962636,144.9352003,2025-06-03,2025-06-03
+23103,Stubbs Street between Robertson Street and Macaulay Road,28,0,28,-37.7939992,144.9350391,2025-09-03,2025-09-03
+23311,Collins Street between Merchant Street and Bourke Street,28,23,5,-37.8211523,144.943549,2025-06-03,2025-06-03
+20049,Little Bourke Street between Spring Street and Exhibition Street,27,21,6,-37.8107028,144.9714003,2025-09-03,2025-09-03
+20061,Little Bourke Street between William Street and King Street,27,20,7,-37.8149717,144.9567662,2025-09-03,2026-03-31
+20065,Bourke Street between Spring Street and Exhibition Street,27,19,8,-37.8118118,144.9714779,2025-09-03,2025-09-03
+20101,Little Collins Street between Queen Street and William Street,27,18,9,-37.816289,144.9599397,2025-06-03,2026-02-02
+20112,Collins Street between Swanston Street and Elizabeth Street,27,20,7,-37.8159556,144.9649078,2025-09-03,2025-09-03
+20224,Flinders Street between King Street and Spencer Street,27,25,2,-37.8206794,144.9563147,2025-09-03,2025-10-20
+20509,Cardigan Street between Pelham Street and Argyle Place North,27,20,7,-37.8022811,144.9651739,2025-09-03,2025-09-03
+20524,Lygon Street between Queensberry Street and Argyle Place South,27,11,16,-37.8041663,144.9663491,2025-09-03,2025-10-29
+20556,Rathdowne Street between Queensberry Street and Pelham Street,27,20,7,-37.8041182,144.9693334,2025-09-03,2025-09-03
+20950,Queensberry Street between Capel Street and Howard Street,27,0,27,-37.8036249,144.9548086,2025-06-03,2025-06-03
+21305,Langford Street between Arden Street and Green Street,27,0,27,-37.7988661,144.9372601,2025-06-03,2025-09-03
+21329,Macaulay Road between Haines Street and Fogarty Street,27,0,27,-37.7982638,144.9420732,2025-06-03,2025-06-03
+21375,King Street between Stanley Street and Roden Street,27,0,27,-37.8067575,144.9503686,2025-09-03,2025-09-03
+21788,Matthews Mews from Flockhart Street,27,0,27,-37.7946535,144.9206913,2025-09-03,2025-09-03
+21972,Jolimont Road between Brunton Avenue and Wellington Parade South,27,0,27,-37.8174628,144.9788415,2026-01-15,2026-01-15
+22107,Miles Street between Wells Street and Dodds Street,27,0,27,-37.828618,144.967813,2025-09-03,2025-09-03
+22413,Manningham Street between Southgate Street and Church Street,27,0,27,-37.7880464,144.9427528,2025-06-03,2025-06-03
+22434,Royal Parade between MacArthur Road and Leonard Street,27,0,27,-37.7884556,144.9590807,2025-06-03,2025-06-03
+22965,Bellair Street between Macaulay Road and Wight Street,27,0,27,-37.7937742,144.9302829,2025-09-03,2025-09-03
+22995,Eastwood Street between Parsons Street and Mulgrave Street,27,0,27,-37.7901284,144.9299451,2025-09-03,2025-09-03
+23014,Lambeth Street between Smith Street and Robertson Street,27,0,27,-37.7924017,144.9339126,2025-09-03,2025-09-03
+23224,Pearl River Road between Footscray Road and Docklands Drive,27,17,10,-37.8132686,144.9368491,2025-06-03,2025-06-03
+20044,Little Lonsdale Street between Queen Street and William Street,26,9,17,-37.8123362,144.9581772,2025-09-03,2025-09-03
+20059,Little Bourke Street between Queen Street and William Street,26,6,20,-37.8143428,144.9589713,2025-09-03,2025-09-03
+21413,Dudley Street between King Street and Spencer Street,26,21,5,-37.8096349,144.9512238,2025-09-03,2025-10-09
+21567,Morrison Place between Victoria Parade and Albert Street,26,0,26,-37.8090398,144.976665,2025-12-18,2025-12-18
+21857,Lansdowne Street between St Andrews Place and Cathedral Place,26,0,26,-37.8115532,144.9780826,2025-10-27,2025-10-30
+21860,Clarendon Street between Grey Street and Albert Street,26,0,26,-37.811012,144.9834498,2025-12-04,2025-12-04
+21937,Clarendon Street between Wellington Parade and George Street,26,0,26,-37.8154281,144.9826734,2025-12-04,2025-12-04
+22096,Dorcas Street between Wells Street and Dodds Street,26,0,26,-37.8307079,144.9682631,2025-09-03,2025-09-03
+22304,Pasley Street South between Punt Road and Pasley Street,26,0,26,-37.8429745,144.9849884,2025-06-03,2025-06-03
+22445,Siddeley Street between Spencer Street and Wurundjeri Way,26,0,26,-37.822117,144.9538967,2025-09-03,2025-09-03
+22469,Dallas Brooks Drive between Domain Road and Birdwood Avenue,26,0,26,-37.8322197,144.9765153,2025-06-03,2025-09-03
+22807,Bayswater Road between Epsom Road and Belmont Road,26,0,26,-37.7927287,144.9249209,2025-10-06,2025-10-09
+22886,Henry Street between Derby Street and Altona Street,26,0,26,-37.795895,144.9261747,2025-10-27,2025-10-27
+20086,Bourke Street between Queen Street and William Street,25,9,16,-37.8154186,144.9590553,2025-09-03,2025-09-03
+20108,Collins Street between Exhibition Street and Russell Street,25,11,14,-37.8144689,144.9699895,2025-09-03,2025-09-03
+20116,Collins Street between Queen Street and Market Street,25,18,7,-37.817152,144.9608276,2025-09-03,2025-12-29
+20173,Queen Street between Little Collins Street and Bourke Street,25,17,8,-37.8155068,144.9609494,2025-09-03,2025-09-03
+20839,Lincoln Square North between Swanston Street and Bouverie Street,25,21,4,-37.8016237,144.9629912,2025-09-03,2025-09-03
+21042,Queensberry Street between Munster Terrace and Laurens Street,25,0,25,-37.8021845,144.9420353,2025-06-03,2025-09-03
+21381,Chetwynd Street between Rosslyn Street and Stanley Street,25,0,25,-37.8071776,144.951947,2025-09-03,2025-09-03
+21387,Rosslyn Street between William Street and Howard Street,25,0,25,-37.8071194,144.9537983,2025-09-03,2025-09-03
+21411,Dudley Street between Milton Street and King Street,25,24,1,-37.8089249,144.9534304,2025-09-03,2025-09-03
+21452,Abbotsford Street between Adderley Street and Ireland Street,25,0,25,-37.8074176,144.9439249,2025-09-03,2025-09-03
+21523,Queen Street between La Trobe Street and A'Beckett Street,25,20,5,-37.8104551,144.9586401,2025-09-03,2025-09-03
+21547,Railway Place between Hawke Street and Abbotsford Street,25,0,25,-37.8088079,144.9438081,2025-09-03,2025-09-03
+22357,Fitzgibbon Street between Bayles Street and Degraves Street,25,0,25,-37.7940073,144.9570114,2025-06-03,2025-06-03
+22360,Degraves Street between Royal Parade and Fitzgibbon Street,25,0,25,-37.7936517,144.9575497,2025-06-03,2025-06-03
+22363,Royal Parade between Bayles Street and Morrah Street,25,0,25,-37.7950383,144.9581396,2025-06-03,2025-06-03
+22448,Harbour Esplanade between Collins Street and Bourke Street,25,23,2,-37.8200584,144.9471307,2025-06-03,2025-09-03
+22553,Bourke Street between Wurundjeri Way and Harbour Esplanade,25,8,17,-37.8187014,144.9476969,2025-06-03,2025-09-03
+22622,Clarendon Street between Gipps Street and Grey Street,25,0,25,-37.8121502,144.9832245,2025-12-18,2025-12-18
+22665,Hawke Street between Ireland Street and Adderley Street,25,0,25,-37.8081847,144.9457885,2025-12-04,2025-12-04
+22724,St Kilda Road between Domain Road and Bromby Street,25,0,25,-37.83397,144.9740884,2025-09-03,2025-10-09
+22951,Point Park Crescent between Lorimer Street and South Wharf Drive,25,0,25,-37.8234444,144.9417659,2025-06-03,2025-06-03
+23043,Mulgrave Street between Eastwood Street and Rankins Road,25,0,25,-37.7906561,144.9308496,2025-10-06,2025-10-17
+23099,Stubbs Street between Parsons Street and Scarborough Place,25,0,25,-37.7908468,144.9356876,2025-09-03,2025-09-03
+20005,Lonsdale Street between Russell Street and Swanston Street,24,18,6,-37.8111555,144.9660682,2025-09-03,2025-09-03
+20007,Lonsdale Street between Swanston Street and Elizabeth Street,24,20,4,-37.8119567,144.9633435,2025-09-03,2025-09-03
+20088,Bourke Street between William Street and King Street,24,15,9,-37.816099,144.9566565,2025-09-03,2025-09-03
+20120,Collins Street between King Street and Spencer Street,24,20,4,-37.8185786,144.9558286,2025-09-03,2025-11-21
+20212,Flinders Street between Russell Street and Swanston Street,24,19,5,-37.817118,144.9685001,2025-06-03,2025-10-09
+20534,Lygon Street between Faraday Street and Elgin Street,24,20,4,-37.7978921,144.9674084,2025-09-03,2025-09-03
+20540,Lygon Street between Lytton Street and Princes Street,24,0,24,-37.7931999,144.9682727,2025-09-03,2025-09-03
+20565,Rathdowne Street between Elgin Street and Palmerston Street,24,0,24,-37.7968694,144.9706147,2025-09-03,2025-09-03
+21182,Flemington Road between Villiers Street and Harcourt Street,24,5,19,-37.7982079,144.9533568,2025-06-03,2025-09-03
+21232,Abbotsford Street between Canning Street and Erskine Street,24,0,24,-37.7956966,144.9467552,2025-06-03,2025-09-03
+21342,Miller Street between Abbotsford Street and Lothian Street,24,0,24,-37.8055639,144.9444915,2025-09-03,2025-09-03
+21346,Curzon Street between Miller Street and Victoria Street,24,0,24,-37.8055166,144.947695,2025-09-03,2025-09-03
+21507,King Street between La Trobe Street and Jeffcott Street,24,22,2,-37.811845,144.9536649,2025-09-03,2025-09-03
+21584,Powlett Street between Albert Street and Victoria Parade,24,0,24,-37.8101009,144.9862527,2025-12-18,2025-12-18
+21850,Lansdowne Street between Cathedral Place and Albert Street,24,0,24,-37.8104659,144.9782397,2025-10-27,2025-10-27
+21982,Jolimont Terrace between Wellington Parade South and Jolimont Street,24,0,24,-37.8177414,144.9818724,2026-01-15,2026-01-15
+22036,Moray Street between Hancock Street and West Gate Freeway,24,0,24,-37.8277417,144.9609638,2025-09-03,2025-09-03
+22225,Domain Road between Domain Street and Hope Street,24,0,24,-37.8337284,144.9794782,2025-06-03,2025-06-03
+22767,Sturt Street between Grant Street and Miles Street,24,19,5,-37.8276336,144.9661108,2025-09-03,2025-09-03
+23071,Rankins Road between Robertson Street and Macaulay Road,24,0,24,-37.7936218,144.9311171,2025-09-03,2025-09-03
+23104,Thompson Street between Smith Street and Robertson Street,24,0,24,-37.7924713,144.9346259,2025-09-03,2025-09-03
+20172,Queen Street between Collins Street and Little Collins Street,23,14,9,-37.8163601,144.9613148,2025-09-03,2026-03-11
+20177,Queen Street between Little Lonsdale Street and La Trobe Street,23,18,5,-37.8116429,144.9591983,2025-09-03,2025-09-03
+20189,King Street between Flinders Lane and Collins Street,23,12,11,-37.8188775,144.9568888,2025-09-03,2025-12-29
+20192,King Street between Bourke Street and Little Bourke Street,23,16,7,-37.8158442,144.9554988,2025-09-03,2025-09-03
+20477,Pelham Street between Berkeley Street and Barry Street,23,16,7,-37.8019762,144.9589715,2025-09-03,2025-09-03
+20634,Princes Street between Canning Street and Rathdowne Street,23,0,23,-37.7928061,144.9727237,2025-09-03,2025-09-03
+20868,Queensberry Street between Bouverie Street and Leicester Street,23,23,0,-37.8043002,144.9609756,2025-09-03,2025-09-03
+21085,Arden Street between Leveson Street and Errol Street,23,0,23,-37.8009849,144.9507248,2025-06-03,2025-09-03
+21251,Flemington Road between Brougham Street and Curran Street,23,0,23,-37.7926683,144.9464862,2025-06-03,2025-06-03
+21578,Simpson Street between Albert Street and Victoria Parade,23,0,23,-37.8103657,144.9888658,2026-01-15,2026-01-15
+21679,Radcliffe Street between Dynon Road and Lloyd Street,23,0,23,-37.8028869,144.9325603,2025-09-03,2025-09-03
+21715,Tennyson Street between Southey Street and Arden Street,23,0,23,-37.798002,144.9300152,2025-09-03,2025-09-03
+21737,Ormond Street between Altona Street and Childers Street,23,0,23,-37.7989348,144.9266151,2025-09-03,2025-09-03
+21812,Willis Street between Stockmans Way and The Crescent,23,0,23,-37.7933951,144.9184324,2025-06-03,2025-06-03
+21852,Parliament Place between St Andrews Place and Gisborne Street,23,0,23,-37.8113095,144.9754761,2025-11-07,2025-11-07
+21977,Jolimont Street between Charles Street and Agnes Street,23,0,23,-37.8184691,144.9804587,2026-01-15,2026-01-15
+22040,City Road between Kings Way and Clarke Street,23,18,5,-37.8264022,144.9595562,2025-09-03,2026-03-10
+22416,Manningham Street between Oak Street and Tullamarine Freeway,23,0,23,-37.7838376,144.9411181,2025-06-03,2025-06-03
+22499,Queensberry Street between Lygon Street and Cardigan Street,23,23,0,-37.8048145,144.965477,2025-09-03,2025-10-29
+23066,Rankins Road between Parsons Street and Mulgrave Street,23,0,23,-37.7903515,144.9317126,2025-09-03,2025-09-03
+20146,Russell Street between Flinders Street and Flinders Lane,22,14,8,-37.8161822,144.969667,2025-09-03,2025-10-29
+20580,Canning Street between Faraday Street and Elgin Street,22,0,22,-37.7984194,144.9728052,2025-09-03,2025-09-03
+20951,Victoria Street between Capel Street and Howard Street,22,12,10,-37.8056872,144.9545212,2025-06-03,2025-09-03
+21032,Queensberry Street between Abbotsford Street and Lothian Street,22,0,22,-37.8025447,144.9449826,2025-06-03,2025-06-03
+21067,Little Baillie Street from Baillie Street,22,0,22,-37.8010835,144.9471057,2025-06-03,2025-09-03
+21120,Bedford Street between Courtney Street and Peel Street,22,0,22,-37.802269,144.9558321,2025-09-03,2025-10-09
+21261,Eastwood Street between Hardiman Street and Macaulay Road,22,0,22,-37.7949861,144.9312475,2025-06-03,2025-09-03
+21293,Henderson Street between Fogarty Street and Gracie Street,22,0,22,-37.7977471,144.9394727,2025-06-03,2025-06-03
+21380,Stanley Street between Chetwynd Street and King Street,22,0,22,-37.8066557,144.9516644,2025-09-03,2026-02-18
+21427,King Street between Rosslyn Street and Stanley Street,22,0,22,-37.8076069,144.9511655,2025-09-03,2026-03-16
+21552,Grattan Street between Flemington Road and Elizabeth Street,22,0,22,-37.7995722,144.9561788,2025-06-03,2025-11-21
+21588,Clarendon Street between Albert Street and Victoria Parade,22,0,22,-37.8098146,144.9836486,2025-12-18,2025-12-18
+21595,Victoria Parade between Eades Street and Lansdowne Street,22,0,22,-37.808892,144.9799445,2025-12-04,2025-12-04
+21607,Victoria Street between Cardigan Street and Swanston Street,22,16,6,-37.8067187,144.963651,2025-09-03,2025-09-11
+21631,Elizabeth Street between Franklin Street and Therry Street,22,13,9,-37.8076135,144.9601243,2025-09-03,2025-09-03
+21659,Fink Street between Elizabeth Street and Barrett Street,22,0,22,-37.7974041,144.933588,2025-09-03,2025-09-03
+21725,Derby Street between Gower Street and Wolseley Parade,22,0,22,-37.7964716,144.9277018,2025-09-03,2025-09-03
+21797,Sims Square between Howlett Street and Gregory Lane,22,0,22,-37.7908165,144.9216668,2025-06-03,2025-06-03
+21838,Newton Street between Mercantile Parade and Devon Street,22,0,22,-37.7961933,144.9223947,2025-09-03,2025-09-03
+21849,Gisborne Street between Cathedral Place and Albert Street,22,0,22,-37.8101602,144.9755948,2025-10-27,2025-10-27
+22098,Wells Street between Coventry Street and Dorcas Street,22,0,22,-37.8298881,144.9691615,2025-09-03,2025-09-03
+22165,Todd Road between Cook Street and Wharf Road,22,0,22,-37.8294478,144.9118234,2025-06-03,2025-06-03
+22261,Hope Street between Toorak Road and Domain Road,22,0,22,-37.8366478,144.9792031,2025-06-03,2025-09-03
+22415,Manningham Street between Oak Street and Heathcote Road,22,0,22,-37.7852284,144.9416811,2025-06-03,2026-01-23
+22460,Dorcas Street between Dodds Street and Kings Way,22,0,22,-37.8311695,144.9666774,2025-09-03,2025-09-03
+22472,St Kilda Road between Toorak Road and Slater Street,22,0,22,-37.8379144,144.9763251,2025-06-03,2025-09-03
+22500,Queensberry Street between Cardigan Street and Swanston Street,22,6,16,-37.804632,144.964008,2025-09-03,2025-09-03
+23012,Lambeth Street between Parsons Street and Scarborough Place,22,0,22,-37.790689,144.9342295,2025-09-03,2025-09-03
+20090,Bourke Street between King Street and Spencer Street,21,9,12,-37.8166286,144.9548642,2025-06-03,2025-09-03
+20194,King Street between Lonsdale Street and Little Lonsdale Street,21,17,4,-37.8138688,144.9545755,2025-09-03,2025-09-03
+20195,King Street between Little Lonsdale Street and La Trobe Street,21,15,6,-37.8129868,144.9541785,2025-09-03,2025-09-03
+20433,Francis Street between King Street and Spencer Street,21,7,14,-37.8181703,144.9551989,2025-09-03,2025-09-03
+20508,Cardigan Street between Argyle Place South and Pelham Street,21,17,4,-37.8030074,144.9650538,2025-09-03,2025-09-03
+20619,Kay Street between Station Street and Canning Street,21,0,21,-37.7952673,144.9738719,2025-09-03,2025-10-10
+20771,Lytton Street between Lygon Street and Cardigan Street,21,0,21,-37.7936665,144.9673396,2025-09-03,2025-09-03
+20829,Queensberry Street between Swanston Street and Bouverie Street,21,16,5,-37.8044702,144.962523,2025-09-03,2025-09-03
+20884,Nicholson Street between Kay Street and Princes Street,21,0,21,-37.794374,144.9753768,2025-09-03,2025-09-03
+21035,Queensberry Street between Lothian Street and Dryburgh Street,21,0,21,-37.8024299,144.9441513,2025-06-03,2025-06-03
+21043,Munster Terrace between Queensberry Street and Arden Street,21,0,21,-37.8013966,144.942864,2025-06-03,2025-06-03
+21052,Arden Street between Munster Terrace and Laurens Street,21,0,21,-37.80014,144.9426784,2025-09-03,2025-09-03
+21117,Peel Street between Queensberry Street and Elizabeth Street,21,6,15,-37.802464,144.9564978,2025-06-03,2025-09-03
+21276,Eastwood Street between Chelmsford Street and Hardiman Street,21,0,21,-37.7958314,144.9315447,2025-09-03,2025-09-03
+21441,Dryburgh Street between Ireland Street and Spencer Street,21,0,21,-37.8060911,144.9429423,2025-09-03,2025-09-03
+21499,Spencer Street between Jeffcott Street and Batman Street,21,19,2,-37.8115397,144.9506888,2025-09-03,2025-09-03
+21553,Nicholson Street between Spring Street and Albert Street,21,4,17,-37.8100845,144.9729177,2025-06-03,2025-09-03
+21603,Victoria Street between Drummond Street and Lygon Street,21,16,5,-37.8070291,144.9665944,2025-09-03,2025-09-03
+21789,The Crescent between Mercantile Parade and Gatehouse Drive,21,0,21,-37.7947442,144.9196406,2025-06-03,2025-09-24
+21847,Spring Street between Little Lonsdale Street and Victoria Parade,21,19,2,-37.8081934,144.9715723,2025-09-03,2025-09-03
+21989,Wellington Parade South between Charles Street and Agnes Street,21,0,21,-37.8166143,144.9807927,2026-03-16,2026-03-23
+22092,St Kilda Road between Coventry Street and Dorcas Street,21,9,12,-37.8293808,144.9713205,2025-09-03,2025-09-03
+22277,St Leonards Court from Anderson Street,21,0,21,-37.8294938,144.9853068,2025-06-03,2025-09-03
+22369,Gatehouse Street between Bayles Street and Park Drive,21,0,21,-37.79305,144.9557321,2025-06-03,2025-06-03
+22408,Southgate Street between Flemington Road and Manningham Street,21,0,21,-37.7887935,144.9429323,2025-06-03,2025-06-03
+22502,Pelham Street between Berkeley Street and Elizabeth Street,21,14,7,-37.8018659,144.9581147,2025-09-03,2025-09-03
+22702,St Kilda Road between Wadey Street and Anzac Avenue,21,6,15,-37.8266088,144.9714079,2025-09-03,2026-03-11
+23032,Geographe Street between Bourke Street and Keera Way,21,20,1,-37.8201639,144.9454077,2025-06-03,2025-06-03
+23059,Percy Street between Market Street and Danks Lane,21,0,21,-37.7912533,144.926014,2025-09-03,2025-09-03
+23087,Smith Street between Eastwood Street and Rankins Road,21,0,21,-37.7912725,144.9308388,2025-09-03,2025-09-03
+23151,Merchant Street between Bourke Street and Collins Street,21,14,7,-37.8206684,144.9441463,2025-06-03,2025-06-03
+23293,Bourke Street between Cumberland Street and Collins Street,21,15,6,-37.8202898,144.9422091,2025-06-03,2025-06-03
+20063,Little Bourke Street between King Street and Spencer Street,20,0,20,-37.8157252,144.954121,2025-09-03,2026-03-31
+20099,Little Collins Street between Elizabeth Street and Queen Street,20,16,4,-37.8155522,144.9625081,2025-09-03,2026-03-12
+20147,Russell Street between Flinders Lane and Collins Street,20,13,7,-37.8152702,144.9692228,2025-09-03,2025-09-03
+20191,King Street between Little Collins Street and Bourke Street,20,19,1,-37.8168977,144.9559746,2025-09-03,2025-09-03
+20484,Swanston Street between Queensberry Street and Lincoln Square South,20,20,0,-37.8037049,144.9634147,2025-09-03,2025-09-03
+20611,Murchison Street between Barrup Street and Canning Street,20,0,20,-37.7998989,144.9731675,2025-09-03,2025-09-03
+20817,Elgin Street between Rathdowne Street and Drummond Street,20,0,20,-37.7973735,144.9697403,2025-09-03,2025-09-03
+20983,Victoria Street between Leveson Street and Errol Street,20,0,20,-37.8051745,144.9500303,2025-06-03,2025-06-03
+20998,Curzon Street between Elm Street and Queensberry Street,20,5,15,-37.8034514,144.9480395,2025-06-03,2025-06-03
+21235,Abbotsford Street between Erskine Street and Brougham Street,20,0,20,-37.7945763,144.9469431,2025-06-03,2025-09-03
+21443,Ireland Street between Abbotsford Street and Dryburgh Street,20,0,20,-37.8068598,144.9435332,2025-09-03,2025-09-03
+21580,Albert Street between Simpson Street and Powlett Street,20,0,20,-37.8107515,144.9873773,2026-01-15,2026-01-15
+21626,Therry Street between Victoria Street and Elizabeth Street,20,14,6,-37.8068511,144.9607384,2025-09-03,2025-09-03
+21699,Bellair Street between Macaulay Road and Wolseley Parade,20,0,20,-37.7950718,144.930611,2025-09-03,2025-09-03
+21701,Bellair Street between Wolseley Parade and Ormond Street,20,0,20,-37.7959526,144.9307937,2025-09-03,2025-09-03
+21746,Altona Street between Tennyson Street and Ormond Street,20,0,20,-37.7990144,144.9274189,2025-09-03,2025-09-03
+22105,Wells Street between Miles Street and Coventry Street,20,0,20,-37.8288223,144.9686809,2025-09-03,2025-09-03
+22108,Miles Street between Dodds Street and Sturt Street,20,0,20,-37.828426,144.9665264,2025-09-03,2025-09-03
+22120,Miles Street between Sturt Street and Moore Street,20,0,20,-37.8281907,144.9653112,2025-09-03,2025-09-03
+22498,Queensberry Street between Drummond Street and Lygon Street,20,20,0,-37.8049706,144.9669657,2025-09-03,2025-10-29
+22592,Story Street between Park Drive and Benjamin Street,20,0,20,-37.7967725,144.9545623,2025-06-03,2025-06-03
+22602,Palmerston Street between Nicholson Street and Station Street,20,0,20,-37.7967043,144.9745871,2025-09-03,2025-09-03
+22695,Intersection of Linlithgow Avenue and St Kilda Road,20,0,20,-37.8232097,144.9712363,2025-09-03,2025-09-03
+22703,Intersection of St Kilda Road and Anzac Avenue,20,15,5,-37.8272753,144.9713451,2025-09-03,2025-09-03
+23029,McCracken Street between Gordon Crescent and Hopetoun Street,20,0,20,-37.7913714,144.9277775,2025-09-03,2025-10-09
+23107,Wight Street between McConnell Street and McCracken Street,20,0,20,-37.7935969,144.9283573,2025-09-03,2025-09-03
+20093,Little Collins Street between Exhibition Street and Russell Street,19,8,11,-37.8133936,144.9698317,2025-09-03,2026-03-30
+20140,Exhibition Street between Collins Street and Little Collins Street,19,10,9,-37.8135072,144.9712408,2025-09-03,2025-09-03
+20550,Drummond Street between Faraday Street and Elgin Street,19,0,19,-37.7980255,144.9689403,2025-09-03,2025-09-03
+20603,Owen Street between Barrup Street and Canning Street,19,0,19,-37.800511,144.9730549,2025-09-03,2025-09-03
+20689,Elgin Street between Drummond Street and Lygon Street,19,0,19,-37.7972149,144.9683235,2025-09-03,2025-09-03
+21025,Little Dryburgh Street South from Lothian Street,19,0,19,-37.803241,144.9439958,2025-06-03,2025-06-03
+21327,Macaulay Road between Fogarty Street and Gracie Street,19,0,19,-37.7970551,144.9406806,2025-06-03,2025-06-03
+21519,William Street between La Trobe Street and A'Beckett Street,19,10,9,-37.8111084,144.9560933,2025-09-03,2025-09-03
+21524,A'Beckett Street between Wills Street and Queen Street,19,13,6,-37.8101822,144.9576306,2025-09-03,2026-02-16
+21639,Elizabeth Street between A'Beckett Street and Franklin Street,19,17,2,-37.8087258,144.9606221,2025-09-03,2025-09-03
+21703,Bellair Street between Ormond Street and Tennyson Street,19,0,19,-37.7968292,144.9311583,2025-09-03,2025-09-03
+21945,Wellington Parade between Simpson Street and Powlett Street,19,0,19,-37.8165604,144.9864397,2026-03-16,2026-03-16
+22034,Clarke Street between Hancock Street and West Gate Freeway,19,0,19,-37.8280458,144.9597108,2025-09-03,2025-09-03
+22127,Lorimer Street between Hartley Street and Boundary Street,19,0,19,-37.8233096,144.9390663,2025-09-03,2025-09-03
+22199,Bromby Street between Arnold Street and St Kilda Road,19,13,6,-37.8348046,144.9757565,2025-06-03,2025-09-03
+22373,College Crescent between Swanston Street and Princes Park Drive,19,0,19,-37.7919491,144.9627529,2025-09-03,2025-09-03
+22403,Oak Street between Poplar Road and Manningham Street,19,0,19,-37.7819333,144.9418499,2025-06-03,2025-06-03
+22514,Royal Parade between Grattan Street and Story Street,19,0,19,-37.7978707,144.9577949,2025-06-03,2025-09-03
+22516,Abbotsford Street between Wood Street and Canning Street,19,0,19,-37.7971128,144.9465332,2025-06-03,2025-06-03
+22653,A'Beckett Street between Wills Street and William Street,19,7,12,-37.8104789,144.9566051,2025-09-03,2025-09-03
+22877,Intersection of Sturt Street and Grant Street,19,19,0,-37.8264936,144.9664245,2025-09-03,2025-09-03
+20055,Little Bourke Street between Swanston Street and Elizabeth Street,18,13,5,-37.8128765,144.9640643,2025-09-03,2025-09-03
+20073,Spencer Street between Little Collins Street and Bourke Street,18,7,11,-37.8175976,144.95351,2025-09-03,2025-10-09
+20095,Little Collins Street between Russell Street and Swanston Street,18,11,7,-37.8141533,144.9673121,2025-09-03,2025-09-03
+20165,Elizabeth Street between Little Collins Street and Bourke Street,18,6,12,-37.8147237,144.9633859,2025-09-03,2025-09-03
+20167,Elizabeth Street between Little Bourke Street and Lonsdale Street,18,16,2,-37.812793,144.9624923,2025-09-03,2025-09-03
+20552,Drummond Street between Elgin Street and Palmerston Street,18,0,18,-37.7967446,144.9691297,2025-09-03,2025-09-03
+20718,Grattan Street between Rathdowne Street and Drummond Street,18,0,18,-37.800972,144.9690762,2025-09-03,2025-09-03
+20896,Lansdowne Street between Albert Street and Victoria Parade,18,0,18,-37.8091968,144.9784421,2025-12-18,2025-12-18
+21074,Arden Street between Errol Street and Curzon Street,18,0,18,-37.8008679,144.9492982,2025-09-03,2025-09-03
+21266,Macaulay Road between Albermarle Street and Eastwood Street,18,0,18,-37.7947497,144.9326935,2025-09-03,2025-09-03
+21339,Lothian Street between Miller Street and Victoria Street,18,0,18,-37.8050576,144.9441169,2025-09-03,2025-09-03
+21527,Franklin Street between Queen Street and William Street,18,0,18,-37.8094779,144.9565823,2025-09-03,2025-09-03
+21583,Victoria Parade between Simpson Street and Powlett Street,18,0,18,-37.8097527,144.9877691,2025-12-18,2025-12-18
+21633,Franklin Street between Swanston Street and Elizabeth Street,18,0,18,-37.8079198,144.9611008,2025-06-03,2026-03-12
+21655,Elizabeth Street between Chelmsford Street and Fink Street,18,0,18,-37.7968206,144.9326661,2025-09-03,2025-09-03
+21693,Macaulay Road between Henry Street and Gower Street,18,0,18,-37.7943396,144.9293868,2025-06-03,2025-09-03
+21958,Wellington Parade South between Punt Road and Vale Street,18,0,18,-37.8173877,144.9883441,2026-02-27,2026-02-27
+22063,City Road between Southgate Avenue and Southbank Boulevard,18,14,4,-37.822215,144.965093,2025-09-03,2026-03-31
+22070,Kavanagh Street from Southbank Boulevard,18,10,8,-37.8228079,144.9665976,2025-09-03,2025-09-03
+22094,Dorcas Street between St Kilda Road and Wells Street,18,0,18,-37.8301416,144.9701965,2025-09-03,2025-09-03
+22113,Dodds Street between Coventry Street and Dorcas Street,18,0,18,-37.8304726,144.9670929,2025-09-03,2025-09-03
+22237,Tivoli Place from Punt Road,18,0,18,-37.835841,144.9863369,2025-09-03,2025-09-03
+22337,Gatehouse Street between Flemington Road and Story Street,18,0,18,-37.796002,144.951874,2025-06-03,2025-06-03
+22407,Old Poplar Road from The Avenue,18,0,18,-37.7817444,144.9563623,2025-06-03,2025-06-03
+22582,Mercantile Parade between Kensington Road and Newton Street,18,0,18,-37.7970254,144.9217474,2025-09-03,2025-09-03
+22710,Domain Road between Hope Street and Millswyn Street,18,0,18,-37.8338312,144.9802864,2025-09-03,2025-09-03
+23022,McConnell Street between Anthony Street and Coote Street,18,0,18,-37.7902051,144.9285593,2025-09-03,2025-09-03
+23033,Navigation Drive between Bourke Street and Collins Street,18,13,5,-37.8202913,144.9460462,2025-06-03,2025-09-03
+23074,Robertson Street between Barnett Street and Collett Street,18,0,18,-37.7929558,144.9325213,2025-09-03,2025-09-03
+20028,La Trobe Street between William Street and King Street,17,17,0,-37.8121633,144.9546991,2025-09-03,2025-09-03
+20129,Flinders Lane between Elizabeth Street and Queen Street,17,11,6,-37.8175308,144.963374,2025-09-03,2025-09-03
+20139,Exhibition Street between Flinders Lane and Collins Street,17,0,17,-37.8145189,144.971716,2025-09-03,2025-12-29
+20163,Elizabeth Street between Flinders Lane and Collins Street,17,4,13,-37.8167902,144.9643309,2025-09-03,2026-03-11
+20536,Lygon Street between Elgin Street and Palmerston Street,17,0,17,-37.7964169,144.9676871,2025-09-03,2025-09-03
+20597,Elgin Street between Nicholson Street and Canning Street,17,0,17,-37.7978558,144.9737401,2025-06-03,2025-09-03
+20816,Elgin Street between Lygon Street and Cardigan Street,17,0,17,-37.7970778,144.9666723,2025-09-03,2025-09-03
+20979,Victoria Street between Chetwynd Street and Leveson Street,17,0,17,-37.805359,144.9514804,2025-06-03,2025-09-03
+21167,Abbotsford Street between O'Shanassy Street and Haines Street,17,0,17,-37.7991932,144.9461011,2025-06-03,2025-06-03
+21320,Macaulay Road between Boundary Road and Langford Street,17,0,17,-37.7953474,144.9377657,2025-06-03,2025-06-03
+21404,William Street between Dudley Street and Walsh Street,17,0,17,-37.8081601,144.954772,2025-09-03,2025-09-03
+21423,Spencer Street between Rosslyn Street and Stanley Street,17,0,17,-37.8088753,144.9490663,2025-09-03,2025-09-03
+21515,King Street between Jeffcott Street and Batman Street,17,16,1,-37.8109135,144.9531471,2025-09-03,2025-09-03
+21669,Elizabeth Street between Bruce Street and Arden Street,17,0,17,-37.7986214,144.9333109,2025-09-03,2025-09-03
+21949,Simpson Street between Wellington Parade and George Street,17,0,17,-37.8161426,144.9879431,2026-02-27,2026-02-27
+21967,Wellington Parade between Lansdowne Street and Spring Street,17,0,17,-37.8152426,144.9758923,2025-06-03,2025-12-04
+22069,Fawkner Street between Southbank Boulevard and Fanning Street,17,10,7,-37.822452,144.9659572,2025-09-03,2025-09-03
+22187,Southgate Avenue between City Road and Riverside Avenue,17,10,7,-37.8204025,144.9676515,2025-09-03,2025-09-03
+22334,Park Drive between Story Street and Morrah Street,17,0,17,-37.7959063,144.9541527,2025-06-03,2025-06-03
+22894,Village Street between Collins Street and McCrae Street,17,8,9,-37.8209685,144.9508252,2025-06-03,2025-06-03
+23076,Robertson Street between Collett Street and Lambeth Street,17,0,17,-37.793074,144.933373,2025-09-03,2025-09-03
+20168,Elizabeth Street between Lonsdale Street and Little Lonsdale Street,16,11,5,-37.8117508,144.9620106,2025-09-03,2025-09-03
+20188,King Street between Flinders Street and Flinders Lane,16,8,8,-37.819813,144.9573309,2025-09-03,2025-12-29
+20456,Berkeley Street between Leicester Street and Queensberry Street,16,8,8,-37.8047527,144.9597811,2025-06-03,2026-03-12
+20488,Swanston Street between Lincoln Square North and Grattan Street,16,10,6,-37.8011546,144.9638966,2025-09-03,2025-09-03
+21107,Courtney Street between Blackwood Street and Wreckyn Street,16,0,16,-37.8015216,144.9534251,2025-06-03,2025-06-03
+21108,Courtney Street between Queensberry Street and Howard Street,16,0,16,-37.8029677,144.9552243,2025-06-03,2026-03-16
+21285,Chelmsford Street between Eastwood Street and Elizabeth Street,16,0,16,-37.7964082,144.932156,2025-09-03,2025-09-03
+21331,Stawell Street between Miller Street and Victoria Street,16,0,16,-37.8048979,144.9425463,2025-09-03,2025-09-03
+21521,Wills Street between La Trobe Street and A'Beckett Street,16,11,5,-37.8111203,144.9574487,2025-09-03,2025-09-03
+21555,Grattan Street between Drummond Street and Lygon Street,16,0,16,-37.800816,144.9677468,2025-09-03,2025-09-03
+21662,Elizabeth Street between Fink Street and Bruce Street,16,0,16,-37.7977813,144.9330298,2025-09-03,2025-09-03
+21665,Bruce Street between Barrett Street and Lloyd Street,16,0,16,-37.7984222,144.9352265,2025-09-03,2025-09-03
+21688,Macaulay Road between Henry Street and Kensington Road,16,0,16,-37.794218,144.9282481,2025-09-03,2025-09-03
+21720,Derby Street between Ormond Street and Wolseley Parade,16,0,16,-37.7973223,144.9284874,2025-09-03,2025-09-03
+21875,Darling Street between Grey Street and Gipps Street,16,0,16,-37.8128798,144.9897087,2026-02-16,2026-02-16
+22278,Alexandra Avenue between Anderson Street and Walsh Street,16,0,16,-37.8288412,144.9861108,2025-06-03,2025-06-03
+22312,Flemington Road between Murphy Street and Harker Street,16,0,16,-37.7968762,144.9518271,2025-06-03,2025-06-03
+22323,Morrah Street between Royal Parade and Fitzgibbon Street,16,0,16,-37.7957156,144.9572864,2025-06-03,2025-06-03
+22342,Gatehouse Street between Morrah Street and Bayles Street,16,0,16,-37.7940492,144.9543347,2025-06-03,2025-06-03
+22549,La Trobe Street between Wurundjeri Way and Harbour Esplanade,16,0,16,-37.8145363,144.9464292,2025-09-03,2025-09-03
+22899,Aurora Lane between Collins Street and Wurundjeri Way,16,15,1,-37.8208101,144.9514606,2025-06-03,2025-06-03
+20121,Flinders Lane between Spring Street and Exhibition Street,15,10,5,-37.8146017,144.9733554,2025-09-03,2026-03-31
+20141,Exhibition Street between Little Collins Street and Bourke Street,15,8,7,-37.8126685,144.9708778,2025-09-03,2025-09-03
+20206,Spring Street between Little Bourke Street and Lonsdale Street,15,14,1,-37.809924,144.972297,2025-09-03,2025-09-03
+20563,Rathdowne Street between Faraday Street and Elgin Street,15,0,15,-37.7983472,144.970291,2025-09-03,2025-09-03
+20583,Canning Street between Elgin Street and Palmerston Street,15,0,15,-37.7970141,144.9730073,2025-09-03,2025-09-03
+20644,Charles Street from Kay Street,15,0,15,-37.7946219,144.9726153,2025-09-03,2025-09-03
+20999,Queensberry Street between Errol Street and Curzon Street,15,0,15,-37.8029675,144.9489122,2025-06-03,2025-09-03
+21009,Abbotsford Street between Victoria Street and Elm Street,15,0,15,-37.8040483,144.9452698,2025-06-03,2025-06-03
+21247,Curran Street between Dryburgh Street and Melrose Street,15,0,15,-37.7923571,144.943828,2025-06-03,2025-06-03
+21343,Spencer Street between Abbotsford Street and Dryburgh Street,15,0,15,-37.8058244,144.9440315,2025-09-03,2025-09-03
+21439,Ireland Street between Dryburgh Street and Anderson Street,15,0,15,-37.8063686,144.9423354,2025-09-03,2025-09-03
+21449,Abbotsford Street between Railway Place and Adderley Street,15,0,15,-37.8080518,144.9435351,2025-09-03,2025-09-03
+21605,Victoria Street between Lygon Street and Cardigan Street,15,15,0,-37.8068984,144.965206,2025-09-03,2025-09-03
+21714,Tennyson Street between Bellair Street and Southey Street,15,0,15,-37.7974959,144.9308884,2025-09-03,2025-09-03
+21718,Derby Street between Tennyson Street and Ormond Street,15,0,15,-37.7980335,144.929143,2025-09-03,2025-09-03
+21863,Powlett Street between Grey Street and Albert Street,15,0,15,-37.8112889,144.9861782,2026-02-16,2026-02-16
+22020,City Road between Clarke Street and Clarendon Street,15,13,2,-37.827097,144.958689,2025-09-03,2025-09-03
+22201,Bromby Street between Adams Street and Arnold Street,15,5,10,-37.8350217,144.9771903,2025-09-03,2025-09-03
+22203,Bromby Street between Domain Street and Adams Street,15,8,7,-37.8351368,144.9781175,2025-09-03,2025-09-03
+22213,Toorak Road between Hope Street and Millswyn Street,15,0,15,-37.837452,144.9794553,2025-06-03,2025-06-03
+22219,Toorak Road between Marne Street and Walsh Street,15,0,15,-37.8380826,144.9840934,2025-06-03,2025-09-03
+22288,Walsh Street between Domain Road and Acland Street,15,0,15,-37.834054,144.9855815,2025-09-03,2025-09-03
+22301,Park Place from Punt Road,15,0,15,-37.8398558,144.9855312,2025-06-03,2025-06-03
+22506,Grattan Street between Cardigan Street and Swanston Street,15,13,2,-37.800494,144.9648127,2025-09-03,2025-09-03
+22726,Toorak Road between Domain Street and Hope Street,15,0,15,-37.8373394,144.9786687,2025-06-03,2025-09-03
+22817,Waterview Walk between Bourke Street and Batmans Hill Drive,15,0,15,-37.8195441,144.9477288,2025-09-03,2025-09-03
+22841,Newton Street between Devon Street and Fisken Place,15,0,15,-37.7955131,144.923594,2025-09-03,2025-09-03
+23039,McMeikan Street between McCracken Street and McConnell Street,15,0,15,-37.7921424,144.9283006,2025-09-03,2025-09-03
+23050,Parsons Street between Eastwood Street and Pridham Street,15,0,15,-37.7897023,144.9304235,2025-09-03,2025-09-03
+23073,Robertson Street between Rankins Road and Barnett Street,15,0,15,-37.7928935,144.9317152,2025-09-03,2025-09-03
+23106,Wight Street between Bellair Street and McConnell Street,15,0,15,-37.7935168,144.9295211,2025-09-03,2025-09-03
+23119,Buncle Street between Macaulay Road and Caytre Crescent,15,0,15,-37.7946957,144.9402431,2025-09-03,2025-09-03
+23378,Collins Street between Sailmaker Way and North Wharf Road,15,15,0,-37.8202482,144.9396345,2025-06-03,2025-09-03
+20042,Little Lonsdale Street between Elizabeth Street and Queen Street,14,1,13,-37.8117171,144.9603065,2025-09-03,2025-09-03
+20051,Little Bourke Street between Exhibition Street and Russell Street,14,5,9,-37.8114318,144.9690029,2025-09-03,2025-09-03
+20091,Little Collins Street between Spring Street and Exhibition Street,14,12,2,-37.812676,144.9723422,2025-09-03,2025-09-03
+20133,Flinders Lane between Market Street and William Street,14,9,5,-37.8184297,144.9601518,2025-09-03,2025-09-03
+20144,Exhibition Street between Lonsdale Street and Little Lonsdale Street,14,5,9,-37.8094658,144.9693993,2025-09-03,2025-09-03
+20150,Russell Street between Bourke Street and Little Bourke Street,14,6,8,-37.8122503,144.9678391,2025-09-03,2025-09-03
+20554,Rathdowne Street between Victoria Street and Queensberry Street,14,0,14,-37.8062585,144.9689274,2025-09-03,2025-09-03
+20579,Canning Street between Owen Street and Murchison Street,14,0,14,-37.800101,144.9724853,2025-09-03,2025-09-03
+20587,Canning Street between Pitt Street and Kay Street,14,0,14,-37.795598,144.9732585,2025-09-03,2025-09-03
+20757,Grattan Street between Lygon Street and Cardigan Street,14,13,1,-37.8006378,144.9661531,2025-09-03,2025-09-03
+20815,Elgin Street between Cardigan Street and Swanston Street,14,0,14,-37.796969,144.9654014,2025-09-03,2025-09-03
+20882,Nicholson Street between Palmerston Street and Kay Street,14,0,14,-37.7962388,144.9750579,2025-09-03,2025-09-03
+21058,Little Lothian Street North from Lothian Street,14,0,14,-37.8014304,144.9451439,2025-06-03,2025-06-03
+21097,Arden Street between Chetwynd Street and Leveson Street,14,0,14,-37.8011937,144.9521193,2025-09-03,2025-09-03
+21219,Melrose Street between Canning Street and Erskine Street,14,0,14,-37.7951033,144.941798,2025-06-03,2026-01-23
+21291,Gracie Street between Henderson Street and Macaulay Road,14,0,14,-37.7967047,144.9393359,2025-06-03,2025-06-03
+21417,Spencer Street between Dudley Street and Rosslyn Street,14,0,14,-37.8096589,144.9496661,2025-09-03,2025-09-03
+21438,Stawell Street between Ireland Street and Dynon Road,14,0,14,-37.8059466,144.942376,2025-09-03,2025-09-03
+21447,Adderley Street between Abbotsford Street and Dryburgh Street,14,0,14,-37.8075388,144.9432012,2025-09-03,2025-09-03
+21486,Spencer Street between Batman Street and Dudley Street,14,6,8,-37.8106126,144.9502768,2025-09-03,2025-09-03
+21518,King Street between Batman Street and Dudley Street,14,12,2,-37.8098561,144.9526184,2025-09-03,2025-09-03
+21549,Railway Place between Abbotsford Street and Adderley Street,14,0,14,-37.8078715,144.9430461,2025-09-03,2025-09-03
+21561,Evelyn Place between Nicholson Street and Albert Street,14,0,14,-37.8088169,144.9735839,2025-12-18,2025-12-18
+21600,Exhibition Street between La Trobe Street and Victoria Street,14,14,0,-37.8076612,144.9684958,2025-09-03,2025-09-03
+21651,Spencer Street between Stanley Street and Roden Street,14,0,14,-37.8080778,144.9482975,2025-09-03,2025-09-03
+21721,Derby Street between Kensington Road and Henry Street,14,0,14,-37.7952212,144.9265486,2025-09-03,2025-09-03
+21723,Derby Street between Henry Street and Gower Street,14,0,14,-37.7957866,144.9270627,2025-09-03,2025-09-03
+22066,City Road between Southgate Avenue and Sturt Street,14,11,3,-37.8215059,144.9664629,2025-09-03,2025-09-03
+22240,Mona Place from Punt Road,14,0,14,-37.8370301,144.9860224,2025-09-03,2025-09-03
+22283,Fairlie Court from Anderson Street,14,0,14,-37.8326598,144.9845778,2025-09-03,2025-09-03
+22341,Morrah Street between Park Drive and Gatehouse Street,14,0,14,-37.7949605,144.9541556,2025-06-03,2025-06-03
+22461,Moore Street between Miles Street and Kings Way,14,0,14,-37.8283624,144.9645481,2025-09-03,2025-09-03
+22607,Royal Parade between Gatehouse Street and Degraves Street,14,0,14,-37.7932867,144.9582414,2025-06-03,2025-06-03
+22781,Caravel Lane between Rakaia Way and Aquitania Way,14,0,14,-37.8140564,144.9416392,2025-09-03,2025-09-03
+22971,Bellair Street between Coote Street and Anthony Street,14,0,14,-37.7901964,144.9293797,2025-09-03,2025-09-03
+23054,Parsons Street between Rankins Road and Barnett Street,14,0,14,-37.7899106,144.9322968,2025-09-03,2025-09-03
+23067,Rankins Road between Mulgrave Street and Smith Street,14,0,14,-37.7909967,144.9315892,2025-06-03,2025-09-03
+23090,Smith Street between Collett Street and Lambeth Street,14,0,14,-37.7915764,144.9336555,2025-09-03,2025-09-03
+23226,Little Docklands Drive between Footscray Road and Waterfront Way,14,10,4,-37.8126408,144.9403121,2025-06-03,2025-06-03
+20024,La Trobe Street between Elizabeth Street and Queen Street,13,10,3,-37.8107651,144.9598554,2025-09-03,2025-09-03
+20069,Spencer Street between Flinders Lane and Collins Street,13,7,6,-37.8195799,144.9545099,2025-09-03,2025-09-03
+20125,Flinders Lane between Russell Street and Swanston Street,13,4,9,-37.8160485,144.9684909,2025-09-03,2025-09-03
+20142,Exhibition Street between Bourke Street and Little Bourke Street,13,5,8,-37.8114172,144.9702724,2025-09-03,2025-09-03
+20185,William Street between Little Bourke Street and Lonsdale Street,13,3,10,-37.8142075,144.9575543,2025-09-03,2025-09-03
+20193,King Street between Little Bourke Street and Lonsdale Street,13,11,2,-37.8149558,144.9550178,2025-09-03,2025-09-03
+20200,Spring Street between Collins Street and Little Collins Street,13,13,0,-37.812782,144.9736788,2025-09-03,2025-09-03
+20210,Flinders Street between Exhibition Street and Russell Street,13,10,3,-37.8163271,144.9715909,2025-06-03,2025-09-03
+20415,Gresham Street between Bourke Street and Little Bourke Street,13,0,13,-37.815765,144.9565868,2025-09-03,2025-09-03
+20482,Swanston Street between Victoria Street and Queensberry Street,13,5,8,-37.8059342,144.9630155,2025-09-03,2025-09-03
+20629,Neill Street between Station Street and Canning Street,13,0,13,-37.7932892,144.9741195,2025-09-03,2025-09-03
+20960,Victoria Street between Howard Street and Chetwynd Street,13,0,13,-37.8055663,144.952974,2025-06-03,2025-09-03
+21233,Erskine Street between Abbotsford Street and Dryburgh Street,13,0,13,-37.7949237,144.9458561,2025-06-03,2025-06-03
+21267,Albermarle Street between Hardiman Street and Macaulay Road,13,0,13,-37.7953139,144.9334145,2025-09-03,2025-09-03
+21281,Chelmsford Street between Albermarle Street and Barrett Street,13,0,13,-37.7965705,144.9336152,2025-09-03,2025-09-03
+21290,Vaughan Terrace between Macaulay Road and Canning Street,13,0,13,-37.7959351,144.9400896,2025-06-03,2025-09-03
+21351,King Street between Roden Street and Hawke Street,13,0,13,-37.8059975,144.9493558,2025-09-03,2025-09-03
+21402,Milton Street between Walsh Street and Rosslyn Street,13,0,13,-37.8077122,144.9536683,2025-09-03,2025-09-03
+21529,William Street between A'Beckett Street and Franklin Street,13,9,4,-37.8102718,144.9557229,2025-09-03,2026-03-26
+21560,Victoria Parade between Nicholson Street and Gisborne Street,13,0,13,-37.808309,144.9746115,2025-12-04,2025-12-04
+21596,Victoria Parade between Nicholson Street and Spring Street,13,12,1,-37.8079734,144.9725119,2025-09-03,2025-09-03
+21601,Victoria Street between Rathdowne Street and Drummond Street,13,12,1,-37.8071295,144.9680396,2025-09-03,2025-09-03
+21765,Epsom Road between Bangalore Street and Bayswater Road,13,0,13,-37.7925297,144.9261758,2025-09-03,2025-10-29
+21792,Gatehouse Drive between Stockmans Way and Smithfield Road,13,0,13,-37.7918146,144.9197151,2025-09-23,2025-09-23
+21905,Hotham Street between Simpson Street and Powlett Street,13,0,13,-37.814281,144.9872167,2026-02-16,2026-02-16
+21957,Vale Street South between Punt Road and Vale Street,13,0,13,-37.8192577,144.9885959,2026-02-27,2026-02-27
+22019,Clarke Street between Haig Street and City Road,13,13,0,-37.826353,144.9589243,2025-09-03,2025-09-03
+22217,Toorak Road between Leopold Street and Marne Street,13,0,13,-37.8379541,144.9831203,2025-06-03,2025-06-03
+22305,Pasley Street between Spring Gardens Street and Pasley Street South,13,0,13,-37.843269,144.9843286,2025-06-03,2025-06-03
+22521,Chelmsford Street between Barrett Street and Bent Street,13,0,13,-37.7966586,144.9345409,2025-09-03,2025-09-03
+22774,Olympic Boulevard between Punt Road and Batman Avenue,13,0,13,-37.8236701,144.9816283,2025-06-03,2025-09-03
+22822,Aurora Lane between Bourke Street and Collins Street,13,6,7,-37.8190907,144.9501361,2025-06-03,2025-06-03
+22915,Merchant Street between Bourke Street and Victoria Harbour Promenade,13,5,8,-37.8195009,144.9436029,2025-06-03,2025-06-03
+23052,Parsons Street between Pridham Street and Rankins Road,13,0,13,-37.7898088,144.9313346,2025-09-03,2025-09-03
+23055,Parsons Street between Barnett Street and Collett Street,13,0,13,-37.7899928,144.933098,2025-09-03,2025-09-03
+23088,Smith Street between Rankins Road and Barnett Street,13,0,13,-37.791403,144.9319926,2025-09-03,2025-09-03
+23254,Docklands Drive between Waterfront Way and Pearl River Road,13,0,13,-37.8144766,144.9387004,2025-09-03,2025-09-03
+23308,Collins Street between Harbour Esplanade and Navigation Drive,13,9,4,-37.8211471,144.9469048,2025-06-03,2025-06-03
+23312,Colgan Street between Rathdowne Street and Drummond Street,13,0,13,-37.7938787,144.9703124,2025-09-03,2025-09-03
+20057,Little Bourke Street between Elizabeth Street and Queen Street,12,0,12,-37.8136373,144.9614638,2025-09-03,2025-09-03
+20067,Spencer Street between Flinders Street and Flinders Lane,12,0,12,-37.8203767,144.9547064,2025-09-03,2025-09-03
+20077,Spencer Street between Lonsdale Street and Little Lonsdale Street,12,6,6,-37.8145386,144.9520439,2025-09-03,2025-09-03
+20127,Flinders Lane between Swanston Street and Elizabeth Street,12,8,4,-37.8168957,144.9655581,2025-09-03,2025-09-03
+20153,Russell Street between Little Lonsdale Street and La Trobe Street,12,9,3,-37.8093579,144.9666361,2025-09-03,2026-03-31
+20416,Church Street between Bourke Street and Little Collins Street,12,12,0,-37.8165205,144.9572697,2025-09-03,2025-09-03
+20569,Rathdowne Street between Pitt Street and Kay Street,12,0,12,-37.7953383,144.9708566,2025-09-03,2025-09-03
+20585,Canning Street between Palmerston Street and Pitt Street,12,0,12,-37.796175,144.9731591,2025-09-03,2025-09-03
+20604,Barrup Street between Owen Street and Murchison Street,12,0,12,-37.8002588,144.9736195,2025-09-03,2025-09-03
+20739,Orr Street between Victoria Street and Earl Street,12,8,4,-37.8064122,144.9652055,2025-09-03,2025-09-03
+20838,Lincoln Square South between Swanston Street and Bouverie Street,12,11,1,-37.803218,144.9627864,2025-09-03,2025-09-03
+20925,Queensberry Street between Cobden Street and Peel Street,12,0,12,-37.803859,144.9569833,2025-06-03,2025-06-03
+20935,Princess Street between Peel Street and Cobden Street,12,0,12,-37.8049742,144.9568599,2025-06-03,2025-06-03
+21072,Little Provost Street from Provost Street,12,0,12,-37.8022405,144.9465228,2025-09-03,2025-09-03
+21228,Dryburgh Street between Canning Street and Erskine Street,12,0,12,-37.7953806,144.9447325,2025-06-03,2025-06-03
+21268,Macaulay Road between Bent Street and Albermarle Street,12,0,12,-37.7948581,144.9340079,2025-09-03,2025-09-03
+21644,Little La Trobe Street between Swanston Street and Elizabeth Street,12,0,12,-37.809271,144.9626665,2025-09-03,2025-09-03
+21660,Barrett Street between Fink Street and Bruce Street,12,0,12,-37.7979043,144.9345434,2025-09-03,2025-09-03
+21667,Arden Street between Lloyd Street and Elizabeth Street,12,0,12,-37.7991524,144.9340837,2025-09-03,2025-09-03
+21730,Durham Street between Gower Street and Hampden Road,12,0,12,-37.7959441,144.9282964,2025-09-03,2025-09-03
+21736,Childers Street between Tennyson Street and Ormond Street,12,0,12,-37.7995851,144.9268188,2025-09-03,2025-09-03
+21858,Intersection of Lansdowne Street and St Andrews Place,12,0,12,-37.8126917,144.9779245,2026-02-27,2026-02-27
+21867,Simpson Street between Grey Street and Albert Street,12,0,12,-37.8114933,144.9886116,2026-02-16,2026-02-16
+21983,Agnes Street between Jolimont Street and Palmer Street,12,0,12,-37.8178992,144.9799074,2026-01-15,2026-01-15
+22322,Story Street between Benjamin Street and Fitzgibbon Street,12,0,12,-37.7969511,144.9560711,2025-06-03,2025-06-03
+22325,Morrah Street between Fitzgibbon Street and Wimble Street,12,0,12,-37.7956682,144.9562041,2025-06-03,2025-09-03
+22590,Flemington Road between Racecourse Road and Melrose Street,12,0,12,-37.789811,144.9430506,2025-06-03,2025-06-03
+22631,Wellington Parade South between Agnes Street and Jolimont Road,12,0,12,-37.816528,144.979681,2026-03-16,2026-03-16
+22714,Anderson Street between Acland Street and Fairlie Court,12,0,12,-37.8329277,144.9839286,2025-06-03,2025-09-03
+22784,Palmer Street between Agnes Street and Charles Street,12,0,12,-37.8175696,144.9806017,2026-01-15,2026-01-15
+22842,Stockmans Way between Speakmen Street and Simpson Walk,12,0,12,-37.7946625,144.9168601,2025-06-03,2025-09-24
+22855,Doepel Way between Docklands Drive and Newquay Promenade,12,5,7,-37.8146006,144.9399807,2025-06-03,2025-09-03
+22997,Eastwood Street between Mulgrave Street and Smith Street,12,0,12,-37.7908472,144.9301058,2025-09-03,2025-09-03
+23040,McMeikan Street between McConnell Street and Bellair Street,12,0,12,-37.7920739,144.929304,2025-09-03,2025-09-03
+23056,Parsons Street between Collett Street and Lambeth Street,12,0,12,-37.7900728,144.9338895,2025-09-03,2025-09-03
+23062,Import Lane between Bourke Street and Collins Street,12,5,7,-37.820178,144.9444403,2025-06-03,2025-06-03
+23077,Robertson Street between Lambeth Street and Thompson Street,12,0,12,-37.7931555,144.9341566,2025-09-03,2025-09-03
+23267,Saint Mangos Lane North between Docklands Drive and Little Docklands Drive,12,12,0,-37.8130789,144.9406656,2025-06-03,2025-06-03
+23291,Mills Place between Lorimer Street and South Wharf Drive,12,0,12,-37.8232732,144.9399823,2025-09-03,2025-09-03
+23348,South Wharf Drive between Straitsman Lane and Vessel Lane,12,0,12,-37.8217739,144.9345672,2025-06-03,2025-06-03
+20014,Lonsdale Street between King Street and Spencer Street,11,0,11,-37.8147126,144.9539348,2025-09-03,2026-03-31
+20053,Little Bourke Street between Russell Street and Swanston Street,11,10,1,-37.8122508,144.9662198,2025-09-03,2025-09-03
+20131,Flinders Lane between Queen Street and Market Street,11,5,6,-37.8180812,144.9614494,2025-09-03,2025-09-03
+20196,Spring Street between Flinders Street and Flinders Lane,11,10,1,-37.8146932,144.974695,2025-09-03,2025-09-03
+20431,Downie Street between Flinders Street and Flinders Lane,11,6,5,-37.8201938,144.9557082,2025-09-03,2025-09-03
+20567,Rathdowne Street between Palmerston Street and Pitt Street,11,0,11,-37.7958901,144.9707509,2025-09-03,2025-09-03
+20614,Murchison Street between Nicholson Street and Barrup Street,11,0,11,-37.7999799,144.9740142,2025-09-03,2025-09-03
+20642,Princes Street between Drummond Street and Lygon Street,11,0,11,-37.7924232,144.9691525,2025-09-03,2025-09-03
+20847,Grattan Street between Swanston Street and Bouverie Street,11,0,11,-37.8003319,144.9632433,2025-09-03,2025-09-03
+20996,Curzon Street between Victoria Street and Elm Street,11,0,11,-37.8044248,144.9479741,2025-06-03,2025-06-03
+21019,Victoria Street between Abbotsford Street and Lothian Street,11,0,11,-37.8046441,144.9446093,2025-09-03,2025-09-03
+21146,Leveson Street between Arden Street and Courtney Street,11,0,11,-37.8007215,144.9514784,2025-06-03,2025-06-03
+21245,Melrose Street between Brougham Street and Sutton Street,11,0,11,-37.7930066,144.9421553,2025-06-03,2025-09-03
+21321,Macaulay Road between Gracie Street and Canning Street,11,0,11,-37.7958818,144.9395955,2025-06-03,2025-06-03
+21445,Dryburgh Street between Adderley Street and Ireland Street,11,0,11,-37.8069724,144.942839,2025-09-03,2025-09-03
+21506,Spencer Street between La Trobe Street and Jeffcott Street,11,11,0,-37.8124548,144.9511519,2025-09-03,2025-09-03
+21586,Victoria Parade between Powlett Street and Clarendon Street,11,0,11,-37.8093965,144.9845036,2025-12-04,2025-12-04
+21629,Therry Street between Elizabeth Street and Queen Street,11,0,11,-37.8074101,144.9586898,2025-09-03,2025-09-03
+21884,Powlett Street between Gipps Street and Grey Street,11,0,11,-37.812465,144.9857897,2026-02-16,2026-02-16
+21994,Webb Lane from Berry Street,11,0,11,-37.8184297,144.9892947,2026-03-16,2026-03-16
+22292,The Righi between Punt Road and Airlie Street,11,0,11,-37.8329897,144.9871385,2025-09-03,2025-09-03
+22321,Story Street between Park Drive and Gatehouse Street,11,0,11,-37.7961467,144.9530023,2025-06-03,2025-06-03
+22497,Queensberry Street between Rathdowne Street and Drummond Street,11,11,0,-37.8050762,144.9682388,2025-09-03,2025-09-03
+22587,Manningham Street between Church Street and Heathcote Road,11,0,11,-37.7871894,144.9420511,2025-06-03,2025-06-03
+22595,Story Street between Royal Parade and Fitzgibbon Street,11,0,11,-37.7970684,144.9570778,2025-06-03,2025-06-03
+22663,King Street between Walsh Street and Rosslyn Street,11,0,11,-37.8083648,144.9520258,2025-09-03,2025-09-03
+22834,King Street between Roden Street and Victoria Street,11,0,11,-37.8055102,144.9492667,2025-09-03,2025-09-03
+22941,Village Street between Bourke Street and Collins Street,11,10,1,-37.8194887,144.9496461,2025-06-03,2026-02-11
+22990,Davis Street from Parsons Street,11,0,11,-37.7900536,144.9308657,2025-09-03,2025-09-03
+23027,McConnell Street between Wight Street and Macaulay Road,11,0,11,-37.7939189,144.9288962,2025-09-03,2025-09-03
+23079,Robertson Street between Thompson Street and Stubbs Street,11,0,11,-37.7932244,144.9347572,2025-09-03,2025-09-03
+23080,Scarborough Place between Lambeth Street and Stubbs Street,11,0,11,-37.7912738,144.9349014,2025-09-03,2025-09-03
+23089,Smith Street between Barnett Street and Collett Street,11,0,11,-37.791495,144.9328496,2025-09-03,2025-09-03
+23257,South Wharf Drive between Mills Place and Foundry Way,11,0,11,-37.8228089,144.9390415,2025-09-03,2025-09-03
+23381,Plane Tree Way between Dryburgh Street and Abbotsford Street,11,0,11,-37.7989735,144.9451401,2025-06-03,2025-06-03
+30884,South Wharf Drive,11,0,11,-37.8231538,144.9403225,2025-06-03,2025-09-03
+20181,William Street between Flinders Lane and Collins Street,10,6,4,-37.8181592,144.9593588,2025-09-03,2025-09-03
+20460,Leicester Street between Pelham Street and Grattan Street,10,0,10,-37.8007905,144.96103,2025-09-03,2025-09-03
+20895,Gisborne Street between Albert Street and Victoria Parade,10,0,10,-37.8089877,144.9758325,2025-12-18,2025-12-18
+21118,Capel Street between Courtney Street and Bedford Street,10,0,10,-37.8027381,144.9557577,2025-09-03,2025-09-03
+21210,Wood Street between Abbotsford Street and Dryburgh Street,10,0,10,-37.7973839,144.9450512,2025-06-03,2025-06-03
+21477,Adderley Street between Rosslyn Street and Stanley Street,10,0,10,-37.8099267,144.9471072,2025-09-03,2025-09-03
+21550,Railway Place between Dryburgh Street and Ireland Street,10,0,10,-37.8068273,144.9423158,2025-09-03,2025-09-03
+21566,Victoria Parade between Morrison Place and Lansdowne Street,10,0,10,-37.8086669,144.9779175,2025-12-04,2025-12-04
+21616,Russell Street between La Trobe Street and MacKenzie Street,10,10,0,-37.8082003,144.9661025,2025-06-03,2025-09-03
+21622,Franklin Street between Victoria Street and Swanston Street,10,0,10,-37.8071399,144.9636674,2025-09-11,2025-09-11
+21671,Arden Street between Elizabeth Street and Bellair Street,10,0,10,-37.7990412,144.9330099,2025-09-03,2025-09-03
+21810,McAllister Mews between Stockmans Way and Gatehouse Drive,10,0,10,-37.7928261,144.9201336,2025-06-03,2025-06-03
+21979,Jolimont Street between Agnes Street and Jolimont Lane,10,0,10,-37.8183717,144.9795777,2026-01-15,2026-01-15
+21987,Charles Street between Jolimont Street and Palmer Street,10,0,10,-37.8180527,144.9810928,2026-01-15,2026-01-15
+22048,City Road between Balston Street and Kings Way,10,7,3,-37.8253114,144.9607716,2025-09-03,2025-09-03
+22072,Fawkner Street between Southbank Boulevard and Power Street,10,0,10,-37.8237065,144.9637305,2025-09-03,2025-09-03
+22081,Dodds Street between Southbank Boulevard and Grant Street,10,0,10,-37.8241397,144.9684886,2025-09-03,2025-09-03
+22276,Alexandra Avenue between Punt Road and Walsh Street,10,0,10,-37.8295664,144.9869283,2025-06-03,2025-06-03
+22295,Anderson Street between Domain Road and Acland Street,10,0,10,-37.833766,144.9837305,2025-06-03,2025-09-03
+22439,Docklands Drive between Harbour Esplanade and Saint Mangos Lane,10,8,2,-37.8131562,144.942277,2025-06-03,2025-06-03
+22572,Wakefield Street between Fairbairn Drive and Goldsbrough Walk,10,0,10,-37.7975893,144.9199845,2025-09-03,2025-09-03
+22634,Wellington Parade South between Jolimont Terrace and Charles Street,10,0,10,-37.8167134,144.9816882,2026-03-16,2026-03-16
+22852,Rourke Lane between Stockmans Way and Smithfield Road,10,0,10,-37.7934912,144.9168587,2025-06-03,2025-06-03
+22917,Parkville Avenue between Galada Avenue and Garrard Street,10,0,10,-37.7802281,144.9413895,2025-06-03,2025-06-03
+22989,Coote Street between McConnell Street and McCracken Street,10,0,10,-37.7905992,144.9281911,2025-09-03,2025-09-03
+20026,La Trobe Street between Queen Street and Wills Street,9,8,1,-37.8113319,144.9579268,2025-09-03,2025-09-03
+20394,Bond Street between Flinders Street and Flinders Lane,9,9,0,-37.8181149,144.9627614,2025-09-03,2025-09-03
+20938,Peel Street between Princess Street and Queensberry Street,9,0,9,-37.8045828,144.9562648,2025-06-03,2025-06-03
+21070,Abbotsford Street between Provost Street and Baillie Street,9,0,9,-37.8015423,144.9456733,2025-06-03,2025-06-03
+21077,Glass Street between Curzon Street and Errol Street,9,0,9,-37.801996,144.949147,2025-06-03,2025-06-03
+21147,Molesworth Street between Haines Street and Harker Street,9,0,9,-37.7985183,144.9493308,2025-06-03,2025-06-03
+21435,Spencer Street between Roden Street and Hawke Street,9,0,9,-37.8074742,144.9475682,2025-09-03,2025-09-03
+21437,Anderson Street between Ireland Street and Dynon Road,9,0,9,-37.80585,144.9418725,2025-11-07,2025-11-07
+21468,Adderley Street between Stanley Street and Roden Street,9,0,9,-37.8093301,144.9464541,2025-09-03,2025-09-03
+21502,Intersection of Adderley Street and Jeffcott Street,9,0,9,-37.8125814,144.9492071,2025-09-03,2025-09-03
+21594,Victoria Parade between Clarendon Street and Eades Street,9,0,9,-37.8091183,144.9819743,2025-12-18,2025-12-18
+21647,Elizabeth Street between La Trobe Street and Little La Trobe Street,9,4,5,-37.8099483,144.9611643,2025-09-03,2025-09-03
+21657,Barrett Street between Chelmsford Street and Fink Street,9,0,9,-37.7970843,144.9342263,2025-09-03,2025-09-03
+21771,Woodruff Street between Westbourne Road and Coopers Lane,9,0,9,-37.7915578,144.9228875,2025-06-03,2025-06-03
+21780,Graham Street between Westbourne Road and Sherwin Street,9,0,9,-37.7926318,144.9213837,2025-06-03,2025-06-03
+21814,Merino Mews between Francis Lane and Lascelles Square,9,0,9,-37.7937323,144.9177859,2025-06-03,2025-06-03
+21824,McNamara Mews between Bateman Road and The Crescent,9,0,9,-37.7954787,144.9192674,2025-06-03,2025-06-03
+21839,Lincoln Mews between Kensington Road and Devon Street,9,0,9,-37.7965364,144.9226768,2025-06-03,2025-06-03
+21840,Devon Street between Kensington Road and Newton Street,9,0,9,-37.795999,144.9234831,2025-09-03,2025-09-03
+21961,Berry Street between Wellington Parade South and Vale Street South,9,0,9,-37.8182752,144.9886716,2026-03-16,2026-03-16
+22018,Haig Street between Clarendon Street and Clarke Street,9,9,0,-37.8262364,144.9581834,2025-09-03,2025-09-03
+22059,Riverside Quay between Cook Street and Southgate Avenue,9,0,9,-37.8210524,144.964921,2025-09-03,2025-09-03
+22195,Swanston Street between Princes Bridge and Flinders Street,9,0,9,-37.8183331,144.9676533,2025-09-03,2025-09-03
+22215,Toorak Road between Millswyn Street and Park Street,9,0,9,-37.8376212,144.9811384,2025-06-03,2025-06-03
+22235,Domain Road between Walsh Street and Punt Road,9,0,9,-37.8346674,144.9864633,2025-06-03,2025-06-03
+22269,Clowes Street between Walsh Street and Airlie Street,9,0,9,-37.8307773,144.9867857,2025-09-03,2025-09-03
+22280,Anderson Street between St Leonards Court and Alexandra Avenue,9,0,9,-37.8289185,144.9847802,2025-09-03,2025-09-03
+22297,Witchwood Close from Punt Road,9,0,9,-37.8335604,144.986912,2025-09-03,2025-09-03
+22351,Bayles Street between Fitzgibbon Street and Park Drive,9,0,9,-37.7943966,144.9565052,2025-06-03,2025-09-03
+22361,Degraves Street between Fitzgibbon Street and Park Drive,9,0,9,-37.7935962,144.9567642,2025-06-03,2025-06-03
+22376,MacArthur Road between Royal Parade and The Avenue,9,0,9,-37.7898934,144.9579878,2025-06-03,2025-06-03
+22651,Elizabeth Street between Little La Trobe Street and A'Beckett Street,9,4,5,-37.8095502,144.961025,2025-09-03,2025-09-03
+22730,Park Street between Mason Street and Randall Place,9,0,9,-37.8361333,144.9821563,2025-06-03,2025-06-03
+22779,Saint Mangos Lane between Docklands Drive and Caravel Lane,9,5,4,-37.813923,144.9412359,2025-09-03,2026-01-23
+22987,Coote Street between Bellair Street and McConnell Street,9,0,9,-37.7905381,144.9290236,2025-09-03,2025-09-03
+20020,La Trobe Street between Russell Street and Swanston Street,8,7,1,-37.8091168,144.9656677,2025-09-03,2025-09-03
+20030,La Trobe Street between King Street and Spencer Street,8,6,2,-37.8128026,144.952691,2025-09-03,2025-09-03
+20040,Little Lonsdale Street between Swanston Street and Elizabeth Street,8,0,8,-37.81104,144.9626594,2025-09-03,2025-09-03
+20123,Flinders Lane between Exhibition Street and Russell Street,8,4,4,-37.8153741,144.9707275,2025-09-03,2025-11-21
+20143,Exhibition Street between Little Bourke Street and Lonsdale Street,8,0,8,-37.810636,144.9699623,2025-09-03,2025-09-03
+20202,Spring Street between Little Collins Street and Bourke Street,8,0,8,-37.8120633,144.9734074,2025-09-03,2026-03-31
+20208,Flinders Street between Spring Street and Exhibition Street,8,5,3,-37.8157212,144.972986,2025-09-03,2025-09-03
+20216,Flinders Street between Elizabeth Street and Queen Street,8,8,0,-37.8185942,144.9634217,2025-09-03,2025-09-03
+20454,Intersection of Leicester Street and Berkeley Street,8,0,8,-37.8051801,144.960242,2025-09-03,2025-09-03
+20575,Canning Street between Carlton Street and Owen Street,8,0,8,-37.8006859,144.9723854,2025-09-03,2025-09-03
+20601,Owen Street between Nicholson Street and Barrup Street,8,0,8,-37.8006111,144.9739654,2025-09-03,2025-09-03
+20655,David Street between Elgin Street and Palmerston Street,8,0,8,-37.7971664,144.9718801,2025-09-03,2025-09-03
+20799,Cornell Place between Swanston Street and Queensberry Place,8,0,8,-37.8050939,144.9637537,2025-06-03,2025-06-03
+20920,Intersection of Flemington Road and Dryburgh Street,8,0,8,-37.7920658,144.9458781,2025-06-03,2025-06-03
+21053,Arden Street between Lothian Street and Dryburgh Street,8,0,8,-37.8003685,144.9446334,2025-09-03,2025-09-03
+21059,Arden Street between Abbotsford Street and Lothian Street,8,0,8,-37.8004235,144.9453691,2025-09-03,2025-09-03
+21177,Harcourt Street between Errol Street and Courtney Street,8,0,8,-37.7998799,144.9505227,2025-09-03,2025-09-03
+21280,Chelmsford Street between Albermarle Street and Elizabeth Street,8,0,8,-37.7964706,144.9328194,2025-09-03,2025-09-03
+21324,Canning Street between Shiel Street and Vaughan Terrace,8,0,8,-37.7957236,144.9406474,2025-06-03,2025-09-03
+21400,Walsh Street between Milton Street and William Street,8,0,8,-37.8079692,144.9541533,2025-09-03,2025-09-03
+21403,Milton Street between Dudley Street and Walsh Street,8,0,8,-37.8083709,144.9539816,2025-09-03,2025-09-03
+21410,King Street between Dudley Street and Walsh Street,8,0,8,-37.808866,144.9521565,2025-09-03,2025-09-03
+21462,Adderley Street between Roden Street and Hawke Street,8,0,8,-37.8087929,144.9458123,2025-09-03,2025-09-03
+21630,Queen Street between Franklin Street and Therry Street,8,8,0,-37.8083268,144.9580277,2025-09-03,2025-09-03
+21654,Laurens Street between Queensberry Street and Arden Street,8,0,8,-37.8017231,144.94169,2025-09-03,2025-09-03
+21793,Musgrove Mews between Stockmans Way and Halford Lane,8,0,8,-37.7918087,144.92028,2025-06-03,2025-06-03
+21968,Wellington Parade South between Jolimont Road and Wellington Crescent,8,0,8,-37.8163691,144.9783861,2025-06-03,2025-06-03
+22033,Hancock Street between Clarke Street and Clarendon Street,8,0,8,-37.8278355,144.958926,2025-09-03,2025-09-03
+22339,Gatehouse Street between Story Street and Morrah Street,8,0,8,-37.7950335,144.9531965,2025-06-03,2025-06-03
+22528,Leonard Crescent between Langs Road and Fisher Parade,8,0,8,-37.7831367,144.9078118,2025-06-03,2025-06-03
+22656,Dudley Street between William Street and Milton Street,8,7,1,-37.8086463,144.9544077,2025-09-03,2025-09-03
+22786,Aquitania Way between Docklands Drive and Caravel Lane,8,4,4,-37.8136229,144.9419338,2025-09-03,2025-09-03
+22839,Coghlan Way between Newman Street and Newton Street,8,0,8,-37.7951941,144.9233238,2025-06-03,2025-06-03
+22921,Parkville Avenue from Strickland Road,8,0,8,-37.7764252,144.9420906,2025-06-03,2025-06-03
+22931,Bunjil Way between Parkville Avenue and Cade Way,8,0,8,-37.7800917,144.9404391,2025-06-03,2025-06-03
+22935,Auckland Lane from Cade Way,8,0,8,-37.7778977,144.938916,2025-06-03,2025-06-03
+23018,Maloney Street between Deveney Street and McIver Place,8,0,8,-37.7888879,144.9279784,2025-09-03,2025-09-03
+23057,Parsons Street between Lambeth Street and Stubbs Street,8,0,8,-37.7901782,144.9349274,2025-09-03,2025-09-03
+23246,Karlsruhe Lane between Collins Street and Keera Way,8,7,1,-37.8210705,144.9453881,2025-06-03,2025-09-03
+23259,South Wharf Drive between Foundry Way and Riggers Place,8,0,8,-37.8224222,144.9373388,2025-09-03,2025-09-03
+23325,South Wharf Drive between Bass Lane and Straitsman Lane,8,0,8,-37.8219117,144.9351391,2025-06-03,2025-06-03
+20036,Little Lonsdale Street between Exhibition Street and Russell Street,7,5,2,-37.8093509,144.9684597,2025-09-03,2025-09-03
+20179,Market Street between Flinders Street and Flinders Lane,7,3,4,-37.8188387,144.9608715,2025-09-03,2025-09-03
+20190,King Street between Collins Street and Little Collins Street,7,4,3,-37.8179233,144.9563191,2025-09-03,2025-11-20
+20198,Spring Street between Flinders Lane and Collins Street,7,7,0,-37.8140018,144.9741809,2025-09-03,2025-09-03
+20204,Spring Street between Bourke Street and Little Bourke Street,7,0,7,-37.8108782,144.9727399,2025-09-03,2025-09-03
+20485,Swanston Street between Lincoln Square South and Pelham Street,7,6,1,-37.8030489,144.9634906,2025-09-03,2025-09-03
+20591,Canning Street between Neill Street and Princes Street,7,0,7,-37.7932508,144.9736421,2025-09-03,2025-09-03
+20643,Princes Street between Rathdowne Street and Drummond Street,7,0,7,-37.7925746,144.970592,2025-09-03,2025-09-03
+20697,Little Palmerston Street between Rathdowne Street and Drummond Street,7,0,7,-37.7966144,144.9700601,2025-09-03,2025-09-03
+20923,Queensberry Street between Elizabeth Street and O'Connell Street,7,0,7,-37.8039934,144.9578277,2025-06-03,2025-09-03
+21138,High Street between Flemington Road and Vale Street,7,0,7,-37.7995879,144.9540579,2025-06-03,2025-06-03
+21156,Abbotsford Street between Arden Street and O'Shanassy Street,7,0,7,-37.8001102,144.9459372,2025-06-03,2025-06-03
+21176,Errol Street between O'Shanassy Street and Haines Street,7,0,7,-37.7996669,144.9501087,2025-09-03,2025-09-03
+21364,Nicholson Street between Faraday Street and Barkly Street,7,0,7,-37.7991212,144.9745664,2025-09-03,2025-09-03
+21615,Russell Street between MacKenzie Street and Victoria Street,7,6,1,-37.8073867,144.9659213,2025-09-03,2025-09-03
+21768,Epsom Road between Bayswater Road and Westbourne Road,7,0,7,-37.7918919,144.9255161,2025-09-03,2025-10-29
+21777,McTaggart Street between Westbourne Road and Sherwin Street,7,0,7,-37.7923344,144.9220158,2025-06-03,2025-06-03
+21779,Sherwin Street between Graham Street and McTaggart Street,7,0,7,-37.7923025,144.9215802,2025-06-03,2025-06-03
+21782,Neale Street from Westbourne Road,7,0,7,-37.7929133,144.9208245,2025-06-03,2025-06-03
+21805,Watkins Way from Stockmans Way,7,0,7,-37.7918731,144.921778,2025-06-03,2025-06-03
+21975,Jolimont Street between Jolimont Terrace and Charles Street,7,0,7,-37.8185466,144.9813438,2026-01-15,2026-01-15
+21985,Agnes Street between Palmer Street and Wellington Parade South,7,0,7,-37.817102,144.9800542,2026-01-15,2026-01-15
+22196,Government House Drive between St Kilda Road and Birdwood Avenue,7,0,7,-37.8263473,144.9719514,2025-09-03,2025-09-03
+22345,Bayles Street between Park Drive and Gatehouse Street,7,0,7,-37.7937526,144.9554213,2025-06-03,2025-06-03
+22395,Park Street between Royal Parade and Bowen Crescent,7,0,7,-37.7782493,144.9612498,2025-06-03,2025-06-03
+22496,Victoria Street between O'Connell Street and Cobden Street,7,0,7,-37.8061346,144.9575694,2025-11-20,2025-12-02
+22678,Abbotsford Street between Provost Street and Queensberry Street,7,0,7,-37.8020339,144.9455977,2025-06-03,2025-06-03
+22686,Flemington Road between Elizabeth Street and Blackwood Street,7,6,1,-37.800932,144.9563214,2025-06-03,2025-06-03
+22688,Flemington Road between Wreckyn Street and Villiers Street,7,0,7,-37.7993497,144.9545271,2025-06-03,2025-09-03
+22840,Fisken Place between Newton Street and Fisken Walk,7,0,7,-37.7954279,144.9240477,2025-06-03,2025-06-03
+22863,Cargo Lane from Lorimer Street,7,0,7,-37.8249384,144.9473029,2025-09-03,2025-09-03
+22908,Pearl River Road between Docklands Drive and Victoria Harbour,7,0,7,-37.8155723,144.937954,2025-06-03,2025-06-03
+22956,Collins Street between Navigation Drive and Merchant Street,7,3,4,-37.8213929,144.9454588,2025-06-03,2025-06-03
+23037,McCracken Street between Hopetoun Street and McMeikan Street,7,0,7,-37.7919171,144.9277682,2025-09-03,2025-10-09
+23063,Seafarer Lane between Bourke Street and Collins Street,7,3,4,-37.820529,144.9429895,2025-06-03,2025-09-03
+23100,Stubbs Street between Scarborough Place and Smith Street,7,0,7,-37.791555,144.9355605,2025-09-03,2025-09-03
+23205,Macaulay Road between Barnett Street and Eastwood Street,7,0,7,-37.7946037,144.9314573,2025-09-03,2025-09-03
+23303,River Esplanade between Webb Bridge and Swinging Basin Lane,7,0,7,-37.8247626,144.945403,2025-09-03,2025-09-03
+23314,Collins Street between Bourke Street and Sailmaker Way,7,2,5,-37.8207133,144.9407192,2025-06-03,2025-09-03
+20018,La Trobe Street between Exhibition Street and Russell Street,6,4,2,-37.8084976,144.9675391,2025-09-03,2025-09-03
+20032,Spencer Street between La Trobe Street and Little Lonsdale Street,6,2,4,-37.8136385,144.9517986,2025-09-03,2025-09-03
+20075,Spencer Street between Bourke Street and Little Bourke Street,6,4,2,-37.8164243,144.9529867,2025-09-03,2025-09-03
+20479,Pelham Street between Leicester Street and Barry Street,6,0,6,-37.802022,144.9601027,2025-09-03,2025-09-03
+20528,Lygon Street between Pelham Street and Argyle Place North,6,4,2,-37.8025315,144.966593,2025-09-03,2025-09-03
+20578,Canning Street between Murchison Street and Faraday Street,6,0,6,-37.7995974,144.972609,2025-09-03,2025-09-03
+20848,Grattan Street between Bouverie Street and Leicester Street,6,0,6,-37.8001487,144.9616074,2025-09-03,2025-09-03
+20864,Queensberry Street between Berkeley Street and Elizabeth Street,6,0,6,-37.8039954,144.9590293,2025-09-03,2025-09-03
+21020,Victoria Street between Lothian Street and Dryburgh Street,6,0,6,-37.8044501,144.9437745,2025-09-03,2025-09-03
+21037,Queensberry Street between Dryburgh Street and Stawell Street,6,0,6,-37.8023512,144.9432552,2025-06-03,2025-06-03
+21056,Lothian Street between Queensberry Street and Arden Street,6,0,6,-37.800824,144.9449111,2025-06-03,2025-09-03
+21109,Capel Street between Queensberry Street and Courtney Street,6,0,6,-37.8034307,144.9555836,2025-09-03,2025-09-03
+21123,Flemington Road between Blackwood Street and Wreckyn Street,6,5,1,-37.8003723,144.9556211,2025-06-03,2025-06-03
+21132,Courtney Street between Wreckyn Street and Villiers Street,6,0,6,-37.8008796,144.9524467,2025-06-03,2025-06-03
+21162,Dryburgh Street between O'Shanassy Street and Haines Street,6,0,6,-37.7986539,144.9443887,2025-06-03,2025-06-03
+21322,Canning Street between Vaughan Terrace and Macaulay Road,6,0,6,-37.7955789,144.939736,2025-06-03,2025-06-03
+21541,Railway Place between Rosslyn Street and Stanley Street,6,0,6,-37.8108508,144.9453806,2025-09-03,2025-09-03
+21637,Anthony Street between Franklin Street and A'Beckett Street,6,6,0,-37.8091781,144.959089,2025-09-03,2025-09-03
+21766,Epsom Road between The Ridgeway and Bangalore Street,6,0,6,-37.7932479,144.9268237,2025-09-03,2025-09-03
+21837,Intersection of Kensington Road and Mercantile Parade,6,0,6,-37.7973937,144.9221141,2025-09-03,2025-09-03
+21980,Jolimont Street between Jolimont Lane and Jolimont Road,6,0,6,-37.8183147,144.9791187,2026-01-15,2026-01-15
+22011,Blakeney Place from Clarendon Street,6,0,6,-37.8274166,144.9574372,2025-09-03,2026-03-31
+22017,Haig Lane between Clarendon Street and Clarke Street,6,0,6,-37.826476,144.9586338,2025-09-03,2025-09-03
+22024,Clarke Street between Hancock Street and Catherine Street,6,0,6,-37.8273964,144.9594488,2025-09-03,2025-09-03
+22028,Hancock Street between Moray Street and Clarke Street,6,0,6,-37.827419,144.9603576,2025-09-03,2025-09-03
+22045,Kavanagh Street between Balston Street and Kings Way,6,0,6,-37.82633,144.9617912,2025-09-03,2025-09-03
+22151,Cook Street between Salmon Street and Todd Road,6,0,6,-37.8280282,144.9214041,2025-06-03,2025-06-03
+22177,Whiteman Street between Kings Way and Clarendon Street,6,0,6,-37.8246532,144.9579022,2025-09-03,2025-09-03
+22233,Domain Road between Marne Street and Walsh Street,6,0,6,-37.8344224,144.9848004,2025-09-03,2025-10-07
+22303,Pasley Street North between Punt Road and Pasley Street,6,0,6,-37.8414321,144.985312,2025-06-03,2025-06-03
+22598,Intersection of College Crescent and Princes Park Drive,6,0,6,-37.7919673,144.9607993,2025-06-03,2025-06-03
+22605,Royal Parade between Bayles Street and Degraves Street,6,0,6,-37.7941468,144.9584717,2025-06-03,2025-06-03
+22619,Albert Street between Gisborne Street and Morrison Place,6,0,6,-37.8096016,144.976304,2026-01-15,2026-01-15
+22756,Pasley Street between Spring Gardens Street and Park Lane,6,0,6,-37.8440633,144.9844225,2025-06-03,2025-06-03
+22787,Aquitania Way between Caravel Lane and Newquay Promenade,6,3,3,-37.8139833,144.9425298,2025-06-03,2025-06-03
+22898,Enterprize Way from Bourke Street,6,3,3,-37.8191495,144.9443279,2025-06-03,2025-06-03
+22923,Strickland Road between Parkville Avenue and Park Street,6,0,6,-37.7764126,144.940579,2025-06-03,2025-06-03
+22936,Kirrip Crescent from Cade Way,6,0,6,-37.7784497,144.9400832,2025-06-03,2025-06-03
+23093,Smith Street between Thompson Street and Stubbs Street,6,0,6,-37.7917006,144.9350022,2025-09-03,2025-09-03
+20016,La Trobe Street between Victoria Street and Exhibition Street,5,4,1,-37.807853,144.9699819,2025-09-03,2025-09-03
+20076,Spencer Street between Little Bourke Street and Lonsdale Street,5,0,5,-37.8156211,144.9525386,2025-09-03,2025-09-03
+20503,Intersection of Cardigan Street and Keppel Street,5,0,5,-37.7955188,144.9663514,2025-09-03,2025-09-03
+20511,Intersection of Cardigan Street and Argyle Place North,5,0,5,-37.8019142,144.9651105,2025-09-03,2025-09-03
+20520,Intersection of Cardigan Street and Lytton Street,5,0,5,-37.7935293,144.9666458,2025-09-03,2025-09-03
+20526,Lygon Street between Argyle Place South and Pelham Street,5,0,5,-37.8032824,144.9665534,2025-09-03,2025-10-29
+20527,Intersection of Lygon Street and Pelham Street,5,5,0,-37.802786,144.9664866,2025-09-03,2025-09-03
+20608,Nicholson Street between Owen Street and Murchison Street,5,0,5,-37.8003365,144.9743586,2025-09-03,2025-09-03
+20612,Nicholson Street between Murchison Street and Faraday Street,5,0,5,-37.7997903,144.974452,2025-09-03,2025-09-03
+20686,Little Palmerston Street between Drummond Street and PL5268,5,0,5,-37.7964454,144.9685017,2025-09-03,2025-09-03
+20823,Palmerston Place between Cardigan Street and Swanston Street,5,0,5,-37.7956775,144.965512,2025-09-03,2025-09-03
+20932,Intersection of Cobden Street and Princess Street,5,4,1,-37.805075,144.9573363,2025-06-03,2025-06-03
+20937,Peel Street between Victoria Street and Princess Street,5,0,5,-37.8053528,144.9560442,2025-06-03,2025-06-03
+21011,Abbotsford Street between Elm Street and Queensberry Street,5,0,5,-37.8032017,144.945546,2025-06-03,2025-06-03
+21023,Lothian Street between Victoria Street and Queensberry Street,5,0,5,-37.8029066,144.9445103,2025-06-03,2025-06-03
+21098,Chetwynd Street between Queensberry Street and Courtney Street,5,0,5,-37.8027667,144.9526122,2025-06-03,2025-06-03
+21150,O'Shanassy Street between Errol Street and Curzon Street,5,0,5,-37.8002044,144.9492109,2025-06-03,2025-09-03
+21178,Courtney Street between Villiers Street and Harcourt Street,5,0,5,-37.8000324,144.9515854,2025-06-03,2025-06-03
+21212,Canning Street between Dryburgh Street and Shiel Street,5,0,5,-37.7959173,144.9428078,2025-06-03,2025-09-03
+21325,Green Street between Fogarty Street and Langford Street,5,0,5,-37.7985421,144.9383424,2025-06-03,2025-06-03
+21347,Intersection of Miller Street and Curzon Street,5,0,5,-37.8059312,144.9476315,2025-09-03,2025-09-03
+21359,Hawke Street between Miller Street and King Street,5,0,5,-37.8057393,144.9483804,2025-09-03,2025-09-03
+21386,Intersection of William Street and Rosslyn Street,5,0,5,-37.8068606,144.9543095,2025-09-03,2025-09-03
+21428,Intersection of King Street and Stanley Street,5,0,5,-37.8071554,144.9508961,2025-09-03,2026-03-16
+21492,Adderley Street between Batman Street and Dudley Street,5,0,5,-37.8113003,144.9481199,2025-09-03,2025-09-03
+21505,La Trobe Street between Adderley Street and Spencer Street,5,0,5,-37.8134032,144.9508521,2025-06-03,2025-06-03
+21535,Miller Street between Anderson Street and Laurens Street,5,0,5,-37.8052125,144.9415772,2025-09-03,2025-09-03
+21543,Railway Place between Stanley Street and Roden Street,5,0,5,-37.8103434,144.9449828,2025-09-03,2025-09-03
+21544,Intersection of Railway Place and Roden Street,5,0,5,-37.8100633,144.9447647,2025-09-03,2025-09-03
+21545,Railway Place between Roden Street and Hawke Street,5,0,5,-37.8097841,144.9445506,2025-09-03,2025-09-03
+21554,Nicholson Street between Albert Street and Victoria Street,5,0,5,-37.8086421,144.9730987,2025-09-03,2025-09-03
+21798,Mawbey Street between Howlett Street and Cuffe Walk,5,0,5,-37.7900646,144.9230268,2025-06-03,2025-06-03
+21811,Cakebread Mews between Stockmans Way and Gatehouse Drive,5,0,5,-37.7929701,144.9190089,2025-06-03,2025-06-03
+21834,Leicester Mews from Mercantile Parade,5,0,5,-37.796159,144.9218195,2025-06-03,2025-06-03
+22026,Catherine Street between Moray Street and Clarke Street,5,0,5,-37.8269805,144.9598276,2025-09-03,2025-09-03
+22079,Southbank Boulevard between Sturt Street and Moore Street,5,0,5,-37.8233819,144.9667539,2025-09-03,2025-09-03
+22093,Intersection of St Kilda Road and Coventry Street,5,0,5,-37.8285373,144.9715683,2025-09-03,2025-09-03
+22128,Intersection of Lorimer Street and Boundary Street,5,0,5,-37.8230535,144.9379001,2025-09-03,2025-09-03
+22174,Spencer Street between Spencer Street Bridge and Flinders Street,5,0,5,-37.8219134,144.9554674,2025-06-03,2025-09-03
+22197,Anzac Avenue between St Kilda Road and Birdwood Avenue,5,0,5,-37.8268851,144.9720634,2025-09-03,2025-09-03
+22212,Toorak Road between Adams Street and Domain Street,5,0,5,-37.8372736,144.9777732,2025-06-03,2025-06-03
+22229,Domain Road between Park Street and Leopold Street,5,0,5,-37.8342276,144.9831127,2025-06-03,2025-09-03
+22231,Domain Road between Anderson Street and Marne Street,5,0,5,-37.834348,144.984156,2025-06-03,2025-09-03
+22267,Intersection of Clowes Street and Airlie Street,5,0,5,-37.8308028,144.9871901,2025-09-03,2025-09-03
+22270,Clowes Street between Airlie Street and Punt Road,5,0,5,-37.8308451,144.9873843,2025-09-03,2025-09-03
+22275,Intersection of Alexandra Avenue and Walsh Street,5,0,5,-37.8292584,144.9865959,2025-06-03,2025-06-03
+22327,Morrah Street between Benjamin Street and Park Drive,5,0,5,-37.7955587,144.9551326,2025-06-03,2025-06-03
+22379,Intersection of Leonard Street and The Avenue,5,0,5,-37.7875198,144.9569982,2025-06-03,2025-06-03
+22433,Intersection of Royal Parade and Leonard Street,5,0,5,-37.7877115,144.9592338,2025-06-03,2025-06-03
+22455,Clarendon Street between Whiteman Street and Haig Street,5,0,5,-37.8262608,144.9573521,2025-09-03,2025-09-03
+22513,Intersection of Royal Parade and Story Street,5,0,5,-37.797118,144.958093,2025-06-03,2025-06-03
+22517,Abbotsford Street between Haines Street and Wood Street,5,0,5,-37.7976864,144.9464249,2025-06-03,2025-09-03
+22531,Taylor Mews between Fairbairn Drive and Hobsons Road,5,0,5,-37.7960085,144.9183258,2025-06-03,2025-06-03
+22576,Fairbairn Drive between Tankard Street and Wakefield Street,5,0,5,-37.7971568,144.919961,2025-09-03,2025-09-03
+22659,Peel Street between Dudley Street and Victoria Street,5,5,0,-37.8079378,144.955502,2025-09-03,2025-09-03
+22669,Miller Street between Lothian Street and Dryburgh Street,5,0,5,-37.8054509,144.9437436,2025-09-03,2025-09-03
+22670,Victoria Street between Elizabeth Street and O'Connell Street,5,4,1,-37.8060515,144.9588589,2025-09-03,2025-12-18
+22719,The Righi between Airlie Street and Cl1491,5,0,5,-37.8329193,144.9865407,2025-09-03,2025-09-03
+22751,Intersection of Pasley Street and Pasley Street South,5,0,5,-37.8428975,144.9843728,2025-06-03,2025-06-03
+22856,Caravel Lane between Rakaia Way and Doepel Way,5,0,5,-37.8145795,144.9403751,2025-06-03,2025-06-03
+22928,Garrard Street between Oak Street and Parkville Avenue,5,0,5,-37.779449,144.941932,2025-06-03,2025-06-03
+22954,Harbour Esplanade between McCrae Street and Collins Street,5,5,0,-37.8218402,144.9476752,2025-06-03,2025-06-03
+23041,Lambeth Street between Scarborough Place and Smith Street,5,0,5,-37.7913572,144.9341115,2025-09-03,2025-09-03
+23129,George Street from Alfred Street,5,0,5,-37.7904282,144.941041,2025-06-03,2025-06-03
+23236,Navigation Drive between Collins Street and Harbour Esplanade,5,2,3,-37.8222832,144.9467951,2025-06-03,2025-06-03
+23252,Docklands Drive between Saint Mangos Lane and Waterfront Way,5,4,1,-37.8137988,144.9400835,2025-06-03,2025-06-03
+23273,Reeves Street between Rathdowne Street and Drummond Street,5,0,5,-37.7932737,144.9702813,2025-09-03,2025-09-03
+23275,Augusta Avenue between Pearl River Road and Wattle Road,5,0,5,-37.8158123,144.9375457,2025-06-03,2025-06-03
+23277,Leven Avenue between Pearl River Road and Wattle Road,5,0,5,-37.8155837,144.9374064,2025-06-03,2025-06-03
+23318,Heathcote Road between Manningham Street and Lennon Street,5,0,5,-37.7867632,144.9416067,2025-06-03,2025-06-03
+23343,Seafarer Lane between Collins Street and Australian Wharf,5,5,0,-37.821744,144.9435317,2025-06-03,2025-06-03
+20178,William Street between Flinders Street and Flinders Lane,4,2,2,-37.8191451,144.9597372,2025-09-03,2025-09-03
+20180,Market Street between Flinders Lane and Collins Street,4,2,2,-37.8178588,144.9605653,2025-09-03,2025-09-03
+20186,William Street between Lonsdale Street and Little Lonsdale Street,4,0,4,-37.8133355,144.9571015,2025-06-03,2025-06-03
+20434,Godfrey Street between Bourke Street and Little Collins Street,4,2,2,-37.8175747,144.9541104,2025-09-03,2025-09-03
+20445,Nicholson Place from Little Lonsdale Street,4,0,4,-37.8133981,144.9537139,2025-09-03,2025-09-03
+20510,Intersection of Cardigan Street and Pelham Street,4,4,0,-37.8026679,144.9652192,2025-09-03,2025-09-03
+20529,Intersection of Lygon Street and Argyle Place North,4,1,3,-37.8020964,144.9667937,2025-09-03,2025-09-03
+20537,Intersection of Lygon Street and Palmerston Street,4,0,4,-37.7960007,144.9678685,2025-09-03,2025-09-03
+20572,Intersection of Rathdowne Street and Neill Street,4,0,4,-37.794642,144.9708784,2025-09-03,2025-09-03
+20599,Nicholson Street between Carlton Street and Owen Street,4,0,4,-37.8009153,144.9742602,2025-09-03,2025-09-03
+20907,Intersection of Abbotsford Street and Molesworth Street,4,0,4,-37.7964542,144.9465409,2025-06-03,2025-06-03
+20922,Intersection of Queen Street and Franklin Street,4,0,4,-37.8093152,144.958019,2025-09-03,2025-09-03
+20953,Victoria Street between Peel Street and Capel Street,4,0,4,-37.8059086,144.9555278,2025-06-03,2025-06-03
+21013,Union Street between Queensberry Street and Elm Street,4,0,4,-37.8032245,144.9467288,2025-06-03,2025-06-03
+21029,Victoria Street between Stawell Street and Munster Terrace,4,0,4,-37.804388,144.9424031,2025-06-03,2025-06-03
+21039,Queensberry Street between Stawell Street and Munster Terrace,4,0,4,-37.8023104,144.9428232,2025-06-03,2025-06-03
+21136,Vale Street between Villiers Street and Wreckyn Street,4,0,4,-37.7999106,144.953661,2025-06-03,2025-09-03
+21190,Murphy Street between Flemington Road and Errol Street,4,0,4,-37.7980439,144.9511984,2025-09-03,2025-09-03
+21214,Shiel Street between Dryburgh Street and Canning Street,4,0,4,-37.7967386,144.9426992,2025-06-03,2025-09-03
+21341,Abbotsford Street between Miller Street and Victoria Street,4,0,4,-37.8051821,144.9450729,2025-09-03,2025-09-03
+21355,Curzon Street between Hawke Street and Miller Street,4,0,4,-37.8062348,144.9474912,2025-09-03,2025-09-03
+21542,Intersection of Railway Place and Stanley Street,4,0,4,-37.8105776,144.9451664,2025-09-03,2025-09-03
+21546,Intersection of Railway Place and Hawke Street,4,0,4,-37.8095265,144.9443476,2025-09-03,2025-09-03
+21548,Intersection of Railway Place and Abbotsford Street,4,0,4,-37.8082821,144.9433545,2025-09-03,2025-09-03
+21643,A'Beckett Street between Swanston Street and Elizabeth Street,4,0,4,-37.8090659,144.9614601,2026-03-23,2026-03-23
+21702,Intersection of Bellair Street and Ormond Street,4,0,4,-37.7963889,144.930983,2025-09-03,2025-09-03
+21726,Intersection of Derby Street and Wolseley Parade,4,0,4,-37.7969714,144.9280974,2025-09-03,2025-09-03
+21794,Halford Lane between Musgrove Mews and Smorgon Square,4,0,4,-37.7914693,144.9207434,2025-06-03,2025-06-03
+21901,Powlett Street between Hotham Street and Gipps Street,4,0,4,-37.8134808,144.9855754,2026-02-27,2026-02-27
+21952,Garden Avenue from Wellington Parade,4,0,4,-37.816431,144.9887712,2026-02-16,2026-02-16
+22012,Cecil Street between Whiteman Street and Haig Street,4,0,4,-37.827625,144.9553814,2025-09-03,2025-09-03
+22022,Clarke Street between City Road and Catherine Street,4,0,4,-37.8270201,144.9592367,2025-09-03,2025-09-03
+22060,Cook Street from Riverside Quay,4,0,4,-37.8218417,144.964302,2025-09-03,2025-09-03
+22062,Southgate Avenue between City Road and Southbank Promenade,4,0,4,-37.821032,144.9654603,2025-09-03,2025-09-03
+22068,Fanning Street between City Road and Kavanagh Street,4,0,4,-37.8216517,144.967058,2026-03-31,2026-03-31
+22221,Toorak Road between Walsh Street and Punt Road,4,0,4,-37.8382297,144.9852187,2025-06-03,2025-06-03
+22239,Walsh Street between Toorak Road and Domain Road,4,0,4,-37.835993,144.9851915,2025-06-03,2025-10-09
+22338,Intersection of Gatehouse Street and Story Street,4,0,4,-37.7955958,144.9523641,2025-06-03,2025-06-03
+22385,Intersection of Ievers Street and The Avenue,4,0,4,-37.7815343,144.9574042,2025-06-03,2025-06-03
+22565,Southbank Boulevard between Queens Bridge Street and Riverside Quay,4,0,4,-37.821288,144.9627316,2025-09-03,2025-09-03
+22603,Intersection of Morrah Street and Royal Parade,4,0,4,-37.7958284,144.958252,2025-06-03,2025-06-03
+22618,Intersection of Albert Street and Morrison Place,4,0,4,-37.8096967,144.9765522,2026-01-15,2026-01-15
+22673,Victoria Street between Cobden Street and Peel Street,4,0,4,-37.805886,144.9565779,2025-11-20,2025-11-20
+22674,Curzon Street between Arden Street and Baillie Street,4,0,4,-37.8012486,144.948553,2025-06-03,2025-06-03
+22713,Intersection of Anderson Street and Fairlie Court,4,0,4,-37.832589,144.9839695,2025-09-03,2025-09-03
+22734,Park Street between St Martins Lane and Domain Road,4,0,4,-37.8345698,144.9825169,2025-06-03,2025-06-03
+22816,Hardwick Lane between Mawbey Street and Colonial Place,4,0,4,-37.7903417,144.9227388,2025-09-03,2025-09-03
+22867,Lloyd Street between Arden Street and South Kensington Railway,4,0,4,-37.7995658,144.9344942,2025-09-03,2025-09-03
+22895,Brentani Way between Village Street and Georgiana Street,4,2,2,-37.8213387,144.9505957,2025-06-03,2025-06-03
+22914,Cumberland Street between Bourke Street and Victoria Harbour Promenade,4,0,4,-37.8197541,144.9427063,2025-06-03,2025-06-03
+22919,Parkville Avenue between Garrard Street and Strickland Road,4,0,4,-37.7787374,144.941616,2025-06-03,2025-06-03
+22924,Sauvage Street between Strickland Road and Park Street,4,0,4,-37.7765671,144.9412521,2025-06-03,2025-06-03
+22930,Carrangall Place between Parkville Avenue and Garrard Street,4,0,4,-37.7795298,144.9410556,2025-06-03,2025-06-03
+22942,Fishplate Lane between Batmans Hill Drive and Village Street,4,0,4,-37.8195457,144.9492902,2025-09-03,2025-09-03
+22952,Rakaia Way between Docklands Drive and Caravel Lane,4,0,4,-37.8141621,144.9405416,2025-06-03,2025-06-03
+22972,Intersection of Bellair Street and Anthony Street,4,0,4,-37.7898731,144.9293391,2025-09-24,2025-09-24
+22994,Intersection of Eastwood Street and Parsons Street,4,0,4,-37.7896161,144.9297762,2025-09-03,2025-09-03
+23219,Cliveden Close from Wellington Parade South,4,0,4,-37.8166401,144.9763539,2025-12-18,2025-12-18
+23274,Wattle Road between Docklands Drive and Newquay Promenade,4,0,4,-37.8155227,144.9368804,2025-06-03,2025-06-03
+20097,Little Collins Street between Swanston Street and Elizabeth Street,3,0,3,-37.8147631,144.965111,2025-06-03,2025-09-03
+20222,Flinders Street between William Street and King Street,3,0,3,-37.8199321,144.959185,2025-09-03,2025-09-03
+20350,Little William Street between Bourke Street and Little Bourke Street,3,0,3,-37.8152181,144.9585676,2025-06-03,2025-06-03
+20465,Intersection of Bouverie Street and Lincoln Square South,3,3,0,-37.8030868,144.9618987,2025-09-03,2025-09-03
+20507,Intersection of Cardigan Street and Argyle Place South,3,1,2,-37.8033371,144.9648645,2025-09-03,2026-03-11
+20553,Intersection of Drummond Street and Palmerston Street,3,0,3,-37.7960428,144.9692523,2025-09-03,2025-09-03
+20568,Intersection of Rathdowne Street and Pitt Street,3,0,3,-37.7956142,144.9707127,2025-09-03,2025-09-03
+20586,Intersection of Canning Street and Pitt Street,3,0,3,-37.795908,144.9733213,2025-09-03,2025-09-03
+20849,Grattan Street between Leicester Street and Barry Street,3,0,3,-37.8000831,144.9604606,2025-09-03,2025-09-03
+20908,Intersection of Abbotsford Street and Wood Street,3,0,3,-37.7974974,144.9465292,2025-06-03,2025-06-03
+21024,Little Lothian Street South from Lothian Street,3,0,3,-37.8039201,144.9447854,2025-09-03,2025-09-03
+21082,Errol Street between Queensberry Street and Arden Street,3,0,3,-37.8021853,144.949779,2025-06-03,2025-06-03
+21110,Intersection of Courtney Street and Capel Street,3,0,3,-37.8031566,144.955624,2025-09-03,2025-09-03
+21151,Curzon Street between Arden Street and O'Shanassy Street,3,0,3,-37.8003689,144.9487068,2025-06-03,2025-06-03
+21254,Chapman Street between Harker Street and Abbotsford Street,3,0,3,-37.7962765,144.9486431,2025-06-03,2025-09-03
+21282,Intersection of Chelmsford Street and Barrett Street,3,0,3,-37.7965851,144.9340439,2025-09-03,2025-09-03
+21297,Fogarty Street between Arden Street and Green Street,3,0,3,-37.7991564,144.939982,2025-06-03,2025-06-03
+21298,Intersection of Arden Street and Fogarty Street,3,0,3,-37.7999387,144.9398296,2025-06-03,2025-06-03
+21306,Intersection of Langford Street and Green Street,3,0,3,-37.7983566,144.937064,2025-06-03,2025-06-03
+21363,Intersection of Barrup Street and Murchison Street,3,0,3,-37.7998927,144.9736656,2025-09-03,2025-09-03
+21393,Intersection of William Street and Capel Street,3,0,3,-37.8080027,144.9547897,2025-09-03,2025-09-03
+21525,Intersection of William Street and A'Beckett Street,3,3,0,-37.8107039,144.9558483,2025-09-03,2025-09-03
+21636,Queen Street between A'Beckett Street and Franklin Street,3,2,1,-37.8097219,144.9582623,2025-09-03,2025-09-03
+21700,Intersection of Bellair Street and Wolseley Parade,3,0,3,-37.7954536,144.930701,2025-09-03,2025-09-03
+21704,Intersection of Bellair Street and Tennyson Street,3,0,3,-37.7972351,144.9313332,2025-09-03,2025-09-03
+21735,Tennyson Street between Altona Street and Childers Street,3,0,3,-37.7995073,144.9273699,2025-09-03,2025-09-03
+21806,Greenham Place between Watkins Way and Stockmans Way,3,0,3,-37.7920189,144.9207907,2025-06-03,2025-06-03
+21938,Powlett Street between Wellington Parade and George Street,3,0,3,-37.8154643,144.985468,2026-03-16,2026-03-16
+21943,Intersection of Clarendon Street and George Street,3,0,3,-37.8149295,144.9826672,2025-12-04,2025-12-04
+21971,Wellington Crescent from Wellington Parade South,3,0,3,-37.8171908,144.9780503,2026-01-15,2026-01-15
+21973,Jolimont Lane between Jolimont Street and Maxwell Lane,3,0,3,-37.8175143,144.9794769,2025-12-18,2025-12-18
+21988,Charles Street between Palmer Street and Wellington Parade South,3,0,3,-37.8171607,144.9812931,2026-01-15,2026-01-15
+22016,Clarendon Street between Haig Street and City Road,3,0,3,-37.8269337,144.9576606,2025-09-03,2025-09-03
+22039,Moray Street between City Road and Catherine Street,3,0,3,-37.8265183,144.9603544,2025-09-03,2025-09-03
+22058,Southbank Boulevard between Riverside Quay and City Road,3,0,3,-37.8219848,144.9631964,2025-09-03,2025-09-03
+22178,King Street between Kings Bridge and Flinders Street,3,0,3,-37.8213308,144.9581906,2025-09-03,2025-09-03
+22181,Kings Way between City Road and Whiteman Street,3,2,1,-37.8253879,144.9597407,2025-09-03,2025-09-03
+22202,Intersection of Bromby Street and Adams Street,3,3,0,-37.8350397,144.9776219,2025-09-03,2025-09-03
+22204,Arnold Street between Toorak Road and Bromby Street,3,0,3,-37.8361147,144.9763843,2025-06-03,2025-09-03
+22224,Intersection of Domain Road and Domain Street,3,0,3,-37.8336087,144.9789359,2025-06-03,2025-06-03
+22226,Intersection of Domain Road and Millswyn Street,3,0,3,-37.8338401,144.9807394,2025-09-03,2025-09-03
+22264,Intersection of Domain Street and Bromby Street,3,0,3,-37.835184,144.9786752,2025-06-03,2025-06-03
+22286,Intersection of Walsh Street and Acland Street,3,0,3,-37.833475,144.9857414,2025-09-03,2025-09-03
+22313,Park Drive between Flemington Road and Story Street,3,0,3,-37.7968087,144.9533478,2025-06-03,2025-06-03
+22362,Intersection of Degraves Street and Fitzgibbon Street,3,0,3,-37.7935573,144.9570734,2025-06-03,2025-06-03
+22444,Maxwell Lane between Jolimont Road and Agnes Street,3,0,3,-37.8168955,144.9793709,2025-12-18,2025-12-18
+22471,Intersection of St Kilda Road and Toorak Road,3,0,3,-37.8366767,144.9760763,2025-06-03,2025-09-03
+22567,Riverside Quay between Southbank Boulevard and Cook Street,3,0,3,-37.8215665,144.9635656,2025-09-03,2025-09-03
+22591,Intersection of Flemington Road and Melrose Street,3,0,3,-37.7900983,144.9434112,2025-06-03,2025-06-03
+22593,Intersection of Story Street and Benjamin Street,3,0,3,-37.7968653,144.9553522,2025-06-03,2025-06-03
+22594,Intersection of Story Street and Fitzgibbon Street,3,0,3,-37.7970158,144.956625,2025-06-03,2025-06-03
+22604,Intersection of Bayles Street and Royal Parade,3,0,3,-37.7945291,144.9584106,2025-06-03,2025-06-03
+22606,Intersection of Royal Parade and Degraves Street,3,0,3,-37.793726,144.9585813,2025-06-03,2025-06-03
+22626,Gipps Street between Hoddle Street and Darling Street,3,0,3,-37.8135458,144.9901857,2026-01-15,2026-01-15
+22629,Intersection of Wellington Parade South and Wellington Crescent,3,0,3,-37.8162703,144.9781253,2025-06-03,2025-06-03
+22652,Intersection of Wills Street and A'Beckett Street,3,3,0,-37.8102781,144.9570343,2025-09-03,2025-09-03
+22662,Intersection of King Street and Walsh Street,3,0,3,-37.808687,144.9518796,2025-09-03,2025-09-03
+22664,Intersection of Hawke Street and Ireland Street,3,0,3,-37.8079889,144.9461406,2025-12-04,2025-12-04
+22679,Intersection of Abbotsford Street and Provost Street,3,0,3,-37.8018071,144.9455874,2025-06-03,2025-06-03
+22680,Intersection of Abbotsford Street and Baillie Street,3,0,3,-37.8012717,144.9456821,2025-06-03,2025-06-03
+22690,Flemington Road between Harcourt Street and Murphy Street,3,0,3,-37.7973005,144.9524448,2025-06-03,2025-06-03
+22701,Intersection of St Kilda Road and Government House Drive,3,0,3,-37.8258358,144.9714553,2025-09-03,2025-09-03
+22862,McCrae Street between Wurundjeri Way and Batmans Hill Drive,3,0,3,-37.821754,144.950945,2025-06-03,2025-09-03
+22934,Manchester Lane between Cade Way and Kirrip Crescent,3,0,3,-37.7774354,144.9387237,2025-06-03,2025-06-03
+23091,Smith Street between Lambeth Street and Thompson Street,3,0,3,-37.791703,144.9343301,2025-09-03,2025-09-03
+23102,Intersection of Stubbs Street and Robertson Street,3,0,3,-37.7932547,144.935278,2025-09-03,2025-09-03
+23110,Alfred Street between Boundary Road and Western Link Road,3,0,3,-37.7905438,144.9387697,2025-06-03,2025-06-03
+23342,Adela Lane from Collins Street,3,3,0,-37.8210903,144.9422498,2025-06-03,2025-06-03
+20068,Intersection of Spencer Street and Flinders Lane,2,0,2,-37.8201274,144.9545298,2025-09-03,2025-09-03
+20218,Flinders Street between Queen Street and Market Street,2,0,2,-37.8190741,144.9618513,2025-09-03,2025-09-03
+20234,Windsor Place between Bourke Street and Little Collins Street,2,0,2,-37.8120057,144.9726946,2025-09-03,2025-09-03
+20275,Hayward Lane between Lonsdale Street and Little Lonsdale Street,2,0,2,-37.810306,144.9673832,2025-06-03,2025-09-03
+20333,Drewery Alley from Drewery Lane,2,0,2,-37.8110278,144.9636635,2025-09-03,2025-09-03
+20414,Ramsay Lane between Bourke Street and Little Bourke Street,2,0,2,-37.8156893,144.9571111,2025-06-03,2025-06-03
+20438,Pender Alley from Little Bourke Street,2,0,2,-37.8153518,144.9544886,2025-06-03,2025-06-03
+20498,Intersection of Keppel Street and Palmerston Street,2,0,2,-37.7957687,144.9666694,2025-09-03,2025-09-03
+20525,Intersection of Lygon Street and Argyle Place South,2,0,2,-37.803596,144.966537,2025-09-03,2025-09-03
+20576,Intersection of Canning Street and Owen Street,2,0,2,-37.8003712,144.9723224,2025-09-03,2025-09-03
+20602,Intersection of Barrup Street and Owen Street,2,0,2,-37.8006224,144.9735629,2025-09-03,2025-09-03
+20740,Earl Street between Lygon Street and Cardigan Street,2,0,2,-37.8060612,144.9655791,2025-09-03,2025-09-03
+20880,Nicholson Street between Elgin Street and Palmerston Street,2,0,2,-37.796988,144.9749307,2025-09-03,2025-09-03
+20881,Intersection of Nicholson Street and Palmerston Street,2,0,2,-37.7967066,144.9749787,2025-09-03,2025-09-03
+20936,Intersection of Peel Street and Princess Street,2,0,2,-37.8048683,144.9560082,2025-06-03,2025-06-03
+21030,Intersection of Victoria Street and Munster Terrace,2,0,2,-37.8044022,144.9419633,2025-09-03,2025-09-03
+21048,Intersection of Arden Street and Munster Terrace,2,0,2,-37.8001355,144.9432839,2025-09-03,2025-09-03
+21057,Little Dryburgh Street North from Lothian Street,2,0,2,-37.8009402,144.9444927,2025-09-03,2025-09-03
+21195,Chapman Street between Errol Street and Harker Street,2,0,2,-37.7976225,144.9503217,2025-06-03,2025-06-03
+21264,Intersection of Eastwood Street and Hardiman Street,2,0,2,-37.7954554,144.9313726,2025-09-03,2025-09-03
+21284,Intersection of Chelmsford Street and Elizabeth Street,2,0,2,-37.7964148,144.9325295,2025-09-03,2025-09-03
+21332,Intersection of Miller Street and Anderson Street,2,0,2,-37.8052304,144.9418555,2025-09-03,2025-09-03
+21337,Dryburgh Street between Miller Street and Victoria Street,2,0,2,-37.8047591,144.9432913,2025-09-03,2025-09-03
+21482,Adderley Street between Dudley Street and Rosslyn Street,2,0,2,-37.8105978,144.9475887,2025-09-03,2025-09-03
+21520,Singers Lane between Wills Street and La Trobe Street,2,0,2,-37.8109623,144.9568698,2025-09-03,2025-09-03
+21551,Elizabeth Street between Flemington Road and Grattan Street,2,0,2,-37.8000152,144.9577511,2025-09-03,2025-09-03
+21558,Intersection of Swanston Street and Lincoln Square North,2,0,2,-37.8017021,144.9638477,2025-09-03,2025-09-03
+21618,Swanston Street between La Trobe Street and Little La Trobe Street,2,0,2,-37.8092144,144.9635611,2025-06-03,2025-06-03
+21623,Victoria Street between Swanston Street and Bouverie Street,2,0,2,-37.8066896,144.9625363,2025-09-03,2025-09-03
+21656,Intersection of Elizabeth Street and Fink Street,2,0,2,-37.7972721,144.9328001,2025-09-03,2025-09-03
+21713,Intersection of Tennyson Street and Southey Street,2,0,2,-37.7976679,144.9305165,2025-09-03,2025-09-03
+21796,Howlett Street between Smorgon Square and Mawbey Street,2,0,2,-37.7898675,144.9227303,2025-09-03,2025-09-03
+21809,Vincent Place from Stockmans Way,2,0,2,-37.7924821,144.9207875,2025-06-03,2025-06-03
+21894,Intersection of Clarendon Street and Gipps Street,2,0,2,-37.8127341,144.9830419,2025-12-18,2025-12-18
+21896,Hotham Street between Powlett Street and Clarendon Street,2,0,2,-37.8139717,144.9851125,2026-02-16,2026-02-16
+21951,Wellington Parade between Hoddle Street and Simpson Street,2,0,2,-37.8166083,144.9882351,2026-03-16,2026-03-16
+21974,Intersection of Jolimont Street and Jolimont Lane,2,0,2,-37.8183739,144.9793099,2026-01-15,2026-01-15
+21976,Jolimont Street between Charles Street and Agnes Street,2,0,2,-37.8185561,144.9810173,2026-01-15,2026-01-15
+22013,City Road between West Gate Freeway and Clarendon Street,2,0,2,-37.8281963,144.9573155,2025-09-03,2025-09-03
+22023,Intersection of Clarke Street and Catherine Street,2,0,2,-37.8271694,144.9592442,2025-09-03,2025-09-03
+22075,Southbank Boulevard between Moore Street and Kavanagh Street,2,0,2,-37.8231325,144.9657021,2025-09-03,2025-09-03
+22208,Adams Street between Toorak Road and Bromby Street,2,0,2,-37.8352857,144.9775364,2025-06-03,2025-06-03
+22209,Toorak Road between St Kilda Road and Adams Street,2,0,2,-37.8371322,144.9768783,2025-09-03,2025-09-03
+22218,Intersection of Toorak Road and Marne Street,2,0,2,-37.8380346,144.9835722,2025-06-03,2025-06-03
+22245,Park Street between Toorak Road and Mason Street,2,0,2,-37.8374004,144.9817865,2025-06-03,2025-06-03
+22266,Intersection of Anderson Street and Clowes Street,2,0,2,-37.8304904,144.9843988,2025-09-03,2025-09-03
+22285,Intersection of Anderson Street and Acland Street,2,0,2,-37.83323,144.9838395,2025-09-03,2025-09-03
+22294,Kurneh Place from Domain Road,2,0,2,-37.8338968,144.9848353,2025-09-03,2025-09-03
+22326,Intersection of Morrah Street and Wimble Street,2,0,2,-37.7956391,144.9558229,2025-06-03,2025-06-03
+22401,Oak Street between Park Street and Poplar Road,2,0,2,-37.7778405,144.9426165,2025-06-03,2025-06-03
+22491,Intersection of Lansdowne Street and Cathedral Place,2,0,2,-37.8109937,144.9782508,2025-10-27,2025-10-27
+22522,Lloyd Street between Arden Street and Bruce Street,2,0,2,-37.7990573,144.935402,2025-09-03,2025-09-03
+22566,Intersection of Riverside Quay and Cook Street,2,0,2,-37.8213815,144.9638885,2025-09-03,2025-09-03
+22609,Intersection of Harbour Esplanade and Bourke Street,2,0,2,-37.8187966,144.9470154,2025-06-03,2025-06-03
+22633,Intersection of Wellington Parade South and Charles Street,2,0,2,-37.8166413,144.9813434,2026-03-16,2026-03-16
+22650,Intersection of Elizabeth Street and Little La Trobe Street,2,2,0,-37.8097879,144.9610204,2025-09-03,2025-09-03
+22654,Intersection of King Street and Jeffcott Street,2,2,0,-37.8113911,144.9535564,2025-09-03,2025-09-03
+22660,Intersection of Chetwynd Street and Stanley Street,2,0,2,-37.8065139,144.9521449,2025-09-03,2025-09-03
+22672,Intersection of Victoria Street and Cobden Street,2,0,2,-37.8060768,144.9570546,2025-11-20,2025-11-20
+22675,Intersection of Curzon Street and Baillie Street,2,0,2,-37.8016187,144.9484879,2025-06-03,2025-06-03
+22689,Intersection of Flemington Road and Murphy Street,2,0,2,-37.7971345,144.9522376,2025-06-03,2025-06-03
+22717,Intersection of Airlie Street and The Righi,2,0,2,-37.8329796,144.9867445,2025-09-03,2025-09-03
+22725,Intersection of Toorak Road and Hope Street,2,0,2,-37.8374478,144.9790527,2025-06-03,2025-06-03
+22773,Gardner Lane between McTaggart Street and Woodruff Street,2,0,2,-37.7918727,144.9227158,2025-06-03,2025-06-03
+22896,Georgiana Street between McCrae Street and Collins Street,2,2,0,-37.821579,144.9504667,2025-06-03,2025-06-03
+22897,Mayfield Place between Aurora Lane and Wurundjeri Way,2,0,2,-37.8191835,144.9503267,2025-09-03,2025-09-03
+22940,Barak Street between Cade Way and Strickland Road,2,0,2,-37.7777262,144.9411137,2025-06-03,2025-06-03
+22966,Intersection of Bellair Street and Wight Street,2,0,2,-37.7934114,144.9302352,2025-09-03,2025-09-03
+22968,Intersection of Bellair Street and McMeikan Street,2,0,2,-37.7919741,144.9298562,2025-09-03,2025-09-03
+22970,Intersection of Bellair Street and Coote Street,2,0,2,-37.7904587,144.929485,2025-09-03,2025-09-03
+22991,Deveney Street between Market Street and Calwell Street,2,0,2,-37.7890276,144.9275556,2025-06-03,2025-06-03
+22996,Intersection of Eastwood Street and Mulgrave Street,2,0,2,-37.7905723,144.9300024,2025-09-03,2025-09-03
+23005,Intersection of McCracken Street and Gordon Crescent,2,0,2,-37.7909997,144.9278466,2025-09-03,2025-09-03
+23007,Intersection of McCracken Street and Hopetoun Street,2,0,2,-37.7917267,144.9278273,2025-10-09,2025-10-09
+23015,Intersection of Robertson Street and Lambeth Street,2,0,2,-37.7931628,144.9337934,2025-09-03,2025-09-03
+23035,McCracken Street between Wight Street and Epsom Road,2,0,2,-37.7937065,144.9277826,2025-09-03,2025-09-03
+23042,Intersection of Lambeth Street and Scarborough Place,2,0,2,-37.7912075,144.9340947,2025-09-03,2025-09-03
+23044,Intersection of Rankins Road and Mulgrave Street,2,0,2,-37.7907472,144.931681,2025-09-03,2025-09-03
+23058,Intersection of Parsons Street and Stubbs Street,2,0,2,-37.7902926,144.9358372,2025-09-03,2025-09-03
+23060,Porter Lane from Deveney Street,2,0,2,-37.7893457,144.9271018,2025-06-03,2025-06-03
+23081,Intersection of Stubbs Street and Scarborough Place,2,0,2,-37.7913744,144.9356346,2025-09-03,2025-09-03
+23125,Caytre Crescent between Buncle Street and Pampas Street,2,0,2,-37.7949147,144.9395545,2025-06-03,2025-06-03
+23148,Sutton Street between Melrose Street and Boundary Road,2,0,2,-37.7924666,144.9414247,2025-09-03,2025-09-03
+23186,Danks Lane between Epsom Road and Percy Street,2,0,2,-37.7918533,144.9257877,2025-09-03,2025-09-03
+23269,Little Errol Street between George Johnson Lane and Little Errol Street,2,0,2,-37.8038123,144.9500481,2025-06-03,2025-06-03
+23294,Waterside Place between Bourke Street and Victoria Harbour Promenade,2,0,2,-37.8199377,144.9418368,2025-06-03,2025-06-03
+23334,South Wharf Drive between Riggers Place and Bass Lane,2,0,2,-37.8221863,144.936223,2025-06-03,2025-06-03
+23346,Glenti Place from Docklands Drive,2,0,2,-37.8151091,144.9387303,2025-06-03,2025-06-03
+23368,PT5195 from Power Street,2,0,2,-37.8244073,144.9629151,2025-06-03,2025-06-03
+10714,Banana Alley between Queens Bridge and Flinders Walk,1,0,1,-37.8196833,144.9626161,2025-09-03,2025-09-03
+20138,Exhibition Street between Flinders Street and Flinders Lane,1,0,1,-37.8157641,144.9722013,2025-12-29,2025-12-29
+20214,Flinders Street between Swanston Street and Elizabeth Street,1,0,1,-37.8175797,144.9667023,2026-03-31,2026-03-31
+20231,Liverpool Street between Bourke Street and Little Bourke Street,1,0,1,-37.8114442,144.9714902,2025-09-03,2025-09-03
+20246,Throssell Lane between Spring Street and Flinders Lane,1,0,1,-37.8149151,144.9742727,2025-06-03,2025-06-03
+20255,Chester Lane from Flinders Lane,1,0,1,-37.8147667,144.9710752,2025-06-03,2025-06-03
+20280,Bennetts Lane from Little Lonsdale Street,1,0,1,-37.8090552,144.9677691,2026-03-31,2026-03-31
+20285,Celestial Avenue from Little Bourke Street,1,0,1,-37.8118556,144.9662562,2025-09-03,2025-09-03
+20301,Watson Place from Flinders Lane,1,0,1,-37.815792,144.9680645,2025-06-03,2025-06-03
+20348,Little Queen Street between Bourke Street and Little Bourke Street,1,0,1,-37.8147826,144.9594367,2025-06-03,2025-06-03
+20365,Hardware Street between Lonsdale Street and Little Lonsdale Street,1,0,1,-37.8124879,144.9606982,2025-09-03,2025-09-03
+20377,Racing Club Lane from Little Bourke Street,1,0,1,-37.81375,144.9616678,2025-09-03,2025-09-03
+20380,Penfold Place from Little Collins Street,1,0,1,-37.815577,144.9614387,2025-06-03,2025-06-03
+20381,McKillop Street between Bourke Street and Little Collins Street,1,0,1,-37.8153568,144.9618154,2025-06-03,2025-06-03
+20441,Merriman Lane between Little Lonsdale Street and Lonsdale Street,1,0,1,-37.8139016,144.9535781,2025-06-03,2025-06-03
+20467,Intersection of Bouverie Street and Lincoln Square North,1,0,1,-37.801492,144.9621758,2025-09-23,2025-09-23
+20490,Swanston Street between Grattan Street and Faraday Street,1,0,1,-37.8001247,144.9639139,2025-06-03,2025-06-03
+20539,Intersection of Lygon Street and Lytton Street,1,0,1,-37.793661,144.9682714,2025-09-03,2025-09-03
+20560,Intersection of Rathdowne Street and Carlton Street,1,0,1,-37.800738,144.9698294,2025-09-03,2025-09-03
+20570,Intersection of Rathdowne Street and Kay Street,1,0,1,-37.7950516,144.9708085,2025-09-03,2025-09-03
+20577,Intersection of Canning Street and Murchison Street,1,0,1,-37.7998741,144.9724074,2025-09-03,2025-09-03
+20798,Queensberry Place from Queensberry Street,1,0,1,-37.8050783,144.9641963,2025-06-03,2025-06-03
+20894,Intersection of Albert Street and Eades Street,1,0,1,-37.8102021,144.9810888,2026-02-16,2026-02-16
+20903,Boundary Road between Steel Street and Macaulay Road,1,0,1,-37.795707,144.9388901,2025-06-03,2025-06-03
+20919,Intersection of Flemington Road and Abbotsford Street,1,0,1,-37.7935724,144.9477662,2025-06-03,2025-06-03
+20957,Capel Place from Capel Street,1,0,1,-37.8041468,144.9547176,2025-09-03,2025-09-03
+20989,Little Errol Street from Leveson Street,1,0,1,-37.8039982,144.9501133,2025-09-03,2025-09-03
+21005,Little Curzon Street between Curzon Street and Victoria Street,1,0,1,-37.8040754,144.9484367,2025-06-03,2025-06-03
+21073,Curzon Street between Baillie Street and Provost Street,1,0,1,-37.8017771,144.9484598,2025-06-03,2025-06-03
+21094,Cl0214 from Leveson Street,1,0,1,-37.8028886,144.9508971,2025-06-03,2025-06-03
+21119,McInerney Lane from Capel Street,1,0,1,-37.8027321,144.9560945,2025-06-03,2025-06-03
+21140,Parkside Lane from Vale Street,1,0,1,-37.7995432,144.9536598,2025-06-03,2025-06-03
+21160,O'Shanassy Street between Lothian Street and Dryburgh Street,1,0,1,-37.7997357,144.9446072,2025-06-03,2025-06-03
+21198,Errol Street between Chapman Street and Harker Street,1,0,1,-37.7973788,144.9505148,2026-02-18,2026-02-18
+21244,Brougham Street between Dryburgh Street and Melrose Street,1,0,1,-37.7934726,144.9424019,2025-06-03,2025-06-03
+21253,Dryburgh Street between Brougham Street and Curran Street,1,0,1,-37.7930546,144.9451445,2025-06-03,2025-06-03
+21260,Intersection of Macaulay Road and Eastwood Street,1,0,1,-37.7944879,144.9311367,2025-09-03,2025-09-03
+21271,Intersection of Albermarle Street and Hardiman Street,1,0,1,-37.7957111,144.9333826,2025-09-03,2025-09-03
+21273,Bent Street between Hardiman Street and Macaulay Road,1,0,1,-37.7952707,144.9351424,2025-09-03,2025-09-03
+21279,Intersection of Chelmsford Street and Albermarle Street,1,0,1,-37.7965641,144.9333019,2025-09-03,2025-09-03
+21294,Fogarty Street between Henderson Street and Macaulay Road,1,0,1,-37.7978691,144.9411006,2025-06-03,2025-06-03
+21307,Langford Street between Green Street and Gracie Street,1,0,1,-37.798251,144.9370346,2025-09-03,2025-09-03
+21517,Intersection of King Street and Batman Street,1,0,1,-37.8103854,144.9530932,2025-09-03,2025-09-03
+21597,Victoria Parade between Nicholson Street and La Trobe Street,1,0,1,-37.8075466,144.9721961,2025-09-03,2025-09-03
+21653,Intersection of Laurens Street and Queensberry Street,1,0,1,-37.8021038,144.9415664,2025-09-03,2025-09-03
+21658,Intersection of Barrett Street and Fink Street,1,0,1,-37.7975466,144.9344562,2025-09-03,2025-09-03
+21663,Intersection of Elizabeth Street and Bruce Street,1,0,1,-37.7981235,144.9331051,2025-09-03,2025-09-03
+21668,Intersection of Arden Street and Elizabeth Street,1,0,1,-37.7991237,144.9335452,2025-09-03,2025-09-03
+21707,Intersection of Arden Street and Southey Street,1,0,1,-37.7987346,144.9308452,2025-09-03,2025-09-03
+21748,Intersection of Kensington Road and Derby Street,1,0,1,-37.7948916,144.9262249,2025-09-03,2025-09-03
+21751,Epsom Road between Kensington Road and The Ridgeway,1,0,1,-37.7936936,144.9272547,2025-09-03,2025-09-03
+21754,Cl0534 from Kensington Road,1,0,1,-37.793877,144.9268241,2025-09-03,2025-09-03
+21762,Westbourne Road between Epsom Road and Belmont Road,1,0,1,-37.7915447,144.924991,2025-06-03,2025-06-03
+21813,Stockmans Way between Cakebread Mews and Willis Street,1,0,1,-37.7928279,144.9182033,2025-06-03,2025-06-03
+21819,Holsten Lane North from Speakmen Street,1,0,1,-37.7946823,144.9183652,2025-06-03,2025-06-03
+21853,Intersection of Gisborne Street and Cathedral Place,1,0,1,-37.8104916,144.9753444,2025-10-27,2025-10-27
+21921,Simpson Street between George Street and Hotham Street,1,0,1,-37.8146571,144.9880308,2026-02-27,2026-02-27
+21981,Intersection of Jolimont Street and Jolimont Terrace,1,0,1,-37.8186267,144.9816895,2026-01-15,2026-01-15
+21984,Intersection of Agnes Street and Palmer Street,1,0,1,-37.8175158,144.9799694,2026-01-15,2026-01-15
+22041,Haig Lane between Kings Way and Clarke Street,1,0,1,-37.8260031,144.9590164,2025-09-03,2025-09-03
+22043,Kings Way between Kavanagh Street and City Road,1,0,1,-37.8267445,144.9609187,2025-09-03,2025-09-03
+22044,Intersection of Kings Way and Kavanagh Street,1,0,1,-37.8268175,144.9609908,2025-09-03,2025-09-03
+22129,Boundary Street between Rogers Street and West Gate Freeway,1,0,1,-37.8240444,144.9383268,2025-09-03,2025-09-03
+22161,Intersection of Salmon Street and Cook Street,1,0,1,-37.8275638,144.922726,2025-06-03,2025-06-03
+22175,Spencer Street Bridge between Spencer Street and Clarendon Street,1,0,1,-37.8227835,144.9560092,2025-09-03,2025-09-03
+22179,Kings Bridge between King Street and Yarra Promenade,1,0,1,-37.8214372,144.9582119,2025-09-03,2025-09-03
+22200,Intersection of Bromby Street and Arnold Street,1,0,1,-37.8349151,144.9766673,2025-09-03,2025-09-03
+22210,Intersection of Toorak Road and Adams Street,1,0,1,-37.8371808,144.977254,2025-09-03,2025-09-03
+22214,Intersection of Toorak Road and Millswyn Street,1,0,1,-37.8375595,144.9799117,2025-06-03,2025-06-03
+22220,Intersection of Toorak Road and Walsh Street,1,0,1,-37.8381759,144.9846851,2025-06-03,2025-06-03
+22232,Intersection of Domain Road and Marne Street,1,0,1,-37.8343323,144.9843965,2025-09-03,2025-09-03
+22250,Randall Place between Park Street and Mason Street,1,0,1,-37.8355767,144.9815433,2025-09-03,2025-09-03
+22349,Cl1394 from Park Drive,1,0,1,-37.7950844,144.9556935,2025-06-03,2025-06-03
+22371,Gatehouse Street between Royal Parade and Park Drive,1,0,1,-37.7924526,144.9579095,2026-02-18,2026-02-18
+22446,Flinders Street between Spencer Street and Wurundjeri Way,1,0,1,-37.8215646,144.9528357,2025-09-03,2025-09-03
+22450,Batmans Hill Drive between Wurundjeri Way and Collins Street,1,0,1,-37.8210223,144.9490941,2025-06-03,2025-06-03
+22457,Kings Way between Kavanagh Street and Miles Street,1,0,1,-37.8268754,144.9616574,2025-09-03,2025-09-03
+22505,Intersection of Swanston Street and Lincoln Square South,1,1,0,-37.8032286,144.9635848,2025-09-03,2025-09-03
+22509,Intersection of Lygon Street and Macpherson Street,1,0,1,-37.7857666,144.9693919,2025-09-03,2025-09-03
+22551,La Trobe Street between Adderley Street and Wurundjeri Way,1,0,1,-37.8142079,144.9475562,2025-09-03,2025-09-03
+22564,Intersection of Southbank Boulevard and Riverside Quay,1,0,1,-37.8218958,144.9631104,2025-09-03,2025-09-03
+22611,Intersection of Collins Street and Market Street,1,0,1,-37.8172086,144.9603159,2025-09-03,2025-09-03
+22624,Grey Street between Darling Street and Simpson Street,1,0,1,-37.8123541,144.9895319,2026-01-15,2026-01-15
+22625,Gipps Street between Hoddle Street and Darling Street,1,0,1,-37.8135001,144.9897843,2026-01-15,2026-01-15
+22655,Intersection of Dudley Street and Milton Street,1,0,1,-37.8088118,144.9540956,2025-09-03,2025-09-03
+22677,Curzon Street between Provost Street and Queensberry Street,1,0,1,-37.8024919,144.948099,2025-06-03,2025-06-03
+22687,Intersection of Flemington Road and Villiers Street,1,0,1,-37.7985708,144.9540385,2025-09-03,2025-09-03
+22691,Intersection of Alexandra Avenue and Swan Street Bridge,1,0,1,-37.8236428,144.9767347,2025-09-03,2025-09-03
+22699,Intersection of St Kilda Road and Grant Street,1,0,1,-37.825002,144.9711608,2025-09-03,2025-09-03
+22707,Intersection of Domain Road and Dallas Brooks Drive,1,0,1,-37.8333586,144.9761487,2025-09-03,2025-09-03
+22709,Intersection of Domain Road and Hope Street,1,0,1,-37.8337372,144.979945,2025-09-03,2025-09-03
+22711,Intersection of Domain Road and Leopold Street,1,0,1,-37.8341862,144.9833814,2025-09-03,2025-09-03
+22723,Intersection of St Kilda Road and Bromby Street,1,0,1,-37.8347099,144.9748844,2025-09-03,2025-09-03
+22732,Park Street between Randall Place and St Martins Lane,1,0,1,-37.8355912,144.9821591,2025-06-03,2025-06-03
+22733,Intersection of Park Street and St Martins Lane,1,0,1,-37.8354806,144.9823266,2025-06-03,2025-06-03
+22737,Mason Street between Randall Place and St Martins Lane,1,0,1,-37.8354615,144.9810611,2025-11-20,2025-11-20
+22739,Intersection of Millswyn Street and St Martins Lane,1,0,1,-37.8352485,144.9803996,2025-09-03,2025-09-03
+22775,St Bishoy Lane between La Trobe Street and Sutherland Street,1,0,1,-37.8106484,144.9610602,2025-09-03,2025-09-03
+22776,Westbourne Road between Belmont Road and Bayswater Road,1,0,1,-37.7929199,144.9224843,2025-06-03,2025-06-03
+22798,Stockmans Way between Watkins Way and Colonial Place,1,0,1,-37.791151,144.9227257,2025-06-03,2025-06-03
+22804,Intersection of Wurundjeri Way and Batmans Hill Drive,1,0,1,-37.8227017,144.9499658,2025-09-03,2025-09-03
+22916,Hubbuck Lane between Merchant Street and Cumberland Street,1,0,1,-37.8196264,144.9430636,2025-09-03,2025-09-03
+22933,Willam Street from Cade Way,1,0,1,-37.7756274,144.9394572,2025-06-03,2025-06-03
+22950,Ferryman Lane from Lorimer Street,1,0,1,-37.8246566,144.9445189,2025-09-03,2025-09-03
+23031,Intersection of McCracken Street and Wight Street,1,0,1,-37.7935643,144.9276536,2025-09-03,2025-09-03
+23038,Intersection of McCracken Street and McMeikan Street,1,0,1,-37.7921596,144.9276893,2025-09-03,2025-09-03
+23065,Rankins Road between Racecourse Road and Parsons Street,1,0,1,-37.7887063,144.9320704,2025-06-03,2025-06-03
+23070,Intersection of Rankins Road and Robertson Street,1,0,1,-37.7928572,144.9311947,2025-09-03,2025-09-03
+23082,Serong Street between Bluestone Street and Bradfield Lane,1,0,1,-37.7885649,144.9251361,2025-06-03,2025-06-03
+23094,Intersection of Stubbs Street and Smith Street,1,0,1,-37.791726,144.9355691,2025-09-03,2025-09-03
+23108,Alfred Street between Melrose Street and Boundary Road,1,0,1,-37.7910609,144.9422009,2025-06-03,2025-06-03
+23113,Boundary Road between Mark Street and Sutton Street,1,0,1,-37.7927478,144.939291,2025-09-03,2025-09-03
+23135,Racecourse Road between Flemington Road and Boundary Road,1,0,1,-37.7893683,144.9410394,2025-06-03,2025-06-03
+23147,Racecourse Road between Smithfield Road and Epsom Road,1,0,1,-37.7876467,144.9239482,2025-09-03,2025-09-03
+23150,Intersection of Racecourse Road and Epsom Road,1,0,1,-37.7877041,144.9214328,2025-09-03,2025-09-03
+23265,Canal Mews between Lorimer Street and South Wharf Drive,1,0,1,-37.8232042,144.9392876,2025-06-03,2025-06-03
+23284,Marmion Place from Aquitania Way,1,0,1,-37.8135982,144.9425388,2025-09-03,2025-09-03
+23379,Dunira Lane from Collins Street,1,0,1,-37.8206496,144.9390515,2025-06-03,2025-06-03
+23380,Anchor Lane from Saint Mangos Lane North,1,0,1,-37.812896,144.9410407,2025-06-03,2025-06-03
+23383,Joan Walk from Laurens Street,1,0,1,-37.8014234,144.9409939,2025-09-03,2025-09-03
+23384,Millie Lane from Barwise Street,1,0,1,-37.8014154,144.9408582,2025-09-03,2025-09-03
