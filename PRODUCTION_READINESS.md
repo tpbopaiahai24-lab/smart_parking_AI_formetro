@@ -25,6 +25,6 @@ Run the backend and frontend commands in [the deployment guide](DEPLOYMENT_GUIDE
 
 ## Local verification
 
-Backend: 80 passed, 1 skipped. Frontend: 12 passed. Production build passed. The monitoring refresh test initially raced the first preview request and was corrected to wait for it.
+Backend: 82 passed, 1 skipped (re-run 28 Dec 2026; the shared test client now sends the privacy-consent header that upload endpoints require). Frontend: 12 passed. Production build passed. The monitoring refresh test initially raced the first preview request and was corrected to wait for it.
 
 Local dependencies reported OpenCV 4.14.0, Torch 2.16.0+cpu and Ultralytics 8.4.260. All three configured checkpoint files were present. CUDA was unavailable. The database readiness check returned unavailable with schema unknown. No public hosting was created.

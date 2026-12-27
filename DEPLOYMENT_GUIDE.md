@@ -20,7 +20,7 @@ Set DATABASE_URL to the intended Supabase PostgreSQL connection through the host
 
 ## Database
 
-The application uses Supabase hosted PostgreSQL. No local PostgreSQL server is required. The project has Alembic revisions 0001 through 0007. The application does not automatically apply migrations.
+The application uses Supabase hosted PostgreSQL. No local PostgreSQL server is required. The project has Alembic revisions 0001 through 0008. The application does not automatically apply migrations.
 
 From backend, check the connection and revision state
 

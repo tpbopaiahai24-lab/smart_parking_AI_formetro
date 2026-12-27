@@ -43,7 +43,7 @@ def client(engine):
 
     app.dependency_overrides[get_db] = override_db
     try:
-        with TestClient(app) as test_client:
+        with TestClient(app, headers={"X-Privacy-Consent": "true"}) as test_client:
             yield test_client
     finally:
         app.dependency_overrides.pop(get_db, None)
