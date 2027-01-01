@@ -14,11 +14,10 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          # Windows 11 itself. "auto" lets start_windows.bat find Python, as on a normal laptop.
-          - { os: windows-11-arm, label: Windows 11, python: '3.13', arch: x64, auto: true, shell: powershell }
-          - { os: windows-11-arm, label: Windows 11, python: '3.12', arch: x64 }
-          - { os: windows-11-arm, label: Windows 11, python: '3.13', arch: arm64, shell: powershell }
-          - { os: windows-2022, label: Windows Server 2022, python: '3.11' }
+          # Windows 11 itself, started from PowerShell as in the VS Code terminal. GitHub's Windows 11 machines have
+          # ARM processors and run the normal 64-bit Python.
+          - { os: windows-11-arm, label: Windows 11, python: '3.13', arch: x64, shell: powershell }
+          - { os: windows-2022, label: Windows Server 2022, python: '3.11', auto: true }   # start_windows.bat finds Python by itself
           - { os: windows-latest, python: '3.14' }
           - { os: ubuntu-latest, python: '3.12' }
     defaults:
@@ -47,6 +46,15 @@ jobs:
           Copy-Item "$env:APP/start_windows.bat" "$env:RUNNER_TEMP/zip"
           $text = cmd /c "`"$env:RUNNER_TEMP\zip\start_windows.bat`" < nul" | Out-String
           if ($LASTEXITCODE -ne 1 -or $text -notmatch 'extract the whole ZIP') { Write-Output $text; exit 1 }
+          exit 0
+      - name: ARM Python gets a clear message
+        if: matrix.label == 'Windows 11'
+        shell: pwsh
+        run: |
+          $arm = Get-ChildItem C:\hostedtoolcache\windows\Python\*\arm64\python.exe | Select-Object -Last 1
+          $text = & $arm "$env:APP/start_local.py" 2>&1 | Out-String
+          Write-Output $text
+          if ($text -notmatch 'ARM version of Python') { exit 1 }
           exit 0
       - name: Start with start_windows.bat
         if: runner.os == 'Windows'

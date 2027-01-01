@@ -11,6 +11,7 @@ import shutil
 import socket
 import subprocess
 import sys
+import sysconfig
 import time
 import urllib.error
 import urllib.request
@@ -87,8 +88,12 @@ def stop(service):
 def main():
     if sys.version_info < (3, 11):
         raise SystemExit(f"Python 3.11 or newer is needed. This is {sys.version.split()[0]}. Get it from https://www.python.org/downloads/")
+    if sysconfig.get_platform() == "win-arm64":
+        raise SystemExit("This is the ARM version of Python, which cannot read videos yet.\n"
+                         "Uninstall it, then install \"Windows installer (64-bit)\" from https://www.python.org/downloads/windows/\n"
+                         "Windows 11 runs that version on ARM laptops too.")
     node, npm = check_node()
-    print(f"Python {platform.python_version()} ({platform.machine()}) on {platform.platform()}", flush=True)
+    print(f"Python {platform.python_version()} ({sysconfig.get_platform()}) on {platform.platform()}", flush=True)
     for port in (8000, 5173):
         check_port(port)
     if not PYTHON.is_file() or subprocess.run([str(PYTHON), "-c", ""], capture_output=True).returncode:
