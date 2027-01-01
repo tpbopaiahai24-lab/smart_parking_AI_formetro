@@ -1,5 +1,6 @@
 """Find vehicles in any photo or frame with YOLOX (Apache-2.0) on OpenCV. Optional: run tools/get_models.py once."""
 from app.services.ai.config import BACKEND
+from app.services.media import read_network
 
 MODEL = BACKEND / "models" / "yolox_s.onnx"
 CLASSES = {2: "car", 3: "motorcycle", 5: "bus", 7: "truck"}
@@ -12,9 +13,8 @@ def available():
 
 class VehicleFinder:
     def __init__(self, path=MODEL, confidence=.3):
-        import cv2
         import numpy as np
-        self.net, self.confidence = cv2.dnn.readNetFromONNX(str(path)), confidence
+        self.net, self.confidence = read_network(path), confidence
         grids, strides = [], []
         for stride in (8, 16, 32):
             n = SIDE // stride

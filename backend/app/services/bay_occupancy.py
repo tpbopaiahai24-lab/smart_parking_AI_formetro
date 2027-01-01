@@ -6,6 +6,7 @@ from math import exp, log
 from pathlib import Path
 from app.db.base import utc_now
 from app.services.ai.parking_spaces.geometry import bounding_box
+from app.services.media import read_network
 from app.services.ai.parking_spaces.types import SpaceObservation, SpaceStatus
 
 MODEL = Path(__file__).resolve().parents[1] / "assets" / "bay_occupancy.onnx"
@@ -28,8 +29,7 @@ def crop(frame, polygon):
 
 class BayOccupancyModel:
     def __init__(self, path=MODEL):
-        import cv2
-        self.net = cv2.dnn.readNetFromONNX(str(path))
+        self.net = read_network(path)
 
     def probabilities(self, crops):
         """Calibrated chance that each crop shows a vehicle. All bays of a frame go through in one pass."""

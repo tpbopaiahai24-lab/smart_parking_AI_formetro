@@ -1,6 +1,6 @@
 import type { HealthResponse } from '../types/health'
 
-const baseUrl = (import.meta.env.VITE_API_BASE_URL || (import.meta.env.DEV ? 'http://localhost:8000' : '')).replace(/\/$/, '')
+const baseUrl = (import.meta.env.VITE_API_BASE_URL || (import.meta.env.DEV ? 'http://127.0.0.1:8000' : '')).replace(/\/$/, '')
 
 export function apiUrl(path: string): string {
   return `${baseUrl}${path}`

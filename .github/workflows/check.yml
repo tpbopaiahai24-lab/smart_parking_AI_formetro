@@ -1,0 +1,65 @@
+name: Check
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  run:
+    name: ${{ matrix.os }} / Python ${{ matrix.python }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: windows-latest, python: '3.11' }
+          - { os: windows-latest, python: '3.13' }
+          - { os: windows-latest, python: '3.14' }
+          - { os: ubuntu-latest, python: '3.12' }
+    defaults:
+      run:
+        shell: bash
+    env:
+      # A folder with spaces and non-English letters, as in many Windows user names.
+      APP: smart park कार
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: 'smart park कार' }
+      - uses: actions/setup-python@v5
+        with: { python-version: '${{ matrix.python }}' }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Start with start_windows.bat
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $folder = Join-Path $PWD $env:APP
+          Start-Process cmd.exe -ArgumentList '/c', 'start_windows.bat --demo --no-browser > "%RUNNER_TEMP%\app.log" 2>&1 < nul' -WorkingDirectory $folder -WindowStyle Hidden
+      - name: Start with start_local.py
+        if: runner.os != 'Windows'
+        run: cd "$APP" && nohup python start_local.py --demo --no-browser > "$RUNNER_TEMP/app.log" 2>&1 &
+      - name: Wait for the website
+        run: |
+          for i in $(seq 1 120); do curl -sf -o /dev/null http://localhost:5173 && curl -sf http://127.0.0.1:8000/api/health && exit 0; sleep 5; done
+          cat "$RUNNER_TEMP/app.log"; exit 1
+      - name: Analyse a photo and a video, import data
+        run: cd "$APP/backend" && "$([ -d .venv/Scripts ] && echo .venv/Scripts/python || echo .venv/bin/python)" -X utf8 tools/smoke_test.py
+      - name: Open every page in a browser
+        run: |
+          mkdir -p ui && cp "$APP/.github/scripts/ui-check.cjs" ui/ && cd ui
+          npm init -y > /dev/null && npm install --no-fund --no-audit playwright-core > /dev/null && node ui-check.cjs
+      - name: Backend tests
+        run: |
+          cd "$APP/backend"
+          PY="$([ -d .venv/Scripts ] && echo .venv/Scripts/python || echo .venv/bin/python)"
+          "$PY" -m pip install -q -r requirements-dev.txt && "$PY" -m pytest -q
+      - name: Frontend tests and build
+        run: cd "$APP/frontend" && npm test && npm run build
+      - name: App log
+        if: always()
+        run: tail -60 "$RUNNER_TEMP/app.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'screens-${{ matrix.os }}-${{ matrix.python }}', path: ui/ui-screens, if-no-files-found: ignore }

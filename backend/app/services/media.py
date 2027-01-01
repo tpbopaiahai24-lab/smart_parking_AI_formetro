@@ -172,6 +172,13 @@ def sample_video(path: Path, info_fps: float, frame_count: int, interval: float)
         cap.release()
 
 
+def read_network(path: Path):
+    """Load an ONNX file from memory. OpenCV cannot open it by name when a Windows folder has non-English letters."""
+    import cv2
+    import numpy as np
+    return cv2.dnn.readNetFromONNX(np.fromfile(path, dtype=np.uint8))
+
+
 def shrink(frame, side=MAX_SIDE):
     import cv2
     scale = side / max(frame.shape[:2])
