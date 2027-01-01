@@ -51,7 +51,7 @@ Facility, zone and slot management, recorded video processing, optional diagnost
 
 My Parking has a persistence layer and frontend integration. The current application has no verified account identity provider, so personal endpoints remain unavailable. Account integration and verification with real identities remain outstanding. See [My Parking](MY_PARKING.md). No automatic plate recognition or vehicle identification is provided.
 
-Recorded video is uploaded through Video Analysis. Live RTSP features were not added in Phase 10. Processing depends on local weights and optional AI dependencies. No test metrics establish real-world CCTV accuracy.
+Recorded video is uploaded through Photo & Video. Live RTSP features were not added in Phase 10. Processing depends on local weights and optional AI dependencies. No test metrics establish real-world CCTV accuracy.
 
 ## Tests
 

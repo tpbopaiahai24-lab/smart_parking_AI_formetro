@@ -15,6 +15,30 @@
   <img alt="Database" src="https://img.shields.io/badge/Database-SQLite%20%7C%20PostgreSQL-4169E1?logo=postgresql&logoColor=white">
 </p>
 
+<p align="center">
+  <img alt="Dashboard with bay counts and facility status (demo data)" src="docs/images/dashboard.jpg" width="820">
+</p>
+
+## 🚀 Quick start
+
+Needs Python 3.11+ and Node.js 20.19+ (or 22.12+).
+
+```bash
+git clone https://github.com/tpbopaiahai24-lab/smart_parking_AI_formetro.git
+cd smart_parking_AI_formetro
+python start_local.py --demo
+```
+
+Then open http://localhost:5173. The first run installs the packages, creates a local SQLite database and downloads the optional 34 MB vehicle finder.
+
+**Find free bays in a photo or video:** open **Photo & Video** → choose a facility → upload → outline a row of bays with four clicks → **Save and analyse**.
+
+| Mark bays once per camera | See free, occupied and uncertain bays |
+| --- | --- |
+| ![Bay editor](docs/images/bay-editor.jpg) | ![Analysis results](docs/images/analysis-results.jpg) |
+
+<sub>Car-park pictures: [CNRPark+EXT](https://github.com/fabiocarrara/deep-parking) dataset, used under ODbL. Facilities shown are demo data.</sub>
+
 ---
 
 ## 🌟 Project overview
@@ -26,7 +50,7 @@ The project is designed to help operators understand parking activity using exis
 The platform includes two complementary types of camera intelligence:
 
 - **Camera-level vehicle estimation:** detects and tracks vehicles in recorded video or a configured RTSP stream, then estimates stationary vehicles and remaining capacity for that camera.
-- **Bay-level occupancy analysis:** optionally detects individual parking bays and classifies them as free, occupied or uncertain using parking-specific model checkpoints. Bays can also be marked manually.
+- **Bay-level occupancy analysis:** classifies each marked parking bay as free, occupied or uncertain with the included model. Bays are marked once per camera view; automatic bay detection needs a model that you train yourself.
 
 These outputs have different meanings. A camera-level estimate is not a count of individually identified empty spaces. Bay-level results depend on the camera view, model confidence and bay annotations. The application keeps uncertain results distinct from confirmed observations.
 
@@ -35,40 +59,59 @@ These outputs have different meanings. A camera-level estimate is not a count of
 | Capability | What it does |
 | --- | --- |
 | 🅿️ Parking management | Organises facilities, zones, slots, cameras, vehicles and parking sessions. |
-| 🎥 Recorded CCTV analysis | Accepts supported photos and recorded videos, samples frames and presents analysis results. |
+| 🎥 Photo & video analysis | Accepts most photo formats (JPG, PNG, HEIC, WebP, TIFF, BMP, GIF, AVIF, JPEG 2000) and video formats (MP4, MOV, AVI, MKV, WebM, WMV, FLV, MPEG, TS, 3GP, OGV). The content is checked, not the file name. |
+| 📊 Data import | Reads past occupancy from Excel, CSV, TSV or JSON and recognises the columns. |
+| 🔥 Busy hours | Weekday-by-hour heatmap in local time. |
 | 📡 Camera processing | Supports configured RTSP sources and camera-level vehicle monitoring. |
 | 🚘 Vehicle detection & tracking | Uses YOLO detections and ByteTrack IDs to follow vehicles across processed frames. |
-| 🧩 Parking-bay detection | Optionally locates parking bays with a segmentation model. |
-| 🟢 Occupancy classification | Classifies detected or marked bays as free, occupied or uncertain. |
-| ✍️ Manual bay marking | Allows an operator to define bay polygons when automatic detection is unsuitable. |
+| 🧩 Parking-bay detection | Optionally locates parking bays with a segmentation model that you train. None is included. |
+| 🟢 Occupancy classification | A small included model classifies marked bays as free, occupied or uncertain on an ordinary CPU. |
+| ✍️ Bay marking | Outline a whole row with four clicks, adjust corners, and save the layout so new files from that camera reuse it. |
 | 🕒 Historical analytics | Builds occupancy trends from eligible recorded observations. |
-| 📈 Forecast experiments | Evaluates simple occupancy forecasts against a persistence baseline. |
+| 📈 Forecasts | Chooses the best method per facility by testing it on that facility's own past. |
 | 📍 Facility recommendations | Filters and ranks facilities using confirmed availability and requested parking requirements. |
-| 🛡️ Privacy-aware processing | Includes people/number-plate-region blurring controls; review the privacy guide and limitations. |
+| 🛡️ Privacy controls | Consent before processing and automatic deletion of old uploads. People and number plates are **not** blurred. |
 | 🧪 Diagnostics & experiments | Provides model diagnostics, training workflows and reproducible data experiments. |
+
+## 🆕 Operator console
+
+| Page | What it does |
+| --- | --- |
+| Overview | Live bay counts, occupancy donut and per-facility status |
+| Parking Map | Visual bay grid by floor and zone; change status, find a free bay, add bays in bulk |
+| Entry & Exit | Check vehicles in and out, estimate fees, print an exit slip, export history as CSV |
+| Photo & Video | Upload, mark bays, see results, timeline of arrivals and departures, CSV export, update the map |
+| Data Import | Preview and load past occupancy from Excel, CSV, TSV or JSON |
+| Analytics | Occupancy history, busy-hours heatmap and facility comparison |
+| Availability Forecasts | 30, 60 and 120 minute forecasts, with their measured error at that facility |
+
+Also: light and dark themes, and `Ctrl+K` quick search. Fees are estimates only and no payment is processed. Vehicle plates are stored by the API, which has no authentication yet, so do not expose it publicly.
+
+![Parking map](docs/images/parking-map.jpg)
+
+For demonstration data, start the API and run `python tools/seed_demo.py` from `backend/`. Every record it creates is labelled DEMO.
 
 ## 🧠 How it works
 
 ```mermaid
 flowchart TD
-    A[Parking facilities and camera footage] --> B[SmartPark AI web application]
-    B --> C[FastAPI backend]
-    C --> D[Recorded video and RTSP processing]
-    D --> E[YOLO vehicle detection]
-    E --> F[ByteTrack vehicle tracking]
-    F --> G[Camera-level stationary vehicle estimate]
-    D --> H[Optional parking-bay segmentation]
-    H --> I[Bay occupancy classification]
-    I --> J[Confirmed / uncertain bay observations]
-    C --> K[Parking and occupancy database]
+    A[Photos and videos] --> B[Check format and decode]
+    B --> C[Marked bays or saved camera layout]
+    C --> D[Included occupancy model]
+    D --> E[Free / occupied / uncertain]
+    B --> F[Optional vehicle finder]
+    F --> G[Vehicle count and bay suggestions]
+    R[Live RTSP camera] --> Y[YOLO + ByteTrack]
+    Y --> Z[Camera-level vehicle estimate]
+    X[Excel, CSV, TSV, JSON] --> I[Data import]
+    O[Parking map and gate] --> K[(SQLite or PostgreSQL)]
+    E --> K
     G --> K
-    J --> K
-    K --> L[Historical analytics and forecast evaluation]
-    K --> M[Facility recommendation workflow]
-    L --> N[React dashboard]
-    M --> N
-    G --> N
-    I --> N
+    Z --> K
+    I --> K
+    K --> L[Analytics and busy hours]
+    K --> M[Forecasts tested on each facility's past]
+    K --> N[Recommendations]
 ```
 
 ### Processing workflows
@@ -86,7 +129,7 @@ flowchart TD
 
 1. Select a facility and upload a supported photo or video.
 2. The recording is sampled for analysis.
-3. Parking bays are detected automatically when a compatible bay model is configured, or supplied through manual bay marking.
+3. Bays come from your outlines or the camera's saved layout. Without either, vehicles are counted if the vehicle finder is installed.
 4. The occupancy classifier evaluates the bay crops.
 5. Results include per-bay classifications and confidence information; uncertain results should not be treated as confirmed availability.
 
@@ -105,7 +148,7 @@ Historical analytics uses eligible, timestamped observations. Forecasts are only
 | Data access & migrations | SQLAlchemy, Alembic |
 | Local database | SQLite |
 | Configurable hosted database | PostgreSQL / Supabase |
-| Computer vision | OpenCV, Ultralytics YOLO |
+| Computer vision | OpenCV (included occupancy model, YOLOX vehicle finder), Ultralytics YOLO for live cameras |
 | Object tracking | ByteTrack |
 | Model development | PyTorch, YOLO11 detection / segmentation / classification workflows |
 | Data processing | Python, CSV-based experiment pipelines |
@@ -119,9 +162,11 @@ smart_parking_AI_formetro/
 │   ├── app/
 │   │   ├── api/                 # API routes
 │   │   ├── db/                  # Database integration
-│   │   └── services/            # Application and AI services
-│   ├── models/                  # Optional local model checkpoints
-│   ├── training/                # Parking-space model training guides
+│   │   ├── services/            # Application and AI services
+│   │   └── assets/              # Included bay-occupancy model
+│   ├── models/                  # Optional downloaded models (not in Git)
+│   ├── tools/                   # Demo data and model download
+│   ├── training/                # Model training scripts and guides
 │   ├── experiments/             # Data and model experiments
 │   ├── AI_PROCESSING.md         # Vehicle-processing setup
 │   ├── RECORDED_VIDEO.md        # Photo/video analysis guide
@@ -129,6 +174,7 @@ smart_parking_AI_formetro/
 │   └── PARKING_RECOMMENDATIONS.md
 │
 ├── frontend/                    # React + TypeScript web application
+├── docs/images/                 # README screenshots
 ├── datasets/                    # Dataset summaries and experiment data
 ├── legacy-prototype/             # Earlier prototype and sample assets
 ├── start_local.py                # Local development launcher
@@ -159,13 +205,13 @@ The repository includes a local launcher. From the project root:
 python start_local.py
 ```
 
-Follow the launcher's setup output. When the services are running, open:
+The first run installs everything and creates a local SQLite database. Add `--demo` for sample facilities. When the services are running, open:
 
 - **Frontend:** http://localhost:5173
 - **Backend API:** http://localhost:8000
 - **Interactive API docs:** http://localhost:8000/docs
 
-For a first walkthrough, open **Video Analysis**, select or create a facility, and upload a supported photo or video. For an end-to-end demonstration sequence and honest fallback guidance, see [Mentor Demo Guide](MENTOR_DEMO_GUIDE.md).
+For a first walkthrough, open **Photo & Video**, select or create a facility, upload a photo or video, outline the bays and press **Save and analyse**. For an end-to-end demonstration sequence and honest fallback guidance, see [Mentor Demo Guide](MENTOR_DEMO_GUIDE.md).
 
 ### Option B — Run the backend and frontend separately
 
@@ -233,32 +279,44 @@ The interactive API documentation at **http://localhost:8000/docs** is the sourc
 
 ## 🤖 AI models and configuration
 
-The repository contains distinct model roles. The model files must be available locally at the configured paths; the application does not assume that every model is installed or enabled.
-
-| Checkpoint | Role |
-| --- | --- |
-| `yolo11n.pt` | Vehicle detection and tracking using the pretrained Ultralytics COCO model |
-| `parking-bays.pt` | Automatic parking-bay segmentation |
-| `bay-occupancy.pt` | Free/occupied bay classification |
-| `bay-occupancy-dark.pt` | Optional classifier selected for low-brightness frames |
+| Model | Role | Included? |
+| --- | --- | --- |
+| `backend/app/assets/bay_occupancy.onnx` (0.3 MB) | Free/occupied decision for marked bays | Yes |
+| `yolox_s.onnx` | Counts vehicles in photos, suggests occupied bays | Downloaded by `start_local.py` or `python tools/get_models.py` |
+| `yolo11n.pt` | Live camera tracking | `python tools/get_models.py --live`, plus `requirements-ai.txt` |
+| `parking-bays.pt`, `bay-occupancy.pt` | Optional automatic bay detection and its classifier | No. Train them with the guide below |
 
 For vehicle processing, install the optional AI dependencies described in [AI Processing](backend/AI_PROCESSING.md). For parking-space analysis, configure the detection and classifier paths in `backend/.env`, install the AI requirements, review the required database migrations and follow the [Recorded CCTV Analysis guide](backend/RECORDED_VIDEO.md).
 
 ### Training and evaluation
 
-The parking-space training workflow, dataset preparation and checkpoint export instructions are in [Parking-space Training](backend/training/parking_spaces/README.md). Model measurements, training-data description and known limitations are recorded in [Bundled Checkpoints](backend/models/README.md).
+The parking-space training workflow, dataset preparation and checkpoint export instructions are in [Parking-space Training](backend/training/parking_spaces/README.md). The included occupancy model is trained with [`backend/training/bay_occupancy/train.py`](backend/training/bay_occupancy/train.py).
 
-#### Reported model measurements
+#### Measured accuracy of the included occupancy model
 
-The project's model report records the following results on its described test-camera evaluation:
+Trained on 91,341 bay images from six cameras of [CNRPark+EXT](https://github.com/fabiocarrara/deep-parking) (ODbL). Camera 9 was used for stopping and calibration. The test cameras were never used for training or any choice.
 
-| Evaluation set | Occupancy accuracy (outlined bays) | Automatic bay detection F1 (IoU 0.5) |
-| --- | ---: | ---: |
-| CNR camera 8 | 99.7% | 0.92 |
-| PKLot UFPR05 | 96.2% | 0.44 |
-| Pooled by bay | 97.4% | 0.59 |
+| Test (never seen in training) | Bay images | Accuracy, every bay | In the app: correct when it gives an answer | In the app: uncertain |
+| --- | ---: | ---: | ---: | ---: |
+| CNR-EXT camera 4 | 16,576 | 98.5% | 99.2% | 3.1% |
+| CNR-EXT camera 8 | 24,084 | 98.2% | 99.4% | 3.9% |
+| CNRPark cameras A and B (other months) | 12,584 | 93.6% | not run | not run |
 
-**Interpret these as project-specific experimental measurements, not a guarantee of performance at a new parking site.** The report notes that test cameras may share locations represented in training, automatic bay detection varies substantially by site, and real night footage was not available. Review the full [model report](backend/models/README.md) before drawing conclusions or deploying the models.
+With outlines drawn carelessly (moved up to 15% and resized up to 20%), the app was correct on 98.0% and 99.0% of its answers for cameras 4 and 8.
+
+**Limits.** All these cameras watch the same research campus, and cameras 4 and 8 overlook the same car park as the training cameras, so the same cars can appear from another angle. Expect lower accuracy at a new site, and check it there first. Straight-down drone views, motorcycles, multi-storey interiors and real night footage were not tested.
+
+#### Measured forecast error
+
+Average error in occupancy percentage points. Methods were chosen on the first 70% of the history and measured on the last 30%.
+
+| Data | Ahead | Previous method (mean of 3) | No change | Now |
+| --- | ---: | ---: | ---: | ---: |
+| CNR car park, average of 9 cameras | 30 min | 13.5 | 6.4 | 4.3 |
+| CNR car park, average of 9 cameras | 120 min | 23.4 | 21.5 | 8.7 |
+| Queen Street, Melbourne | 120 min | 0.81 | 0.73 | 0.73 |
+
+The CNR history covers only 23 days.
 
 ## 📊 Datasets and experiments
 
@@ -304,7 +362,7 @@ See [Verification Report](VERIFICATION_REPORT.md) for the recorded verification 
 
 - Camera-level vehicle estimates and individual bay occupancy are separate outputs.
 - Automatic bay detection can be unreliable on unfamiliar layouts; manual bay marking may be needed.
-- Low-light results are based on simulated dark-image testing; real night performance is not established in the model report.
+- Real night performance has not been measured.
 - Camera movement, occlusion, distant vehicles, unusual viewpoints and low image quality can affect results.
 - Analytics and forecasts require sufficient, correctly timestamped observations. Missing or uncertain observations should not be interpreted as confirmed availability.
 - Recommendations depend on eligibility rules and confirmed observations; they do not guarantee a space will still be available on arrival.
@@ -324,7 +382,6 @@ See [Verification Report](VERIFICATION_REPORT.md) for the recorded verification 
 | [Parking Analytics](backend/PARKING_ANALYTICS.md) | Historical occupancy analysis and forecast requirements |
 | [Parking Recommendations](backend/PARKING_RECOMMENDATIONS.md) | Facility eligibility, ranking and recommendation APIs |
 | [Parking-space Training](backend/training/parking_spaces/README.md) | Training data preparation and model training workflow |
-| [Bundled Checkpoints](backend/models/README.md) | Model roles, measured results and limitations |
 | [Datasets](datasets/README.md) | Melbourne data sources and experiment files |
 | [Optional Datasets](OPTIONAL_DATASETS.md) | Raw datasets and media that may be absent from a source bundle |
 | [Privacy Features](PRIVACY_FEATURES.md) | Privacy-related processing behaviour |

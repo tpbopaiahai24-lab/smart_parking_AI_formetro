@@ -8,7 +8,7 @@ Start the application using [the deployment guide](DEPLOYMENT_GUIDE.md). Check A
 
 1. Open Overview and introduce the facility, recorded-video and analytics workflows.
 2. Show a real facility and its zones or slots when available. If the catalog is empty, explain the empty state.
-3. Open Video Analysis, select the facility and upload a supported MP4, AVI or MOV.
+3. Open Photo & Video, select the facility, upload a photo or video, outline the bays and press Save and analyse.
 4. Start processing and show the real job status. Open the result when processing completes. Processing time depends on hardware and footage.
 5. If diagnostics are enabled in the local demonstration environment, run a diagnostic comparison and show its actual report. Candidate counts do not establish accuracy.
 6. Open Analytics and Availability Forecasts. Explain that insufficient history produces no forecast. Distinguish uncertain and estimated observations from confirmed availability.
