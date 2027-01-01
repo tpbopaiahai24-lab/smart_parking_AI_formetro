@@ -5,6 +5,7 @@ First run installs everything and creates a local SQLite database. Needs Python 
 Options: --demo adds sample facilities, --no-models skips the 34 MB vehicle-finder download, --no-browser opens no window.
 """
 import os
+import platform
 import re
 import shutil
 import socket
@@ -87,6 +88,7 @@ def main():
     if sys.version_info < (3, 11):
         raise SystemExit(f"Python 3.11 or newer is needed. This is {sys.version.split()[0]}. Get it from https://www.python.org/downloads/")
     node, npm = check_node()
+    print(f"Python {platform.python_version()} ({platform.machine()}) on {platform.platform()}", flush=True)
     for port in (8000, 5173):
         check_port(port)
     if not PYTHON.is_file() or subprocess.run([str(PYTHON), "-c", ""], capture_output=True).returncode:

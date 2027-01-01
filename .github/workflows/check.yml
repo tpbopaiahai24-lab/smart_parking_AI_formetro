@@ -7,15 +7,18 @@ permissions:
   contents: read
 jobs:
   run:
-    name: ${{ matrix.os }} / Python ${{ matrix.python }}
+    name: ${{ matrix.label || matrix.os }} / Python ${{ matrix.python }}${{ matrix.arch && format(' {0}', matrix.arch) }}
     runs-on: ${{ matrix.os }}
-    timeout-minutes: 30
+    timeout-minutes: 45
     strategy:
       fail-fast: false
       matrix:
         include:
-          - { os: windows-latest, python: '3.11' }
-          - { os: windows-latest, python: '3.13' }
+          # Windows 11 itself. "auto" lets start_windows.bat find Python, as on a normal laptop.
+          - { os: windows-11-arm, label: Windows 11, python: '3.13', arch: x64, auto: true, shell: powershell }
+          - { os: windows-11-arm, label: Windows 11, python: '3.12', arch: x64 }
+          - { os: windows-11-arm, label: Windows 11, python: '3.13', arch: arm64, shell: powershell }
+          - { os: windows-2022, label: Windows Server 2022, python: '3.11' }
           - { os: windows-latest, python: '3.14' }
           - { os: ubuntu-latest, python: '3.12' }
     defaults:
@@ -28,15 +31,36 @@ jobs:
       - uses: actions/checkout@v5
         with: { path: 'smart park कार' }
       - uses: actions/setup-python@v6
-        with: { python-version: '${{ matrix.python }}' }
+        id: python
+        with: { python-version: '${{ matrix.python }}', architecture: '${{ matrix.arch }}' }
       - uses: actions/setup-node@v5
         with: { node-version: 22 }
-      - name: Start with start_windows.bat
+      - name: Windows version
+        if: runner.os == 'Windows'
+        shell: powershell
+        run: Get-CimInstance Win32_OperatingSystem | Format-List Caption, Version, OSArchitecture
+      - name: Opened from inside the ZIP, without extracting
         if: runner.os == 'Windows'
         shell: pwsh
         run: |
+          New-Item -ItemType Directory "$env:RUNNER_TEMP/zip" | Out-Null
+          Copy-Item "$env:APP/start_windows.bat" "$env:RUNNER_TEMP/zip"
+          $text = cmd /c "`"$env:RUNNER_TEMP\zip\start_windows.bat`" < nul" | Out-String
+          if ($LASTEXITCODE -ne 1 -or $text -notmatch 'extract the whole ZIP') { Write-Output $text; exit 1 }
+          exit 0
+      - name: Start with start_windows.bat
+        if: runner.os == 'Windows'
+        shell: pwsh
+        env:
+          SMARTPARK_PYTHON: ${{ !matrix.auto && steps.python.outputs.python-path || '' }}
+        run: |
           $folder = Join-Path $PWD $env:APP
-          Start-Process cmd.exe -ArgumentList '/c', 'start_windows.bat --demo --no-browser > "%RUNNER_TEMP%\app.log" 2>&1 < nul' -WorkingDirectory $folder -WindowStyle Hidden
+          if ('${{ matrix.shell }}' -eq 'powershell') {
+            # The way it runs in the VS Code terminal
+            Start-Process powershell.exe -ArgumentList '-NoProfile', '-Command', '.\start_windows.bat --demo --no-browser 2>&1 | Out-File -Encoding utf8 $env:RUNNER_TEMP\app.log' -WorkingDirectory $folder -WindowStyle Hidden
+          } else {
+            Start-Process cmd.exe -ArgumentList '/c', 'start_windows.bat --demo --no-browser > "%RUNNER_TEMP%\app.log" 2>&1 < nul' -WorkingDirectory $folder -WindowStyle Hidden
+          }
       - name: Start with start_local.py
         if: runner.os != 'Windows'
         run: cd "$APP" && nohup python start_local.py --demo --no-browser > "$RUNNER_TEMP/app.log" 2>&1 &
@@ -69,7 +93,7 @@ jobs:
           python -X utf8 "$env:APP/.github/scripts/ctrl_c_check.py" "$PWD/$env:APP" "$env:RUNNER_TEMP/second.log"
       - name: App log
         if: always()
-        run: tail -60 "$RUNNER_TEMP/app.log"
+        run: head -12 "$RUNNER_TEMP/app.log"; echo ...; tail -30 "$RUNNER_TEMP/app.log"
       - uses: actions/upload-artifact@v5
         if: always()
-        with: { name: 'screens-${{ matrix.os }}-${{ matrix.python }}', path: ui/ui-screens, if-no-files-found: ignore }
+        with: { name: 'screens-${{ matrix.os }}-${{ matrix.python }}${{ matrix.arch }}', path: ui/ui-screens, if-no-files-found: ignore }
