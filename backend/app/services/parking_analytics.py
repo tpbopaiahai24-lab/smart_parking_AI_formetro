@@ -4,10 +4,11 @@ from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from math import isfinite, sqrt
 from statistics import mean, median
-from bisect import bisect_left
 from sqlalchemy import func, select
 from app.db import models as m
+from app.db.layouts import OccupancySnapshot
 from app.db.recordings import Recording, RecordingFrame
+from app.services.occupancy_forecast import LABELS, Forecaster
 
 UTC = timezone.utc
 HORIZONS = (30, 60, 120)
@@ -121,12 +122,32 @@ def video_observations(db, facility_id, start, end):
     return sorted(result, key=lambda o: o.at)
 
 
+def snapshot_observations(db, facility_id, start, end):
+    """Whole-facility counts from data imports and operator map updates, as one series."""
+    rows = db.execute(select(OccupancySnapshot.observed_at, OccupancySnapshot.available, OccupancySnapshot.occupied,
+                             OccupancySnapshot.uncertain).where(OccupancySnapshot.facility_id == facility_id,
+        OccupancySnapshot.observed_at >= start, OccupancySnapshot.observed_at < end).order_by(OccupancySnapshot.observed_at)).all()
+    return [Observation(at, a, o, u, "facility_counts") for at, a, o, u in rows if a + o]
+
+
+def series_capacity(items, registered):
+    """Imported history has its own total, which can differ from the bays drawn on the map."""
+    if items and items[-1].source == "facility_counts":
+        totals = [o.available + o.occupied + o.uncertain for o in items[-500:]]
+        return round(median(totals))
+    return registered
+
+
 def observations(db, facility_id, start, end, floor=None):
     # Sources can cover the same bays. Never add their counts together.
     slots = slot_observations(db, facility_id, start, end, floor=floor)
     if floor is not None:
         return slots
     videos = video_observations(db, facility_id, start, end)
+    counts = snapshot_observations(db, facility_id, start, end)
+    if counts and all(not other or counts[-1].at >= other[-1].at for other in
+                      ([o for o in slots if o.at.replace(second=0, microsecond=0) > counts[-1].at], videos)):
+        return counts
     if slots and (not videos or slots[-1].at >= videos[-1].at):
         return slots
     if videos:
@@ -187,16 +208,6 @@ def quality(items, capacity=None):
                     "reasons": reasons, "capacity_known": capacity is not None}
 
 
-def estimate(history, method="moving_average"):
-    if not history:
-        return None
-    if method == "persistence":
-        return history[-1].percentage
-    if method == "moving_average":
-        return mean(o.percentage for o in history[-3:])
-    raise ValueError("Unknown forecasting method")
-
-
 def forecast(items, capacity, now, horizons=HORIZONS):
     if any(h not in HORIZONS for h in horizons):
         raise ValueError("Unsupported forecast horizon")
@@ -205,25 +216,30 @@ def forecast(items, capacity, now, horizons=HORIZONS):
     if samples and now - samples[-1].at > MAX_AGE:
         info["reasons"].append("Latest comparable observation is older than 2 hours.")
         info["sufficient"] = False
-    predictions = []
+    predictions, used = [], []
     if info["sufficient"]:
-        percent = estimate(samples)
-        errors = [abs(estimate(samples[:index]) - samples[index].percentage)
-                  for index in range(3, len(samples))]
-        errors.sort()
-        error_band = errors[min(len(errors)-1, int(.8 * (len(errors)-1)))] if errors else 0.0
+        model = forecaster(samples)
         for horizon in horizons:
+            percent, method, error_band = model.predict(horizon)
+            used.append(f"{horizon} min: {LABELS[method]}")
             low = max(0.0, percent - error_band)
             high = min(100.0, percent + error_band)
             predictions.append(dict(horizon_minutes=horizon, at=now + timedelta(minutes=horizon),
-                percentage=percent, available_estimate=round(capacity * (1 - percent / 100), 1)
+                percentage=percent, method=method, available_estimate=round(capacity * (1 - percent / 100), 1)
                 if capacity else None,
                 available_low_estimate=round(capacity * (1 - high / 100), 1) if capacity else None,
                 available_high_estimate=round(capacity * (1 - low / 100), 1) if capacity else None,
-                interval_method="80th percentile of rolling one-step absolute occupancy errors"))
+                interval_method="80th percentile of past absolute errors of this method at this horizon"))
     return dict(status="ready" if info["sufficient"] else "insufficient_data",
-                methodology="Mean of the latest 3 comparable observations. The range uses the 80th percentile of rolling one-step absolute errors; persistence is the evaluation baseline.",
+                methodology="For each horizon, the method with the smallest error on this facility's own past is used. "
+                            + ("Now using: " + "; ".join(used) + "." if used else
+                               "Candidates: latest level, recent average, and weekly pattern."),
                 quality=info, predictions=predictions, as_of=now)
+
+
+def forecaster(samples):
+    origin = samples[0].at
+    return Forecaster([(o.at - origin).total_seconds() / 60 for o in samples], [o.percentage for o in samples])
 
 
 def error_metrics(errors):
@@ -231,36 +247,27 @@ def error_metrics(errors):
 
 
 def evaluate(items, capacity=None):
-    # Thin chronologically without using future observations to select training data.
-    samples = []
-    for item in sorted(items, key=lambda o: o.at):
-        if item.percentage is None or (capacity and not .8 * capacity <= item.confirmed <= capacity):
-            continue
-        if not samples or item.at - samples[-1].at >= MIN_SPACING:
-            samples.append(item)
-    samples = samples[-2000:]
-    times = [o.at for o in samples]
-    split = int(len(samples) * .7)
+    samples, _ = quality(items, capacity)
+    samples = samples[-6000:]
+    model = forecaster(samples) if len(samples) > 1 else None
     result = []
     for horizon in HORIZONS:
-        errors, baseline = [], []
-        for i in range(split, len(samples)):
-            history, train_info = quality(samples[:i + 1], capacity)
-            if not train_info["sufficient"] or history[-1].at != samples[i].at:
-                continue
-            target_time = samples[i].at + timedelta(minutes=horizon)
-            j = bisect_left(times, target_time, lo=i + 1)
-            if j >= len(samples) or samples[j].at - target_time > MIN_SPACING:
-                continue
-            target = samples[j]
-            if capacity is None and not .8 * median(o.confirmed for o in history) <= target.confirmed <= 1.2 * median(o.confirmed for o in history):
-                continue
-            errors.append(estimate(history) - target.percentage)
-            baseline.append(estimate(history, "persistence") - target.percentage)
-        enough = len(errors) >= MIN_EVALUATION_PAIRS
-        result.append(dict(horizon_minutes=horizon, samples=len(errors),
-            status="evaluated" if enough else "insufficient_data",
-            moving_average=error_metrics(errors) if enough else None,
-            persistence=error_metrics(baseline) if enough else None))
-    return {"split": "Chronological 70/30 rolling origins, up to 2000 spaced observations; targets 0–15 minutes after horizon.",
+        method, errors = model.backtest(horizon) if model else (None, {"selected": []})
+        enough = len(errors["selected"]) >= MIN_EVALUATION_PAIRS
+        result.append(dict(horizon_minutes=horizon, samples=len(errors["selected"]),
+            status="evaluated" if enough else "insufficient_data", method=method if enough else None,
+            **{name: error_metrics([float(e) for e in errors[name]]) if enough else None
+               for name in ("selected", "moving_average", "persistence")}))
+    return {"split": "Chronological 70/30. Methods are chosen on the first 70% and measured on the last 30%, with targets 0–15 minutes after the horizon.",
             "minimum_pairs": MIN_EVALUATION_PAIRS, "horizons": result}
+
+
+def heatmap(items, zone):
+    """Average occupancy for each weekday and hour in local time. Shape: 7 rows from Monday, 24 columns."""
+    occupied, confirmed = defaultdict(int), defaultdict(int)
+    for item in items:
+        local = item.at.astimezone(zone)
+        key = local.weekday(), local.hour
+        occupied[key] += item.occupied
+        confirmed[key] += item.confirmed
+    return [[100 * occupied[d, h] / confirmed[d, h] if confirmed[d, h] else None for h in range(24)] for d in range(7)]

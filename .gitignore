@@ -35,3 +35,11 @@ backend/pklot-preparation/
 backend/parking-diagnostic-report.md
 backend/parking-diagnostic.jsonl
 backend/parking-raw-diagnostic.jsonl
+
+# The small bundled occupancy model is part of the project
+!backend/app/assets/*.onnx
+
+# Local database
+*.db
+*.db-wal
+*.db-shm

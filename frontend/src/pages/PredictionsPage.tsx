@@ -76,14 +76,14 @@ export function PredictionsPage() {
       <section className="panel register-panel"><h2>Observed and forecast occupancy</h2>
         <OccupancyChart history={forecast.history.slice(-24)} predictions={forecast.predictions} />
       </section>
-      <section className="panel register-panel"><h2>Temporal evaluation</h2>
+      <section className="panel register-panel"><h2>How accurate has it been here?</h2>
         {evalError && <div className="notice error" role="alert">{evalError}</div>}
         {evaluation ? <>
           <p className="help-text">{evaluation.split} Error units are percentage points.</p>
           <div className="recording-list">{evaluation.horizons.map(h => <div className="recording-row" key={h.horizon_minutes}>
             <span>{h.horizon_minutes} min · {h.samples} pairs</span>
-            {h.moving_average && h.persistence ? <span>Moving average MAE {h.moving_average.mae.toFixed(2)} / RMSE {h.moving_average.rmse.toFixed(2)}
-              {' · '}Persistence MAE {h.persistence.mae.toFixed(2)} / RMSE {h.persistence.rmse.toFixed(2)}</span>
+            {h.selected && h.moving_average && h.persistence ? <span><strong>This forecast is off by {h.selected.mae.toFixed(1)}</strong> on average
+              {' · '}assuming no change {h.persistence.mae.toFixed(1)}{' · '}recent average {h.moving_average.mae.toFixed(1)}</span>
               : <span>Insufficient evaluation data</span>}
           </div>)}</div>
         </> : !evalError && <p role="status">Loading evaluation…</p>}

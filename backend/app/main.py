@@ -3,7 +3,8 @@ from fastapi import FastAPI, Request
 from starlette.concurrency import run_in_threadpool
 from app.api.detection import router as detection_router
 from app.api.parking_spaces import router as parking_spaces_router
-from app.api.recordings import router as recordings_router
+from app.api.recordings import router as recordings_router, layouts as layouts_router
+from app.api.data_import import router as import_router
 from app.api.analytics import router as analytics_router
 from app.api.recommendations import router as recommendations_router
 from app.api.research import router as research_router
@@ -38,6 +39,8 @@ app.include_router(my_parking_router)
 app.include_router(detection_router)
 app.include_router(parking_spaces_router)
 app.include_router(recordings_router)
+app.include_router(layouts_router)
+app.include_router(import_router)
 app.include_router(analytics_router)
 app.include_router(recommendations_router)
 app.include_router(research_router)

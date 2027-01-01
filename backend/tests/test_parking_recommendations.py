@@ -129,11 +129,11 @@ def test_forecast_requires_evaluation_and_beats_or_matches_baseline(monkeypatch)
     monkeypatch.setattr(r.analytics, "forecast", lambda *args: {"status": "ready", "predictions": [
         {"horizon_minutes": 30, "percentage": 50}]})
     monkeypatch.setattr(r.analytics, "evaluate", lambda *args: {"horizons": [
-        {"horizon_minutes": 30, "status": "evaluated", "moving_average": {"mae": 5},
+        {"horizon_minutes": 30, "status": "evaluated", "selected": {"mae": 5},
          "persistence": {"mae": 3}}]})
     assert r.supported_forecasts(None, 1, NOW, 10)[0] == []
     monkeypatch.setattr(r.analytics, "evaluate", lambda *args: {"horizons": [
-        {"horizon_minutes": 30, "status": "evaluated", "moving_average": {"mae": 2},
+        {"horizon_minutes": 30, "status": "evaluated", "selected": {"mae": 2},
          "persistence": {"mae": 3}}]})
     assert r.supported_forecasts(None, 1, NOW, 10)[0][0]["horizon_minutes"] == 30
     monkeypatch.setattr(r.analytics, "forecast", lambda *args: {"status": "insufficient_data"})

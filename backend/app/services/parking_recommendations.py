@@ -82,7 +82,7 @@ def supported_forecasts(db, facility_id, now, capacity):
             return [], "Historical data is insufficient or stale for a forecast."
         evaluation = analytics.evaluate(items, capacity)
         validated = {h["horizon_minutes"] for h in evaluation["horizons"]
-                     if h["status"] == "evaluated" and h["moving_average"]["mae"] <= h["persistence"]["mae"]}
+                     if h["status"] == "evaluated" and h["selected"]["mae"] <= h["persistence"]["mae"]}
         values = [p for p in forecast["predictions"] if p["horizon_minutes"] in validated]
         return values, None if values else "Forecast evaluation is insufficient or does not match the persistence baseline."
     except ValueError:

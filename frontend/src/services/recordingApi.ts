@@ -1,5 +1,16 @@
 import { apiUrl } from './api'
 import type { Page } from '../types/camera'
+import type { Point } from './bayGeometry'
+
+export interface Bay { label: string; polygon: Point[] }
+export interface BayLayout { id: number; facility_id: number; camera_id: number | null; name: string; bays: Bay[] }
+export interface Vehicle { box: [number, number, number, number]; label: string; confidence: number }
+export interface Timeline {
+  points: { seconds: number; available: number; occupied: number; uncertain: number; vehicles: number | null }[]
+  events: { seconds: number; bay: string; status: 'available' | 'occupied' }[]
+  event_count: number
+}
+export interface MapUpdate { updated: number; uncertain: number; unmatched: string[] }
 
 export interface Recording {
   id: string
@@ -19,6 +30,9 @@ export interface Recording {
   occupied: number | null
   uncertain: number | null
   occupancy_percentage: number | null
+  media_kind?: 'photo' | 'video'
+  vehicle_count?: number | null
+  bay_count?: number
   created_at: string
   capture_started_at: string | null
 }
@@ -33,13 +47,16 @@ export interface Frame {
   frame_number: number
   video_time_seconds: number
   spaces: Space[]
+  vehicles?: Vehicle[] | null
 }
 const base = '/api/v1/recordings'
-async function call<T>(path: string, method = 'GET'): Promise<T> {
-  const res = await fetch(apiUrl(base + path), { method, cache: 'no-store' })
+async function call<T>(path: string, method = 'GET', body?: unknown, root = base): Promise<T> {
+  const res = await fetch(apiUrl(root + path), { method, cache: 'no-store',
+    ...(body ? { headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) } : {}) })
   if (!res.ok) {
     const body = await res.json().catch(() => ({})) as { detail?: string }
-    throw new Error(typeof body.detail === 'string' ? body.detail : 'Recording request failed.')
+    throw new Error(typeof body.detail === 'string' ? body.detail : res.status === 422
+      ? 'A bay outline is not valid. Check for crossed or very small outlines and repeated labels.' : 'Recording request failed.')
   }
   return (res.status === 204 ? undefined : await res.json()) as T
 }
@@ -59,6 +76,15 @@ export const recordingApi = {
   remove: (id: string) => call<void>('/' + id, 'DELETE'),
   frames: (id: string, offset = 0) => call<Page<Frame>>('/' + id + '/frames?limit=100&offset=' + offset),
   image: (id: string, number: number) => apiUrl(base + '/' + id + '/frames/' + number + '/image'),
+  poster: (id: string) => apiUrl(base + '/' + id + '/poster'),
+  resultsCsv: (id: string) => apiUrl(base + '/' + id + '/results.csv'),
+  timeline: (id: string) => call<Timeline>('/' + id + '/timeline'),
+  bays: (id: string) => call<{ bays: Bay[] }>('/' + id + '/bays').then(r => r.bays),
+  saveBays: (id: string, bays: Bay[]) => call<Recording>('/' + id + '/bays', 'PUT', { bays }),
+  findVehicles: (id: string) => call<{ vehicles: Vehicle[] }>('/' + id + '/find-vehicles', 'POST').then(r => r.vehicles),
+  applyToMap: (id: string) => call<MapUpdate>('/' + id + '/apply-to-map', 'POST'),
+  layouts: (facility: number) => call<BayLayout[]>('?facility_id=' + facility, 'GET', undefined, '/api/v1/bay-layouts'),
+  saveLayout: (body: Omit<BayLayout, 'id'>) => call<BayLayout>('', 'POST', body, '/api/v1/bay-layouts'),
   source: (id: string) => apiUrl(base + '/' + id + '/source'),
   captureTime: async (id: string, capture_started_at: string, camera_id?: number): Promise<Recording> => {
     const res = await fetch(apiUrl(base + '/' + id + '/capture-time'), {
@@ -73,7 +99,7 @@ export const recordingApi = {
       xhr.open('POST', apiUrl(base + '?facility_id=' + facility + '&filename=' + encodeURIComponent(file.name) +
         (captureTime ? '&capture_started_at=' + encodeURIComponent(captureTime) : '') +
         (cameraId ? '&camera_id=' + cameraId : '')))
-      xhr.setRequestHeader('Content-Type', file.type.startsWith('video/') ? file.type : 'application/octet-stream')
+      xhr.setRequestHeader('Content-Type', /^(video|image)\//.test(file.type) ? file.type : 'application/octet-stream')
       if (consent) xhr.setRequestHeader('X-Privacy-Consent', 'true')
       xhr.upload.onprogress = e => { if (e.lengthComputable) progress(Math.round(e.loaded / e.total * 100)) }
       xhr.onerror = () => reject(new Error('Cannot reach the SmartPark API.'))

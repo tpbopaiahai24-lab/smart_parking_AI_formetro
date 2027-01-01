@@ -8,15 +8,15 @@ def main() -> int:
     try:
         engine = postgres_engine()
     except (ValueError, ImportError):
-        print("Database is not configured or the PostgreSQL driver is unavailable.")
+        print("Database is not configured or its driver is unavailable.")
         return 1
     try:
         with engine.connect() as connection:
             connection.execute(text("SELECT 1"))
-        print("PostgreSQL connection verified.")
+        print("Database connection verified.")
         return 0
     except SQLAlchemyError:
-        print("PostgreSQL connection failed. Check the connection settings and network.")
+        print("Database connection failed. Check the connection settings and network.")
         return 1
     finally:
         engine.dispose()

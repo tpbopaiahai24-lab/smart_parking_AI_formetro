@@ -60,6 +60,7 @@ class Prediction(BaseModel):
     available_low_estimate: float | None = None
     available_high_estimate: float | None = None
     interval_method: str | None = None
+    method: str | None = None
 
 class WeatherContext(BaseModel):
     horizon_minutes: int
@@ -91,6 +92,8 @@ class HorizonEvaluation(BaseModel):
     horizon_minutes: int
     samples: int
     status: Literal["evaluated", "insufficient_data"]
+    method: str | None = None
+    selected: Metrics | None = None
     moving_average: Metrics | None
     persistence: Metrics | None
 
@@ -99,3 +102,9 @@ class Evaluation(BaseModel):
     split: str
     minimum_pairs: int
     horizons: list[HorizonEvaluation]
+
+class Heatmap(BaseModel):
+    facility_id: int
+    timezone: str
+    observations: int
+    cells: list[list[float | None]]

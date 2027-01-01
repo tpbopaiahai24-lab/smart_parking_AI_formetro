@@ -1,20 +1,20 @@
-.analytics-label { display: grid; gap: 6px; max-width: 420px; font-size: 13px; font-weight: 650; color: #425571; }
+.analytics-label { display: grid; gap: 6px; max-width: 420px; font-size: 13px; font-weight: 650; color: var(--text-soft); }
 .analytics-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(135px, 1fr)); gap: 12px; margin: 18px 0; }
-.analytics-kpis .panel { padding: 15px; background: #f7f9fd; box-shadow: none; }
-.analytics-kpis span, .analytics-kpis small { display: block; color: #526581; font-size: 12px; }
-.analytics-kpis strong { display: block; color: #203453; font-size: 25px; margin: 4px 0; }
+.analytics-kpis .panel { padding: 15px; background: var(--surface-2); box-shadow: none; }
+.analytics-kpis span, .analytics-kpis small { display: block; color: var(--muted); font-size: 12px; }
+.analytics-kpis strong { display: block; color: var(--text); font-size: 25px; margin: 4px 0; }
 .table-wrap { overflow-x: auto; margin: 16px 0; }
 .table-wrap table { width: 100%; border-collapse: collapse; font-size: 13px; }
-.table-wrap th, .table-wrap td { padding: 10px 12px; border-bottom: 1px solid #e1e7f0; text-align: right; white-space: nowrap; }
+.table-wrap th, .table-wrap td { padding: 10px 12px; border-bottom: 1px solid var(--border); text-align: right; white-space: nowrap; }
 .table-wrap th:first-child { text-align: left; }
-.table-wrap thead { color: #536581; background: #f6f8fb; }
+.table-wrap thead { color: var(--text-soft); background: var(--surface-2); }
 .occupancy-chart { margin: 14px 0; }
 .occupancy-chart svg { display: block; width: 100%; max-height: 350px; }
-.chart-key { display: inline-block; width: 20px; border-top: 3px solid #2863cb; vertical-align: middle; margin-right: 4px; }
+.chart-key { display: inline-block; width: 20px; border-top: 3px solid var(--accent); vertical-align: middle; margin-right: 4px; }
 .chart-key.forecast { border-color: #b26b16; border-top-style: dashed; margin-left: 12px; }
 .heading-row select { width: auto; }
-.recommendation-badge { padding: 5px 10px; border-radius: 999px; background: #e8edf5; color: #53627a; font-size: 12px; font-weight: 650; }
-.recommendation-badge.recommended { color: #176344; background: #e4f6ec; }
-.recommendation-reasons { color: #425571; font-size: 13px; line-height: 1.6; padding-left: 20px; }
+.recommendation-badge { padding: 5px 10px; border-radius: 999px; background: var(--surface-2); color: var(--text-soft); font-size: 12px; font-weight: 650; }
+.recommendation-badge.recommended { color: var(--good); background: var(--good-soft); }
+.recommendation-reasons { color: var(--text-soft); font-size: 13px; line-height: 1.6; padding-left: 20px; }
 .checkbox-label { display: flex !important; align-items: center; gap: 8px; }
 .checkbox-label input { width: auto; }

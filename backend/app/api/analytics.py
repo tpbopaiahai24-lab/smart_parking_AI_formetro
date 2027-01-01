@@ -1,6 +1,7 @@
 from dataclasses import asdict
 from datetime import datetime, timedelta, timezone
 from typing import Annotated, Literal
+from zoneinfo import ZoneInfo
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import AwareDatetime
 from sqlalchemy import select
@@ -57,7 +58,7 @@ def peak(items):
 def summary(db, facility, start, end):
     items = read(db, facility.id, start, end)
     return dict(facility_id=facility.id, facility_name=facility.name,
-        capacity=service.facility_capacity(db, facility.id), source=items[0].source if items else None,
+        capacity=service.series_capacity(items, service.facility_capacity(db, facility.id)), source=items[0].source if items else None,
         observation_count=len(items), latest=snapshot(items[-1]) if items else None,
         daily=service.aggregate(items, "day"), weekly=service.aggregate(items, "week"),
         peak=peak(items), start=start, end=end)
@@ -85,13 +86,26 @@ def history(facility_id: int, db: DB, start: Date = None, end: Date = None, peri
                 points=service.aggregate(read(db, facility_id, start, end), period))
 
 
+@router.get("/analytics/facilities/{facility_id}/heatmap", response_model=s.Heatmap)
+def heatmap(facility_id: int, db: DB, start: Date = None, end: Date = None,
+            timezone: Annotated[str, Query(max_length=64)] = "UTC"):
+    require(db, Facility, facility_id)
+    try:
+        zone = ZoneInfo(timezone)
+    except Exception:
+        raise HTTPException(422, "Unknown time zone.") from None
+    start, end = window(start, end)
+    items = read(db, facility_id, start, end)
+    return dict(facility_id=facility_id, timezone=timezone, observations=len(items), cells=service.heatmap(items, zone))
+
+
 @router.get("/predictions/facilities/{facility_id}", response_model=s.Forecast)
 def prediction(facility_id: int, db: DB, horizon: Literal[30, 60, 120] | None = None,
                floor: Annotated[str | None, Query(min_length=1, max_length=40)] = None):
     facility = require(db, Facility, facility_id)
     now = utc_now()
     items = read(db, facility_id, now - timedelta(days=90), now, floor)
-    capacity = service.facility_capacity(db, facility_id, floor)
+    capacity = service.series_capacity(items, service.facility_capacity(db, facility_id, floor))
     result = service.forecast(items, capacity, now, (horizon,) if horizon else service.HORIZONS)
     weather = None
     weather_note = "Facility coordinates are not configured; weather context is unavailable."
@@ -111,4 +125,4 @@ def evaluation(facility_id: int, db: DB, start: Date = None, end: Date = None,
     require(db, Facility, facility_id)
     start, end = window(start, end, 90)
     items = read(db, facility_id, start, end, floor)
-    return {**service.evaluate(items, service.facility_capacity(db, facility_id, floor)), "facility_id": facility_id}
+    return {**service.evaluate(items, service.series_capacity(items, service.facility_capacity(db, facility_id, floor))), "facility_id": facility_id}

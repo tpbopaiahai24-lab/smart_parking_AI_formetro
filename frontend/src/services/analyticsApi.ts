@@ -43,6 +43,8 @@ export interface Evaluation {
   split: string
   minimum_pairs: number
   horizons: { horizon_minutes: number; samples: number; status: string
+    method?: string | null
+    selected?: { mae: number; rmse: number } | null
     moving_average: { mae: number; rmse: number } | null
     persistence: { mae: number; rmse: number } | null }[]
 }
@@ -54,7 +56,11 @@ async function get<T>(path: string, signal?: AbortSignal): Promise<T> {
   }
   return response.json() as Promise<T>
 }
+export interface Heatmap { facility_id: number; timezone: string; observations: number; cells: (number | null)[][] }
+export const localZone = () => Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC'
 export const analyticsApi = {
+  heatmap: (id: number, start: string, end: string, signal?: AbortSignal) => get<Heatmap>('/analytics/facilities/' + id +
+    '/heatmap?start=' + encodeURIComponent(start) + '&end=' + encodeURIComponent(end) + '&timezone=' + encodeURIComponent(localZone()), signal),
   overview: (start: string, end: string, signal?: AbortSignal) =>
     get<{ facilities: FacilityAnalytics[] }>('/analytics/overview?start=' + encodeURIComponent(start) +
       '&end=' + encodeURIComponent(end), signal),

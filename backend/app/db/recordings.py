@@ -1,6 +1,7 @@
 from datetime import datetime
 from sqlalchemy import BigInteger, CheckConstraint, Float, ForeignKey, JSON, String, Text
 from sqlalchemy.orm import Mapped, mapped_column
+from app.services.media import is_image
 from app.db.base import Base, UTCDateTime, utc_now
 
 
@@ -25,10 +26,20 @@ class Recording(Base):
     occupied: Mapped[int | None]
     uncertain: Mapped[int | None]
     occupancy_percentage: Mapped[float | None] = mapped_column(Float)
+    bays: Mapped[list | None] = mapped_column(JSON)            # operator-marked outlines used for this analysis
+    vehicle_count: Mapped[int | None]
     created_at: Mapped[datetime] = mapped_column(UTCDateTime(), default=utc_now)
     capture_started_at: Mapped[datetime | None] = mapped_column(UTCDateTime())
     started_at: Mapped[datetime | None] = mapped_column(UTCDateTime())
     finished_at: Mapped[datetime | None] = mapped_column(UTCDateTime())
+
+    @property
+    def media_kind(self):
+        return "photo" if is_image(self.extension) else "video"
+
+    @property
+    def bay_count(self):
+        return len(self.bays or [])
 
 
 class RecordingFrame(Base):
@@ -38,3 +49,4 @@ class RecordingFrame(Base):
     frame_number: Mapped[int] = mapped_column(primary_key=True)
     video_time_seconds: Mapped[float] = mapped_column(Float)
     spaces: Mapped[list] = mapped_column(JSON)
+    vehicles: Mapped[list | None] = mapped_column(JSON)

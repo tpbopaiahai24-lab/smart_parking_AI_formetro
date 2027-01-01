@@ -1,4 +1,4 @@
-"""Recorded-video processing. Files stay outside PostgreSQL."""
+"""Uploaded photo and video processing. Files stay outside the database."""
 from dataclasses import dataclass
 from functools import lru_cache
 from pathlib import Path
@@ -18,6 +18,8 @@ from app.services.ai.parking_spaces.pipeline import ParkingSpacePipeline
 from app.services.ai.parking_spaces.detection import ParkingSpaceDetector
 from app.services.ai.parking_spaces.classification import BayVisualClassifier
 from app.services.ai.parking_spaces.checkpoints import ParkingModelError
+from app.services.bay_occupancy import BayOccupancyModel, MarkedBayPipeline
+from app.services import media, vehicle_finder
 
 log = logging.getLogger(__name__)
 
@@ -28,6 +30,7 @@ class RecordingConfig:
     max_bytes: int
     sample_seconds: float
     max_jobs: int
+    max_samples: int = 600      # longer videos are sampled less often instead of taking hours
 
 
 @lru_cache
@@ -44,25 +47,24 @@ def recording_config() -> RecordingConfig:
 
 
 def inspect_video(path: Path, extension: str) -> dict:
-    import cv2
-    with path.open("rb") as f:
-        header = f.read(32)
-    valid = ((extension == ".avi" and header[:4] == b"RIFF" and header[8:12] == b"AVI ")
-             or (extension in (".mp4", ".mov") and len(header) >= 12
-                 and header[4:8] in (b"ftyp", b"moov", b"mdat", b"wide", b"free")))
-    if not valid:
+    """Check that the content really is this format and can be decoded, and read its size and timing."""
+    if media.identify(path) != extension:
         raise ValueError("Video container does not match the filename.")
-    cap = cv2.VideoCapture(str(path))
-    try:
-        ok, frame = cap.read()
-        fps = cap.get(cv2.CAP_PROP_FPS)
-        count = cap.get(cv2.CAP_PROP_FRAME_COUNT)
-        if not ok or frame is None or not math.isfinite(fps) or fps <= 0 or not math.isfinite(count) or count < 1:
-            raise ValueError("Video cannot be decoded or has invalid timing.")
-        height, width = frame.shape[:2]
-        return dict(fps=fps, frame_count=int(count), width=width, height=height)
-    finally:
-        cap.release()
+    return inspect_media(path, extension)[0]
+
+
+def inspect_media(path: Path, extension: str):
+    """Metadata for the database, plus the first picture."""
+    if media.is_image(extension):
+        frame = media.load_image(path)          # for an animated GIF, its first picture
+        info = dict(fps=1.0, frame_count=1, width=frame.shape[1], height=frame.shape[0])
+    else:
+        video = media.probe_video(path)
+        frame = video.first
+        info = dict(fps=video.fps, frame_count=video.frame_count, width=video.width, height=video.height)
+    if min(info["width"], info["height"]) < 32:
+        raise ValueError("Picture is too small to analyse.")
+    return info, frame
 
 
 def summarize(spaces):
@@ -82,19 +84,27 @@ def serialize_spaces(spaces):
                  occupancy_confidence=s.occupancy_confidence) for s in spaces]
 
 
-def annotate_frame(frame, spaces):
+def annotate_frame(frame, spaces, vehicles=()):
     import cv2
     import numpy as np
-    out = frame.copy()
+    out = media.shrink(frame).copy()
     h, w = out.shape[:2]
     colors = {"available": (70, 210, 70), "occupied": (40, 40, 235), "uncertain": (0, 220, 255)}
+    for vehicle in vehicles or ():
+        x1, y1, x2, y2 = (round(v * side) for v, side in zip(vehicle["box"], (w, h, w, h)))
+        cv2.rectangle(out, (x1, y1), (x2, y2), (255, 170, 60), max(1, w // 900))
     for space in spaces:
         pts = np.array([(round(x * (w - 1)), round(y * (h - 1))) for x, y in space.polygon], dtype=np.int32)
         color = colors[space.status.value]
         cv2.polylines(out, [pts], True, color, max(2, w // 800))
-        x, y = pts.min(axis=0)
-        cv2.putText(out, space.status.value.upper(), (int(x), max(20, int(y))),
-                    cv2.FONT_HERSHEY_SIMPLEX, max(.6, w / 1600), color, 2)
+        # Marked bays carry a short label; model-detected bays have a long generated id.
+        text = space.space_id if len(space.space_id) < 16 else space.status.value.upper()
+        (x1, y1), (x2, y2) = pts.min(axis=0), pts.max(axis=0)
+        (tw, th), _ = cv2.getTextSize(text, cv2.FONT_HERSHEY_SIMPLEX, 1, 2)
+        size = min(1.2, max(.32, .8 * (x2 - x1) / max(tw, 1)))
+        at = (int((x1 + x2 - tw * size) / 2), int((y1 + y2 + th * size) / 2))
+        cv2.putText(out, text, at, cv2.FONT_HERSHEY_SIMPLEX, size, (20, 20, 20), 3, cv2.LINE_AA)
+        cv2.putText(out, text, at, cv2.FONT_HERSHEY_SIMPLEX, size, (255, 255, 255), 1, cv2.LINE_AA)
     return out
 
 
@@ -103,8 +113,30 @@ class ModelPool:
     def __init__(self):
         self.lock = Lock()
         self.models = None
+        self.bay_model = None
+        self.finder = None
+
+    def marked_bays(self, bays):
+        with self.lock:
+            if self.bay_model is None:
+                self.bay_model = BayOccupancyModel()
+        return MarkedBayPipeline(bays, self.bay_model)
+
+    def vehicles(self, frame):
+        """Vehicles in the picture, or None when the optional vehicle model is not installed."""
+        if not vehicle_finder.available():
+            return None
+        with self.lock:
+            if self.finder is None:
+                self.finder = vehicle_finder.VehicleFinder()
+            return self.finder.find(frame)
 
     def pipeline(self):
+        """For media without marked bays: the configured bay-detection model, otherwise vehicle counting."""
+        if not space_settings().model_path:
+            if not vehicle_finder.available():
+                raise ParkingModelError("Mark the parking bays on the picture first, then start the analysis.")
+            return None
         with self.lock:
             if self.models is None:
                 config = space_settings()
@@ -115,6 +147,8 @@ class ModelPool:
         return ParkingSpacePipeline(config, segmenter=segmenter, classifier=classifier)
 
     def process(self, pipeline, frame):
+        if pipeline is None:
+            return []
         with self.lock:
             return pipeline.process(frame, [])
 
@@ -140,9 +174,7 @@ class RecordingWorker:
 
     def run(self, recording_id: str, config: RecordingConfig):
         folder = config.root / recording_id
-        cap = None
         try:
-            import cv2
             factory = session_factory()
             with factory() as db:
                 claimed = db.execute(update(Recording).where(Recording.id == recording_id,
@@ -151,45 +183,38 @@ class RecordingWorker:
                 if claimed.rowcount != 1:
                     return
                 row = db.get(Recording, recording_id)
-                extension, fps = row.extension, row.fps
-            pipeline = self.models.pipeline()
-            cap = cv2.VideoCapture(str(folder / ("source" + extension)))
-            if not cap.isOpened():
-                raise ValueError("Video could not be opened.")
+                extension, fps, count, bays = row.extension, row.fps, row.frame_count, row.bays
+            pipeline = self.models.marked_bays(bays) if bays else self.models.pipeline()
+            source = folder / ("source" + extension)
             (folder / "frames").mkdir(parents=True, exist_ok=True)
-            index = 0
-            next_time = 0.0
+            photo = media.is_image(extension)
+            if photo:
+                pictures = [(0, 0.0, media.load_image(source))]
+            else:
+                interval = max(config.sample_seconds, count / fps / config.max_samples)
+                pictures = media.sample_video(source, fps, count, interval)
             samples = 0
-            while True:
-                ok, frame = cap.read()
-                if not ok:
-                    break
-                timestamp = index / fps
-                if timestamp + 1e-9 >= next_time:
-                    next_time = timestamp + config.sample_seconds
-                    spaces = self.models.process(pipeline, frame)
-                    image = annotate_frame(frame, spaces)
-                    ok, encoded = cv2.imencode(".jpg", image)
-                    if not ok:
-                        raise ValueError("Annotated frame could not be encoded.")
-                    target = folder / "frames" / (str(index) + ".jpg")
-                    target.write_bytes(encoded.tobytes())
-                    with factory() as db:
-                        db.add(RecordingFrame(recording_id=recording_id, frame_number=index,
-                            video_time_seconds=timestamp, spaces=serialize_spaces(spaces)))
-                        db.execute(update(Recording).where(Recording.id == recording_id).values(
-                            sampled_frames=samples + 1, **summarize(spaces)))
-                        db.commit()
-                    samples += 1
-                index += 1
+            for index, timestamp, frame in pictures:
+                spaces = self.models.process(pipeline, frame)
+                # Counting vehicles is the slow step, so video with marked bays skips it.
+                vehicles = self.models.vehicles(frame) if photo or pipeline is None else None
+                media.write_jpeg(annotate_frame(frame, spaces, vehicles), folder / "frames" / (str(index) + ".jpg"))
+                samples += 1
+                with factory() as db:
+                    db.add(RecordingFrame(recording_id=recording_id, frame_number=index, vehicles=vehicles,
+                        video_time_seconds=timestamp, spaces=serialize_spaces(spaces)))
+                    db.execute(update(Recording).where(Recording.id == recording_id).values(
+                        sampled_frames=samples, vehicle_count=None if vehicles is None else len(vehicles),
+                        **summarize(spaces)))
+                    db.commit()
             if not samples:
-                raise ValueError("Video contained no readable frames.")
+                raise ValueError("The file contained no readable pictures.")
             with factory() as db:
                 db.execute(update(Recording).where(Recording.id == recording_id).values(
                     status="completed", finished_at=utc_now()))
                 db.commit()
         except Exception as exc:
-            message = str(exc) if isinstance(exc, ParkingModelError) else "Video processing failed. Check video, storage and model configuration."
+            message = str(exc) if isinstance(exc, ParkingModelError) else "Processing failed. Check the file, storage and model configuration."
             log.exception("Recorded video processing failed for %s", recording_id)
             try:
                 with session_factory()() as db:
@@ -199,8 +224,6 @@ class RecordingWorker:
             except Exception:
                 log.exception("Could not persist recording failure")
         finally:
-            if cap is not None:
-                cap.release()
             if self.slots:
                 self.slots.release()
 

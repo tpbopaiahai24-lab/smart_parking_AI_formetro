@@ -7,6 +7,7 @@ import './monitoring.css'
 import './recordings.css'
 import './analytics.css'
 import './myParking.css'
+import './theme.css'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

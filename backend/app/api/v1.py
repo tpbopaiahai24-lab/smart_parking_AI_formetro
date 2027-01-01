@@ -6,6 +6,7 @@ from sqlalchemy.orm import Session
 from app.db import models as m
 from app.db.base import utc_now
 from app.db.session import get_db
+from app.services.occupancy_snapshots import save_operator_snapshot
 from app.schemas import domain as s
 
 router = APIRouter(prefix="/api/v1")
@@ -83,7 +84,10 @@ def delete_facility(item_id: int, db: DB):
 @router.patch("/slots/{item_id}/status", response_model=s.SlotRead, tags=["slots"])
 def update_slot_status(item_id: int, payload: s.SlotStatusUpdate, db: DB):
     item = require(db, m.ParkingSlot, item_id)
-    item.status = payload.status
+    if item.status != payload.status:
+        item.status = payload.status
+        db.flush()
+        save_operator_snapshot(db, item.zone.facility_id)      # so that map changes appear in analytics
     return save(db, item)
 
 
@@ -161,3 +165,16 @@ def occupancy_summary(db: DB, facility_id: Annotated[int | None, Query(gt=0)] = 
     counts = dict(db.execute(query.group_by(m.ParkingSlot.status)).all())
     return {"total_slots": sum(counts.values()), "available": counts.get(m.SlotStatus.available, 0),
             "occupied": counts.get(m.SlotStatus.occupied, 0), "unknown": counts.get(m.SlotStatus.unknown, 0)}
+
+
+@router.get("/occupancy/by-facility", tags=["occupancy"])
+def occupancy_by_facility(db: DB):
+    """Bay totals for all facilities in one query, for the dashboard."""
+    rows = db.execute(select(m.ParkingZone.facility_id, m.ParkingSlot.status, func.count()).select_from(m.ParkingSlot)
+                      .join(m.ParkingZone).group_by(m.ParkingZone.facility_id, m.ParkingSlot.status)).all()
+    counts = {}
+    for facility_id, status, number in rows:
+        counts.setdefault(facility_id, {})[status] = number
+    return [{"facility_id": f.id, "name": f.name, "address": f.address,
+             **{s.value: counts.get(f.id, {}).get(s, 0) for s in m.SlotStatus}}
+            for f in db.scalars(select(m.Facility).order_by(m.Facility.id))]

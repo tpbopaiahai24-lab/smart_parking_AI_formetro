@@ -1,8 +1,10 @@
 import { useEffect, useState } from 'react'
 import { analyticsApi, percent, type FacilityAnalytics, type Trend } from '../services/analyticsApi'
 import { OccupancyChart } from '../components/OccupancyChart'
+import { BusyHours } from '../components/BusyHours'
 import { SensorHealthPanel } from '../components/SensorHealthPanel'
 
+const sources: Record<string, string> = { facility_counts: 'imported data and map updates', slot_records: 'bay records', recorded_video: 'photo and video analysis' }
 function dateString(date: Date) { return date.toISOString().slice(0, 10) }
 function initial() {
   const now = new Date()
@@ -67,7 +69,7 @@ export function AnalyticsPage() {
           {facilities.map(f => <option key={f.facility_id} value={f.facility_id}>{f.facility_name}</option>)}</select></label>
         <div className="analytics-kpis">
           {[
-            ['Registered capacity', facility.capacity ?? '—'],
+            ['Capacity', facility.capacity ?? '—'],
             ['Latest available', facility.latest?.available ?? '—'],
             ['Latest occupied', facility.latest?.occupied ?? '—'],
             ['Uncertain', facility.latest?.uncertain ?? '—'],
@@ -75,7 +77,7 @@ export function AnalyticsPage() {
           ].map(([label, value]) => <div className="panel" key={label}><span>{label}</span><strong>{value}</strong></div>)}
         </div>
         <p className="help-text">{facility.latest ? 'Latest observation: ' + new Date(facility.latest.at).toLocaleString() +
-          ' · ' + facility.source : 'No valid observations in this date range.'} Occupancy excludes uncertain bays.</p>
+          ' · ' + (sources[facility.source ?? ''] ?? facility.source) + '.' : 'No valid observations in this date range.'} Occupancy excludes uncertain bays.</p>
       </section>
       <section className="panel register-panel">
         <div className="heading-row"><h2>Occupancy history</h2>
@@ -89,6 +91,7 @@ export function AnalyticsPage() {
           : 'Peak periods need observations in the same hour on at least three days.'}</p>
       </section>
     </>}
+    {facility && !error && facility.observation_count > 0 && <BusyHours facilityId={facility.facility_id} bounds={bounds(range)} />}
     {!error && facilities.length > 0 && <section className="panel register-panel">
       <h2>Facility comparison</h2>
       <div className="recording-list">{facilities.map(f => <div className="recording-row" key={f.facility_id}>
