@@ -39,6 +39,8 @@ Keep the black window open while you use the app, and press `Ctrl+C` in it to st
 | --- | --- |
 | "Windows protected your PC" | The file came from the internet. Choose **More info → Run anyway** if you trust this copy. |
 | Python or Node.js was not found | Install it as in step 1, then open a **new** window. |
+| "The project files are not next to this file" | You opened it inside the ZIP. Right-click the ZIP, choose **Extract All**, then use the extracted folder. |
+| "This is the ARM version of Python" (Snapdragon laptops) | Uninstall it and install **Windows installer (64-bit)** from [python.org](https://www.python.org/downloads/windows/). |
 | Port 8000 or 5173 is already in use | Close the other SmartPark window. |
 | `DLL load failed while importing cv2` | Windows N editions need the **Media Feature Pack** (Settings → Optional features). |
 
