@@ -1,6 +1,6 @@
 # Verification report (2027-01-02)
 
-Checks run on Linux with Python 3.13 and Node.js 22.
+Checks run on Linux (Python 3.13, Node.js 22), and on every push by GitHub Actions on Windows Server and Ubuntu.
 
 | Check | Result |
 | --- | --- |
@@ -8,13 +8,15 @@ Checks run on Linux with Python 3.13 and Node.js 22.
 | Frontend tests (`npm test`) | 17 passed |
 | Frontend production build | Passed |
 | `start_local.py --demo` from a clean copy, SQLite | Started and served the app |
+| Windows, Python 3.11, 3.13 and 3.14, folder with spaces and Hindi letters | `start_windows.bat` started the app; photo and video analysis, data import, every page in Microsoft Edge, and all tests passed |
+| Windows, second start and `Ctrl+C` | Started in 7 seconds and stopped with nothing left running |
 | PostgreSQL 16: migrations up and down, import, forecast | Passed |
 | Browser run: HEIC photo, MKV video, bay marking, map update, CSV import, analytics | Passed with no browser errors |
 | Accuracy and forecast error | See the tables in [README](README.md) |
 
 ## Not verified
 
-- Windows and macOS.
+- macOS, and Windows 10/11 Home on a personal laptop (the Windows checks use Windows Server).
 - Live RTSP cameras and Ultralytics tracking.
 - Hosted Supabase.
 - Accuracy at any site other than the CNRPark+EXT car parks.
