@@ -25,11 +25,11 @@ jobs:
       # A folder with spaces and non-English letters, as in many Windows user names.
       APP: smart park कार
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with: { path: 'smart park कार' }
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with: { python-version: '${{ matrix.python }}' }
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with: { node-version: 22 }
       - name: Start with start_windows.bat
         if: runner.os == 'Windows'
@@ -50,16 +50,26 @@ jobs:
         run: |
           mkdir -p ui && cp "$APP/.github/scripts/ui-check.cjs" ui/ && cd ui
           npm init -y > /dev/null && npm install --no-fund --no-audit playwright-core > /dev/null && node ui-check.cjs
+      - name: Install ffmpeg, which the tests use to make videos in many formats
+        run: |
+          if [ "$RUNNER_OS" = Windows ]; then choco install ffmpeg -y --no-progress | tail -3; else sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null; fi
       - name: Backend tests
         run: |
           cd "$APP/backend"
           PY="$([ -d .venv/Scripts ] && echo .venv/Scripts/python || echo .venv/bin/python)"
-          "$PY" -m pip install -q -r requirements-dev.txt && "$PY" -m pytest -q
+          "$PY" -m pip install -q -r requirements-dev.txt && "$PY" -m pytest -q -rs
       - name: Frontend tests and build
         run: cd "$APP/frontend" && npm test && npm run build
+      - name: Second start, then Ctrl+C
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          Get-NetTCPConnection -LocalPort 8000,5173 -State Listen -ErrorAction SilentlyContinue | ForEach-Object { taskkill /F /T /PID $_.OwningProcess }
+          Start-Sleep 5
+          python -X utf8 "$env:APP/.github/scripts/ctrl_c_check.py" "$PWD/$env:APP" "$env:RUNNER_TEMP/second.log"
       - name: App log
         if: always()
         run: tail -60 "$RUNNER_TEMP/app.log"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v5
         if: always()
         with: { name: 'screens-${{ matrix.os }}-${{ matrix.python }}', path: ui/ui-screens, if-no-files-found: ignore }

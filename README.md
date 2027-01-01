@@ -21,6 +21,23 @@
 
 ## 🚀 Quick start
 
+### Windows
+
+1. Install [Python 3.11 or newer](https://www.python.org/downloads/) and tick **Add python.exe to PATH**. Install the LTS version of [Node.js](https://nodejs.org).
+2. Download this project (**Code → Download ZIP**) and extract it, or clone it with Git.
+3. Double-click **`start_windows.bat`**. For sample data, open a terminal in the folder and run `.\start_windows.bat --demo` instead.
+
+The first start takes a few minutes. Your browser then opens the app. Keep the black window open while you use it, and press `Ctrl+C` in it to stop.
+
+| Problem | Fix |
+| --- | --- |
+| "Windows protected your PC" | The file came from the internet. Choose **More info → Run anyway** if you trust this copy. |
+| Python or Node.js was not found | Install it as in step 1, then open a **new** window. |
+| Port 8000 or 5173 is already in use | Close the other SmartPark window. |
+| `DLL load failed while importing cv2` | Windows N editions need the **Media Feature Pack** (Settings → Optional features). |
+
+### macOS and Linux
+
 Needs Python 3.11+ and Node.js 20.19+ (or 22.12+).
 
 ```bash
@@ -29,7 +46,7 @@ cd smart_parking_AI_formetro
 python start_local.py --demo
 ```
 
-Then open http://localhost:5173. The first run installs the packages, creates a local SQLite database and downloads the optional 34 MB vehicle finder.
+Your browser opens http://localhost:5173. The first run installs the packages, creates a local SQLite database and downloads the optional 34 MB vehicle finder.
 
 **Find free bays in a photo or video:** open **Photo & Video** → choose a facility → upload → outline a row of bays with four clicks → **Save and analyse**.
 
@@ -177,7 +194,8 @@ smart_parking_AI_formetro/
 ├── docs/images/                 # README screenshots
 ├── datasets/                    # Dataset summaries and experiment data
 ├── legacy-prototype/             # Earlier prototype and sample assets
-├── start_local.py                # Local development launcher
+├── start_windows.bat             # Windows: double-click to start
+├── start_local.py                # Local launcher for any system
 ├── SYSTEM_INTEGRATION.md
 ├── DEPLOYMENT_GUIDE.md
 ├── MENTOR_DEMO_GUIDE.md
@@ -345,6 +363,8 @@ Run frontend checks from the `frontend` directory:
 npm test
 npm run build
 ```
+
+Every push is also started and tested on Windows and Linux by GitHub Actions ([results](https://github.com/tpbopaiahai24-lab/smart_parking_AI_formetro/actions)). With the app running, `python tools/smoke_test.py` in `backend/` checks it from start to finish.
 
 See [Verification Report](VERIFICATION_REPORT.md) for the recorded verification scope. Live RTSP processing, hosted database connectivity and model inference depend on the relevant configuration, credentials, hardware and input footage. A successful application startup is not by itself evidence of detection accuracy.
 
